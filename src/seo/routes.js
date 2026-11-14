@@ -4,12 +4,12 @@
 //  (static per-route HTML, sitemap.xml, llms-full.txt).
 //  Plain JS only: this module is imported by Node during the build.
 // ═══════════════════════════════════════════════════════════
-import { BRAND, SERVICES, SERVICE_FAQS, FAQS, TEAM, PARENT_SERVICES } from '../utils/constants.js'
+import { BRAND, LOCAL, SERVICES, SERVICE_FAQS, FAQS, TEAM, PARENT_SERVICES } from '../utils/constants.js'
 import { articles } from '../data/articles.js'
 
 export const SITE_URL = BRAND.website
 export const OG_IMAGE = `${SITE_URL}/og-image.jpg`
-export const OG_IMAGE_ALT = `${BRAND.name} — Chartered Accountants, Sector 18, Noida`
+export const OG_IMAGE_ALT = `${BRAND.name}, Chartered Accountants — SF-57, Ansal Fortune, Sector 18, Noida. Income tax, GST, audit and company compliance, led by CA Sakshi Yadav.`
 export const TWITTER_IMAGE = `${SITE_URL}/twitter-card.jpg`
 export const LOGO_IMAGE = `${SITE_URL}/logo.png`
 export const LOGO_LOCKUP = `${SITE_URL}/logo-full.png`
@@ -33,6 +33,26 @@ const WEBSITE_ID = `${SITE_URL}/#website`
 
 const founder = TEAM[0]
 const sameAs = Object.values(BRAND.social).filter(Boolean)
+
+const ICAI = { '@type': 'Organization', name: 'The Institute of Chartered Accountants of India', alternateName: 'ICAI', url: 'https://www.icai.org' }
+
+// Where the firm works: its own neighbourhood first, then the city, district and region
+const AREA_SERVED = [
+  { '@type': 'Place', name: LOCAL.neighbourhood },
+  { '@type': 'City', name: 'Noida' },
+  { '@type': 'AdministrativeArea', name: `${LOCAL.district} district` },
+  ...LOCAL.nearbySectors.map((name) => ({ '@type': 'Place', name: `${name}, Noida` })),
+  ...LOCAL.nearbyTowns.map((name) => ({ '@type': 'City', name })),
+  { '@type': 'AdministrativeArea', name: 'Delhi NCR' },
+  { '@type': 'State', name: 'Uttar Pradesh' },
+  { '@type': 'Country', name: 'India' },
+]
+
+const ORG_KEYWORDS = [
+  'Chartered Accountant in Sector 18 Noida', 'CA firm in Noida', 'CA near Noida Sector 18 metro', 'CA near Atta Market Noida',
+  'Chartered Accountant in Gautam Buddh Nagar', 'income tax consultant Noida', 'GST consultant Noida', 'tax audit Noida',
+  'company registration Noida', 'ROC compliance Noida', 'TDS return filing Noida', 'CA Sakshi Yadav',
+].join(', ')
 
 // ─── Sitewide graph (injected once into every page's <head>) ──
 export const siteGraph = () => ({
@@ -70,6 +90,13 @@ export const siteGraph = () => ({
         postalCode: BRAND.address.pincode,
         addressCountry: BRAND.address.countryCode,
       },
+      location: {
+        '@type': 'Place',
+        name: `${BRAND.name} — ${BRAND.address.line1}, ${LOCAL.neighbourhood}`,
+        containedInPlace: { '@type': 'AdministrativeArea', name: `${LOCAL.district}, ${BRAND.address.state}` },
+      },
+      keywords: ORG_KEYWORDS,
+      knowsLanguage: ['en', 'hi'],
       geo: { '@type': 'GeoCoordinates', latitude: BRAND.geo.lat, longitude: BRAND.geo.lng },
       hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(BRAND.mapsQuery)}`,
       openingHoursSpecification: [{
@@ -78,14 +105,7 @@ export const siteGraph = () => ({
         opens: BRAND.hoursSpec.opens,
         closes: BRAND.hoursSpec.closes,
       }],
-      areaServed: [
-        { '@type': 'City', name: 'Noida' },
-        { '@type': 'City', name: 'Greater Noida' },
-        { '@type': 'City', name: 'Ghaziabad' },
-        { '@type': 'City', name: 'New Delhi' },
-        { '@type': 'AdministrativeArea', name: 'Delhi NCR' },
-        { '@type': 'Country', name: 'India' },
-      ],
+      areaServed: AREA_SERVED,
       contactPoint: [{
         '@type': 'ContactPoint',
         telephone: BRAND.phoneE164,
@@ -96,6 +116,7 @@ export const siteGraph = () => ({
       }],
       founder: { '@id': PERSON_ID },
       employee: { '@id': PERSON_ID },
+      memberOf: ICAI,
       knowsAbout: [
         'Income Tax Return Filing', 'Tax Planning', 'GST Registration', 'GST Returns', 'GST Advisory',
         'TDS Compliance', 'Tax Audit', 'Statutory Audit', 'Internal Audit', 'Company Incorporation',
@@ -121,17 +142,28 @@ export const siteGraph = () => ({
       '@type': 'Person',
       '@id': PERSON_ID,
       name: founder.name.replace(/^CA\s+/, ''),
+      alternateName: [founder.name, `${founder.name}, ${BRAND.name}`],
       honorificPrefix: 'CA',
-      jobTitle: 'Chartered Accountant',
+      jobTitle: `${founder.role}, ${BRAND.name}`,
+      hasOccupation: { '@type': 'Occupation', name: 'Chartered Accountant', occupationLocation: { '@type': 'City', name: 'Noida' } },
       description: founder.description,
+      url: `${SITE_URL}/about`,
+      mainEntityOfPage: `${SITE_URL}/about`,
       worksFor: { '@id': ORG_ID },
+      affiliation: { '@id': ORG_ID },
+      workLocation: { '@type': 'Place', name: BRAND.addressText },
+      telephone: BRAND.phoneE164,
+      email: BRAND.email,
+      knowsLanguage: ['en', 'hi'],
+      nationality: { '@type': 'Country', name: 'India' },
+      ...(founder.image ? { image: founder.image.startsWith('http') ? founder.image : `${SITE_URL}${founder.image}` } : {}),
       hasCredential: {
         '@type': 'EducationalOccupationalCredential',
         credentialCategory: 'Professional Membership',
         name: 'Chartered Accountant',
-        recognizedBy: { '@type': 'Organization', name: 'The Institute of Chartered Accountants of India', url: 'https://www.icai.org' },
+        recognizedBy: ICAI,
       },
-      memberOf: { '@type': 'Organization', name: 'The Institute of Chartered Accountants of India', url: 'https://www.icai.org' },
+      memberOf: ICAI,
       knowsAbout: founder.expertise,
       ...(founder.linkedin ? { sameAs: [founder.linkedin] } : {}),
     },
@@ -182,12 +214,12 @@ const webPage = (type, path, title, description) => ({
 })
 
 // ─── Route definitions ───────────────────────────────────────
-const KEYWORDS_BASE = 'Sakshi Yadav & Co, Sakshi Yadav and Co, CA Sakshi Yadav, Sakshi Yadav CA Noida, Chartered Accountant in Noida, CA firm Noida, CA in Sector 18 Noida, Chartered Accountants Delhi NCR'
+const KEYWORDS_BASE = 'Sakshi Yadav & Co, Sakshi Yadav and Co, CA Sakshi Yadav, Sakshi Yadav CA Noida, Chartered Accountant in Noida, CA firm Noida, CA in Sector 18 Noida, best CA in Sector 18 Noida, CA near Atta Market, Chartered Accountant Gautam Buddh Nagar, Chartered Accountants Delhi NCR'
 
 const staticRoutes = {
   '/': {
-    title: `${BRAND.name} | Chartered Accountants in Noida — Tax, GST & Audit`,
-    description: `${BRAND.name} is a Chartered Accountancy firm in Sector 18, Noida led by CA Sakshi Yadav (ICAI). Income tax, GST, TDS, audit, company incorporation and ROC compliance — in Noida and online across India.`,
+    title: `${BRAND.name} | Chartered Accountants in Sector 18, Noida`,
+    description: `${BRAND.name} — Chartered Accountants at Ansal Fortune, Sector 18, Noida, led by CA Sakshi Yadav (ICAI). Income tax, GST, audit, company registration and ROC compliance.`,
     keywords: `${KEYWORDS_BASE}, income tax return filing Noida, GST registration Noida, tax audit Noida, company registration Noida, ROC compliance, TDS return filing`,
     changefreq: 'weekly',
     priority: '1.0',
@@ -207,16 +239,16 @@ const staticRoutes = {
     changefreq: 'monthly',
     priority: '0.8',
     breadcrumb: [{ name: 'Home', path: '/' }, { name: 'About', path: '/about' }],
-    jsonLd: () => [webPage('AboutPage', '/about', staticRoutes['/about'].title, staticRoutes['/about'].description)],
+    jsonLd: () => [{ ...webPage('AboutPage', '/about', staticRoutes['/about'].title, staticRoutes['/about'].description), mainEntity: { '@id': PERSON_ID } }],
   },
   '/contact': {
     title: `Contact ${BRAND.name} | Chartered Accountants, Sector 18 Noida`,
     description: `Visit ${BRAND.name} at ${BRAND.addressText}. Call or WhatsApp ${BRAND.phone} or email ${BRAND.email}. Open ${BRAND.hours}.`,
-    keywords: `${KEYWORDS_BASE}, CA office Sector 18 Noida, Ansal Fortune Noida, CA near me Noida`,
+    keywords: `${KEYWORDS_BASE}, CA office Sector 18 Noida, Ansal Fortune Noida, CA near me Noida, CA near Sector 18 metro station`,
     changefreq: 'yearly',
     priority: '0.8',
     breadcrumb: [{ name: 'Home', path: '/' }, { name: 'Contact', path: '/contact' }],
-    jsonLd: () => [webPage('ContactPage', '/contact', staticRoutes['/contact'].title, staticRoutes['/contact'].description)],
+    jsonLd: () => [{ ...webPage('ContactPage', '/contact', staticRoutes['/contact'].title, staticRoutes['/contact'].description), mainEntity: { '@id': ORG_ID } }],
   },
   '/blog': {
     title: `Tax, GST & Compliance Insights | ${BRAND.name}`,
@@ -270,7 +302,7 @@ const serviceRoute = (service) => {
         description: service.overview,
         url: absolute(path),
         provider: { '@id': ORG_ID },
-        areaServed: [{ '@type': 'City', name: 'Noida' }, { '@type': 'AdministrativeArea', name: 'Delhi NCR' }, { '@type': 'Country', name: 'India' }],
+        areaServed: [{ '@type': 'Place', name: LOCAL.neighbourhood }, { '@type': 'City', name: 'Noida' }, { '@type': 'AdministrativeArea', name: `${LOCAL.district} district` }, { '@type': 'City', name: 'Greater Noida' }, { '@type': 'City', name: 'Ghaziabad' }, { '@type': 'AdministrativeArea', name: 'Delhi NCR' }, { '@type': 'Country', name: 'India' }],
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
           name: service.title,

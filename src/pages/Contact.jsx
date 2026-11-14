@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import Seo from '../components/Seo';
 import PageHeader from '../components/PageHeader';
-import { BRAND, SERVICE_CATEGORIES, whatsappLink, mapsLink } from '../utils/constants';
+import { BRAND, LOCAL, SERVICE_CATEGORIES, whatsappLink, mapsLink } from '../utils/constants';
 
 const EMPTY = { name: '', email: '', phone: '', service: '', message: '' };
 
@@ -150,7 +151,7 @@ const Contact = () => {
                 </Field>
               </div>
               <div className="sm:col-span-2 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-                <p className="text-[12px] text-muted">By submitting, you agree to our <a href="/privacy-policy" className="underline underline-offset-2 hover:text-navy-800">Privacy Policy</a>.</p>
+                <p className="text-[12px] text-muted">By submitting, you agree to our <Link to="/privacy-policy" className="underline underline-offset-2 hover:text-navy-800">Privacy Policy</Link>.</p>
                 <button type="submit" disabled={status === 'submitting'} className="btn-primary disabled:opacity-60">
                   {status === 'submitting' ? (
                     <><span className="h-4 w-4 animate-spin rounded-full border-2 border-white border-t-transparent" aria-hidden="true" /> Sending…</>
@@ -173,6 +174,34 @@ const Contact = () => {
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             />
+          </div>
+        </div>
+
+        {/* Areas served */}
+        <div className="container-x mt-6">
+          <div className="rounded-[26px] border border-line bg-paper p-7 sm:p-10">
+            <h2 className="font-display text-2xl font-bold text-navy-800 sm:text-3xl">Chartered Accountants in {LOCAL.neighbourhood}</h2>
+            <p className="mt-3 max-w-3xl text-[15px] leading-[1.8] text-navy-600">
+              Our office at {BRAND.address.line1}, {BRAND.address.line2} is in {LOCAL.district} district, close to {LOCAL.landmarks.slice(0, -1).join(', ')} and {LOCAL.landmarks.slice(-1)}. We meet clients here by appointment and work online with clients across India.
+            </p>
+            <div className="mt-7 grid gap-7 md:grid-cols-2">
+              <div>
+                <h3 className="text-[11px] font-bold uppercase tracking-[0.22em] text-muted">Nearby sectors in Noida</h3>
+                <ul className="mt-4 flex flex-wrap gap-2">
+                  {LOCAL.nearbySectors.map((a) => (
+                    <li key={a} className="rounded-full border border-line bg-ivory px-3.5 py-1.5 text-[13px] font-medium text-navy-600">{a}</li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <h3 className="text-[11px] font-bold uppercase tracking-[0.22em] text-muted">Across Delhi NCR</h3>
+                <ul className="mt-4 flex flex-wrap gap-2">
+                  {LOCAL.nearbyTowns.map((a) => (
+                    <li key={a} className="rounded-full border border-line bg-ivory px-3.5 py-1.5 text-[13px] font-medium text-navy-600">{a}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
       </section>

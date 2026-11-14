@@ -1,6 +1,6 @@
 # Sakshi Yadav & Co. — Website
 
-Website of **Sakshi Yadav & Co., Chartered Accountants**, SF-57, Ansal Fortune, Sector 18, Noida — https://sakshiyadavandco.in
+Website of **Sakshi Yadav & Co., Chartered Accountants**, SF-57, Ansal Fortune, Sector 18, Noida — https://www.sakshiyadavandco.in
 
 React 18 + Vite + Tailwind CSS, deployed on Vercel.
 

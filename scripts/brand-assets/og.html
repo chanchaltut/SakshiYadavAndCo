@@ -2,85 +2,117 @@
 <html>
 <head>
 <meta charset="utf-8">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=block">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 1200px; height: 630px; overflow: hidden; }
-  body {
-    position: relative;
-    font-family: Inter, sans-serif;
-    color: #fff;
-    /* same as .bg-night on the site */
+  body { position: relative; font-family: Inter, sans-serif; color: #0B1430; background: #FBFAF7; }
+
+  /* ── Left: ivory letterhead ── */
+  .sheet {
+    position: absolute; left: 0; top: 0; bottom: 0; width: 792px;
+    padding: 56px 56px 0 68px; display: flex; flex-direction: column;
     background:
-      radial-gradient(900px 600px at 88% -12%, rgba(192,21,48,0.42), transparent 60%),
-      radial-gradient(760px 520px at -8% 115%, rgba(192,21,48,0.24), transparent 60%),
-      linear-gradient(160deg, #0A132B 0%, #070E21 60%, #040817 100%);
+      radial-gradient(620px 420px at 0% 0%, rgba(192,21,48,0.055), transparent 70%),
+      linear-gradient(180deg, #FFFFFF 0%, #FBFAF7 100%);
   }
-  .grid {
-    position: absolute; inset: 0;
-    background-image:
-      linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
-    background-size: 56px 56px;
-    -webkit-mask-image: radial-gradient(ellipse at 60% 50%, #000 25%, transparent 78%);
+  .lockup { height: 78px; width: auto; align-self: flex-start; }
+  .label {
+    margin-top: 80px; display: flex; align-items: center; gap: 14px;
+    font-size: 15px; font-weight: 700; letter-spacing: 3.2px; text-transform: uppercase; color: #A3112A;
   }
-  .rule { position: absolute; left: 0; right: 0; top: 0; height: 6px; background: linear-gradient(90deg, #860B1F, #DD5A6F, #860B1F); }
-
-  .content { position: absolute; left: 76px; top: 70px; bottom: 62px; width: 760px; display: flex; flex-direction: column; }
-  .lockup { height: 70px; width: auto; align-self: flex-start; }
-  .eyebrow {
-    align-self: flex-start; margin-top: 50px;
-    display: inline-flex; align-items: center; gap: 10px;
-    border: 1px solid rgba(255,255,255,0.16); background: rgba(255,255,255,0.06);
-    border-radius: 999px; padding: 9px 18px 9px 10px;
-    font-size: 15px; font-weight: 600; color: rgba(255,255,255,0.9);
-  }
-  .eyebrow i { width: 22px; height: 22px; border-radius: 50%; background: #C01530; display: inline-flex; align-items: center; justify-content: center; }
-  .eyebrow i::after { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #fff; }
+  .label::before { content: ''; width: 44px; height: 2px; background: #C01530; }
   h1 {
-    margin-top: 22px;
-    font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800;
-    font-size: 60px; line-height: 1.08; letter-spacing: -2.2px;
+    margin-top: 20px;
+    font-family: 'Playfair Display', Georgia, serif; font-weight: 700;
+    font-size: 57px; line-height: 1.14; letter-spacing: -1.2px; color: #0B1430; white-space: nowrap;
   }
-  h1 span {
-    display: block;
-    background: linear-gradient(90deg, #FF7A90 0%, #E2405A 45%, #FF8FA3 100%);
-    -webkit-background-clip: text; background-clip: text; color: transparent;
-  }
-  .services { margin-top: 26px; font-size: 20px; font-weight: 500; color: rgba(255,255,255,0.68); }
-  .services b { color: #EC687C; margin: 0 9px; }
-  .bar {
-    margin-top: auto; display: flex; align-items: center; gap: 30px;
-    padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.12);
-    font-size: 18px; font-weight: 600; color: rgba(255,255,255,0.9);
-  }
-  .bar div { display: flex; align-items: center; gap: 10px; }
-  .dot { width: 7px; height: 7px; background: #E2405A; transform: rotate(45deg); flex: none; }
+  h1 em { display: block; font-style: italic; font-weight: 600; color: #B01329; }
+  .services { margin-top: 30px; font-size: 21px; font-weight: 500; color: #475069; white-space: nowrap; }
+  .services b { color: #C01530; font-weight: 700; margin: 0 10px; }
 
-  .tile {
-    position: absolute; right: 76px; top: 50%; transform: translateY(-50%);
-    width: 270px; height: 270px; border-radius: 60px;
-    background: #fff; border: 1px solid #EDE7E8;
-    display: flex; align-items: center; justify-content: center;
+  .contact {
+    margin-top: auto; height: 96px; display: flex; align-items: center; gap: 38px;
+    border-top: 1px solid #E6E0DC;
+    font-size: 20px; font-weight: 600; color: #0B1430;
   }
-  .tile img { width: 210px; height: 210px; }
+  .contact div { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
+  .contact svg { width: 22px; height: 22px; flex: none; stroke: #C01530; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* ── Right: crimson seal panel ── */
+  .panel {
+    position: absolute; right: 0; top: 0; bottom: 0; width: 408px; overflow: hidden;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    color: #fff; text-align: center;
+    background:
+      radial-gradient(520px 420px at 80% 0%, rgba(255,255,255,0.16), transparent 62%),
+      radial-gradient(520px 460px at 10% 105%, rgba(0,0,0,0.34), transparent 65%),
+      linear-gradient(155deg, #B5132D 0%, #8E0E22 52%, #640817 100%);
+  }
+  .panel::before { /* fine pinstripe, like a ledger */
+    content: ''; position: absolute; inset: 0;
+    background-image: repeating-linear-gradient(0deg, rgba(255,255,255,0.045) 0 1px, transparent 1px 30px);
+  }
+  .panel::after { /* inner keyline */
+    content: ''; position: absolute; inset: 22px; border: 1px solid rgba(255,255,255,0.22);
+  }
+  .seal { position: relative; width: 272px; height: 272px; }
+  .seal svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .seal text { font-family: Inter, sans-serif; font-size: 13.4px; font-weight: 600; letter-spacing: 3.6px; fill: rgba(255,255,255,0.88); }
+  .seal .disc {
+    position: absolute; inset: 44px; border-radius: 50%; background: #fff;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 18px 40px rgba(40,3,10,0.38);
+  }
+  .seal .disc img { width: 132px; height: 132px; }
+  .lead { position: relative; margin-top: 30px; }
+  .lead small { display: block; font-size: 13px; font-weight: 600; letter-spacing: 3.4px; text-transform: uppercase; color: rgba(255,255,255,0.74); }
+  .lead strong { display: block; margin-top: 8px; font-family: 'Playfair Display', Georgia, serif; font-size: 34px; font-weight: 600; letter-spacing: -0.3px; }
+  .lead span { display: block; margin-top: 10px; font-size: 16px; font-weight: 500; color: rgba(255,255,255,0.86); }
+
+  .edge { position: absolute; left: 0; right: 408px; bottom: 0; height: 7px; background: linear-gradient(90deg, #640817, #C01530 55%, #8E0E22); }
 </style>
 </head>
 <body>
-  <div class="grid"></div>
-  <div class="rule"></div>
-
-  <div class="content">
-    <img class="lockup" src="../../public/logo-full-light.webp" alt="">
-    <div class="eyebrow"><i></i>ICAI Member Firm · Sector 18, Noida</div>
-    <h1>Clarity in tax.<span>Confidence in compliance.</span></h1>
-    <div class="services">Income Tax<b>·</b>GST<b>·</b>Audit<b>·</b>ROC<b>·</b>Advisory</div>
-    <div class="bar">
-      <div><span class="dot"></span>+91 87962 15611</div>
-      <div><span class="dot"></span>sakshiyadavandco.in</div>
+  <div class="sheet">
+    <img class="lockup" src="../../public/logo-full.webp" alt="">
+    <div class="label">Sector 18, Noida · Delhi NCR</div>
+    <h1>Clarity in tax.<em>Confidence in compliance.</em></h1>
+    <div class="services">Income Tax<b>·</b>GST<b>·</b>Audit<b>·</b>TDS<b>·</b>Company Registration<b>·</b>ROC</div>
+    <div class="contact">
+      <div>
+        <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        +91 87962 15611
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 4 5.6 4 9s-1.4 6.500-4 9c-2.600-2.500-4-5.600-4-9s1.400-6.500 4-9z"/></svg>
+        www.sakshiyadavandco.in
+      </div>
     </div>
   </div>
+  <div class="edge"></div>
 
-  <div class="tile"><img src="../../public/sy-mark.webp" alt=""></div>
+  <div class="panel">
+    <div class="seal">
+      <svg viewBox="0 0 272 272">
+        <defs>
+          <path id="arc-top" d="M 24,136 A 112,112 0 0 1 248,136"/>
+          <path id="arc-bottom" d="M 13,136 A 123,123 0 0 0 259,136"/>
+        </defs>
+        <circle cx="136" cy="136" r="134" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+        <circle cx="136" cy="136" r="100" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+        <text text-anchor="middle"><textPath href="#arc-top" startOffset="50%">SAKSHI YADAV &amp; CO.</textPath></text>
+        <text text-anchor="middle"><textPath href="#arc-bottom" startOffset="50%">CHARTERED ACCOUNTANTS</textPath></text>
+        <circle cx="19" cy="136" r="2.6" fill="rgba(255,255,255,0.8)"/>
+        <circle cx="253" cy="136" r="2.6" fill="rgba(255,255,255,0.8)"/>
+      </svg>
+      <div class="disc"><img src="../../public/sy-mark.png" alt=""></div>
+    </div>
+    <div class="lead">
+      <small>Led by</small>
+      <strong>CA Sakshi Yadav</strong>
+      <span>Member, ICAI</span>
+    </div>
+  </div>
 </body>
 </html>

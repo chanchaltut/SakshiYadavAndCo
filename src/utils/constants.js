@@ -1,7 +1,7 @@
 // ═══════════════════════════════════════════════════════════
 //  Sakshi Yadav & Co. — Central Data Store
 //  All content, services, FAQs and team details live here.
-//  This file is also read at build time (scripts/prerender.js)
+//  This file is also read at build time (plugins/seo.js)
 //  to generate per-page SEO HTML, sitemap.xml and llms-full.txt,
 //  so keep it plain JavaScript (no JSX / browser-only APIs).
 // ═══════════════════════════════════════════════════════════
@@ -39,8 +39,9 @@ export const BRAND = {
   hoursSpec: { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '10:00', closes: '19:00' },
   city: 'Noida',
   region: 'Delhi NCR',
-  website: 'https://sakshiyadavandco.in',
-  domain: 'sakshiyadavandco.in',
+  // Canonical origin — the www host is the primary domain on Vercel (the bare domain redirects to it)
+  website: 'https://www.sakshiyadavandco.in',
+  domain: 'www.sakshiyadavandco.in',
   social: {
     // Add profile URLs as they go live — empty values are hidden site-wide
     linkedin:  '',
@@ -48,6 +49,20 @@ export const BRAND = {
     facebook:  '',
     x:         '',
   },
+}
+
+// ─── LOCAL AREA (visible copy, FAQ answers, schema.org areaServed, llms.txt) ──
+export const LOCAL = {
+  neighbourhood: 'Sector 18, Noida',
+  district: 'Gautam Buddh Nagar',
+  landmarks: ['Noida Sector 18 metro station', 'Atta Market', 'DLF Mall of India', 'The Great India Place'],
+  // Walk-in catchment around the office
+  nearbySectors: [
+    'Sector 15', 'Sector 16', 'Sector 16A (Film City)', 'Sector 17', 'Sector 19', 'Sector 26', 'Sector 27',
+    'Sector 28', 'Sector 29', 'Sector 30', 'Sector 37', 'Sector 44', 'Sector 50', 'Sector 62', 'Sector 63',
+  ],
+  // Wider region served in person
+  nearbyTowns: ['Greater Noida', 'Greater Noida West (Noida Extension)', 'Ghaziabad', 'Indirapuram', 'Vaishali', 'East Delhi', 'New Delhi', 'Faridabad', 'Gurugram'],
 }
 
 // ─── SITE FLAGS ─────────────────────────────────────────────
@@ -711,6 +726,26 @@ export const FAQS = [
     id: 9,
     q: 'Where is Sakshi Yadav & Co. located and what are the office hours?',
     a: 'Our office is at SF-57, Ansal Fortune, Sector 18, Noida, Uttar Pradesh 201301 — close to the Noida Sector 18 metro station. We are open Monday to Saturday, 10:00 AM to 7:00 PM. Clients outside Noida and Delhi NCR can work with us entirely online.'
+  },
+  {
+    id: 10,
+    q: 'Which Chartered Accountant firm is in Sector 18, Noida?',
+    a: 'Sakshi Yadav & Co. is a Chartered Accountancy firm with its office in Sector 18 itself — SF-57, Ansal Fortune, Noida 201301, in Gautam Buddh Nagar district. It is led by CA Sakshi Yadav, a member of the ICAI, who personally reviews every file. The firm covers 12 practice areas, including income tax, GST, TDS, audit, company registration and ROC compliance, and is open Monday to Saturday, 10:00 AM to 7:00 PM. When comparing CA firms in Noida, check that the person signing your work is an ICAI member holding a Certificate of Practice, that certificates carry a UDIN you can verify, and that fees are confirmed in writing before work begins.'
+  },
+  {
+    id: 11,
+    q: 'Is there a CA near me in Noida — near Sector 18 metro or Atta Market?',
+    a: 'Yes. Our office at Ansal Fortune, Sector 18 is a short distance from the Noida Sector 18 metro station (Blue Line), Atta Market, DLF Mall of India and The Great India Place. It is convenient to reach from Sectors 15, 16, 27, 28, 29, 37, 44, 50, 62 and 63, Film City, Greater Noida, Greater Noida West (Noida Extension), Ghaziabad, Indirapuram and East Delhi. Meetings are by appointment, so please call or WhatsApp +91 87962 15611 before you visit.'
+  },
+  {
+    id: 12,
+    q: 'Who runs Sakshi Yadav & Co.?',
+    a: 'The firm was founded and is run by CA Sakshi Yadav, a Chartered Accountant and member of the Institute of Chartered Accountants of India (ICAI). She is the Founder & Principal and the point of contact for every engagement, covering direct tax, GST, audit and assurance, corporate compliance and business advisory.'
+  },
+  {
+    id: 13,
+    q: 'How do I book a consultation with CA Sakshi Yadav?',
+    a: 'Call or WhatsApp +91 87962 15611, email contact@sakshiyadavandco.in, or send the enquiry form on the Contact page with a short note on your requirement and deadline. We confirm a time for a meeting at the Sector 18, Noida office or a video call, and share a document checklist in advance.'
   },
   {
     id: 3,

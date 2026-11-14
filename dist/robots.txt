@@ -1,4 +1,4 @@
-# Sakshi Yadav & Co. — https://sakshiyadavandco.in
+# Sakshi Yadav & Co. — https://www.sakshiyadavandco.in
 User-agent: *
 Allow: /
 
@@ -32,4 +32,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://sakshiyadavandco.in/sitemap.xml
+Sitemap: https://www.sakshiyadavandco.in/sitemap.xml

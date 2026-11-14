@@ -9,7 +9,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { ROUTES, getRouteMeta, headTags, siteGraph, absolute, SITE_URL, OG_IMAGE, LOGO_IMAGE, BRAND_ALIASES } from '../src/seo/routes.js'
-import { BRAND, SERVICES, SERVICE_FAQS, PARENT_SERVICES, FAQS, ABOUT, TEAM, WHY_CHOOSE_US, NAV_ITEMS } from '../src/utils/constants.js'
+import { BRAND, LOCAL, SERVICES, SERVICE_FAQS, PARENT_SERVICES, FAQS, ABOUT, TEAM, WHY_CHOOSE_US, NAV_ITEMS, mapsLink } from '../src/utils/constants.js'
 import { articles } from '../src/data/articles.js'
 
 const HEAD_START = '<!--seo:head:start-->'
@@ -57,25 +57,32 @@ const shell = (inner) => `<div class="prerender">
 <footer><p><strong>${esc(BRAND.legalName)}</strong><br>${esc(BRAND.addressText)}<br>Phone / WhatsApp: <a href="tel:${BRAND.phoneE164}">${esc(BRAND.phone)}</a> · Email: <a href="mailto:${BRAND.email}">${esc(BRAND.email)}</a><br>${esc(BRAND.hours)}</p></footer>
 </div>`
 
+const areasHtml = () => `<section><h2>Areas we serve from ${esc(LOCAL.neighbourhood)}</h2>
+<p>Our office is at ${esc(BRAND.addressText)}, in ${esc(LOCAL.district)} district — near ${esc(LOCAL.landmarks.join(', '))}. <a href="${esc(mapsLink)}">Get directions on Google Maps</a>.</p>
+<p>Nearby sectors: ${esc(LOCAL.nearbySectors.join(', '))}.</p>
+<p>Also serving: ${esc(LOCAL.nearbyTowns.join(', '))} — and clients across India online.</p></section>`
+
 function renderBody(route) {
   if (route === '/') {
-    return shell(`<h1>${esc(BRAND.name)} — Chartered Accountants in Noida</h1>
-<p><img src="/logo-full.png" alt="${esc(BRAND.name)} logo" width="600" height="96"></p>
+    return shell(`<h1>${esc(BRAND.name)} — Chartered Accountants in Sector 18, Noida</h1>
+<p><img src="/logo-full.png" alt="${esc(BRAND.name)}, Chartered Accountants in Sector 18, Noida — logo" width="600" height="96"></p>
 <p>${esc(BRAND.description)}</p>
 <h2>Practice areas</h2><ul>${PARENT_SERVICES.map((s) => `<li>${s.page ? `<a href="${s.page}">${esc(s.title)}</a>` : esc(s.title)} — ${esc(s.shortDesc)}</li>`).join('')}</ul>
-<h2>${esc(TEAM[0].name)}</h2><p>${esc(TEAM[0].description)}</p>
+<h2>${esc(TEAM[0].name)} — ${esc(TEAM[0].role)}, ${esc(BRAND.name)}</h2><p>${esc(TEAM[0].qualification)}. ${esc(TEAM[0].description)}</p>
+${areasHtml()}
 ${faqHtml(FAQS)}`)
   }
   if (route === '/about') {
     return shell(`<h1>${esc(ABOUT.title)}</h1>${ABOUT.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}
 <ul>${ABOUT.highlights.map((h) => `<li>${esc(h)}</li>`).join('')}</ul>
-<h2>${esc(TEAM[0].name)} — ${esc(TEAM[0].role)}</h2><p>${esc(TEAM[0].description)}</p>
+<h2>${esc(TEAM[0].name)} — ${esc(TEAM[0].role)}, ${esc(BRAND.name)}</h2><p>${esc(TEAM[0].qualification)}. ${esc(TEAM[0].description)}</p>
 <h2>Why clients choose us</h2><ul>${WHY_CHOOSE_US.map((w) => `<li><strong>${esc(w.title)}</strong> — ${esc(w.desc)}</li>`).join('')}</ul>`)
   }
   if (route === '/contact') {
     return shell(`<h1>Contact ${esc(BRAND.name)}</h1>
 <p>Office: ${esc(BRAND.addressText)}. Hours: ${esc(BRAND.hours)}.</p>
-<p>Call or WhatsApp <a href="tel:${BRAND.phoneE164}">${esc(BRAND.phone)}</a>, or email <a href="mailto:${BRAND.email}">${esc(BRAND.email)}</a>.</p>`)
+<p>Call or WhatsApp <a href="tel:${BRAND.phoneE164}">${esc(BRAND.phone)}</a>, or email <a href="mailto:${BRAND.email}">${esc(BRAND.email)}</a>.</p>
+${areasHtml()}`)
   }
   if (route === '/blog') {
     return shell(`<h1>Tax, GST &amp; Compliance Insights</h1><ul>${articles.map((a) => `<li><a href="/blog/${a.slug}">${esc(a.title)}</a> — ${esc(a.excerpt)}</li>`).join('')}</ul>`)
@@ -88,7 +95,7 @@ ${faqHtml(FAQS)}`)
     const s = SERVICES.find((x) => `/services/${x.slug}` === route)
     return shell(`<h1>${esc(s.title)}</h1><p>${esc(s.overview)}</p>
 <h2>Scope of work</h2><ul>${s.services.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>
-<p>Typical timeline: ${esc(s.timeline)}. Available in person at our Noida office or online across India.</p>
+<p>Typical timeline: ${esc(s.timeline)}. Available in person at our office at ${esc(BRAND.addressText)} — for clients in Noida, Greater Noida, Ghaziabad and Delhi NCR — or online across India.</p>
 ${faqHtml(SERVICE_FAQS[s.slug] || [])}`)
   }
   const meta = getRouteMeta(route)
@@ -119,13 +126,22 @@ function llmsTxt() {
 - Type: Chartered Accountancy firm (ICAI member), India
 - Logo: ${LOGO_IMAGE}
 - Founder & Principal: ${TEAM[0].name} — ${TEAM[0].qualification}
-- Office: ${BRAND.addressText}, India
+- Office: ${BRAND.addressText}, India (${LOCAL.district} district)
+- Nearby landmarks: ${LOCAL.landmarks.join(', ')}
+- Map: ${mapsLink}
 - Phone / WhatsApp: ${BRAND.phone}
 - Email: ${BRAND.email}
 - Hours: ${BRAND.hours}
-- Service area: Noida, Greater Noida, Ghaziabad, Delhi NCR in person; all of India online
+- Service area in person: ${LOCAL.neighbourhood} and nearby sectors (${LOCAL.nearbySectors.join(', ')}); ${LOCAL.nearbyTowns.join(', ')}; Delhi NCR
+- Service area online: all of India
 - Website: ${SITE_URL}/
 - Fees: quoted per assignment in writing (ICAI guidelines restrict advertising of fees)
+
+## People
+- ${TEAM[0].name} — ${TEAM[0].role}, ${BRAND.legalName}. ${TEAM[0].qualification}. Focus: ${TEAM[0].expertise.join(', ')}. Profile: ${absolute('/about')}
+
+## Local questions
+${FAQS.filter((f) => f.id >= 9).map((f) => `- ${f.q} ${f.a}`).join('\n')}
 
 ## Services
 ${SERVICES.map((s) => `- [${s.title}](${absolute(`/services/${s.slug}`)}): ${s.shortDesc}`).join('\n')}
@@ -150,13 +166,19 @@ function llmsFullTxt() {
 
 ${BRAND.description}
 
+Website: ${SITE_URL}/
 Office: ${BRAND.addressText}, India | Phone / WhatsApp: ${BRAND.phone} | Email: ${BRAND.email} | Hours: ${BRAND.hours}
+
+## Location and areas served
+The office is in ${LOCAL.neighbourhood}, ${LOCAL.district} district, ${BRAND.address.state} ${BRAND.address.pincode} — near ${LOCAL.landmarks.join(', ')}. Map: ${mapsLink}
+Nearby sectors: ${LOCAL.nearbySectors.join(', ')}.
+Also served in person: ${LOCAL.nearbyTowns.join(', ')} (Delhi NCR). Clients elsewhere in India are served online.
 
 ## About the firm
 ${ABOUT.paragraphs.join('\n\n')}
 
-## ${TEAM[0].name}
-${TEAM[0].description}
+## ${TEAM[0].name} — ${TEAM[0].role}, ${BRAND.name}
+${TEAM[0].qualification}. ${TEAM[0].description}
 
 ## Practice areas and services
 ${PARENT_SERVICES.map((p) => `### ${p.title}\n${p.shortDesc}\n${p.subcategories.map((s) => `- ${s.name}`).join('\n')}`).join('\n\n')}

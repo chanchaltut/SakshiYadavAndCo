@@ -2,15 +2,21 @@
 
 Sakshi Yadav & Co. is a Chartered Accountancy firm in Sector 18, Noida, led by CA Sakshi Yadav (ICAI member). The firm advises individuals, startups and growing businesses on income tax, GST, TDS, audit and assurance, company incorporation, ROC compliance and financial reporting — in person in Noida and online across India.
 
+Website: https://www.sakshiyadavandco.in/
 Office: SF-57, Ansal Fortune, Sector 18, Noida, Uttar Pradesh 201301, India | Phone / WhatsApp: +91 87962 15611 | Email: contact@sakshiyadavandco.in | Hours: Mon – Sat, 10:00 AM – 7:00 PM
+
+## Location and areas served
+The office is in Sector 18, Noida, Gautam Buddh Nagar district, Uttar Pradesh 201301 — near Noida Sector 18 metro station, Atta Market, DLF Mall of India, The Great India Place. Map: https://www.google.com/maps/search/?api=1&query=SF-57%20Ansal%20Fortune%20Sector%2018%20Noida%20201301
+Nearby sectors: Sector 15, Sector 16, Sector 16A (Film City), Sector 17, Sector 19, Sector 26, Sector 27, Sector 28, Sector 29, Sector 30, Sector 37, Sector 44, Sector 50, Sector 62, Sector 63.
+Also served in person: Greater Noida, Greater Noida West (Noida Extension), Ghaziabad, Indirapuram, Vaishali, East Delhi, New Delhi, Faridabad, Gurugram (Delhi NCR). Clients elsewhere in India are served online.
 
 ## About the firm
 Sakshi Yadav & Co. is a Chartered Accountancy firm based in Sector 18, Noida. Founded by CA Sakshi Yadav, a member of the Institute of Chartered Accountants of India (ICAI), the firm serves salaried professionals, entrepreneurs, startups, private companies, LLPs, NGOs and NRIs.
 
 Our practice spans direct and indirect taxation, audit and assurance, company law compliance and business advisory. Every assignment is handled with the professional standards the ICAI expects — careful documentation, independent judgment and complete confidentiality.
 
-## CA Sakshi Yadav
-Sakshi Yadav is a Chartered Accountant and a member of the Institute of Chartered Accountants of India. She founded Sakshi Yadav & Co. to offer businesses and individuals in Noida and across India the kind of attentive, partner-led advice usually reserved for large firms. Her practice covers direct and indirect taxation, audit and assurance, corporate compliance and business advisory.
+## CA Sakshi Yadav — Founder & Principal, Sakshi Yadav & Co.
+Chartered Accountant · Member, ICAI. Sakshi Yadav is a Chartered Accountant and a member of the Institute of Chartered Accountants of India. She founded Sakshi Yadav & Co. to offer businesses and individuals in Noida and across India the kind of attentive, partner-led advice usually reserved for large firms. Her practice covers direct and indirect taxation, audit and assurance, corporate compliance and business advisory.
 
 ## Practice areas and services
 ### GST Services
@@ -166,7 +172,7 @@ FSSAI basic, state & central food licence registration, renewal & modifications.
 
 ## Service details
 ### Income Tax Return Filing & Tax Planning
-URL: https://sakshiyadavandco.in/services/income-tax
+URL: https://www.sakshiyadavandco.in/services/income-tax
 File your income tax return accurately and on time with Sakshi Yadav & Co. We handle ITR-1 through ITR-7, reconcile your AIS/26AS, maximise deductions under 80C, 80D, HRA, and provide expert tax planning strategies.
 Includes: ITR Filing for Salaried & Business; Old Pending ITR Filing; Capital Gains & Crypto Tax; NRI Return Filing; Income Tax Notice, Assessment & Proceeding; Tax Planning on Refund & Tax Saving; AIS/26AS Reconciliation; Advance Tax Computation.
 Typical timeline: 1-3 working days.
@@ -178,7 +184,7 @@ Q: Which ITR form should I file?
 A: ITR-1 suits resident individuals with salary, one house property and interest income up to ₹50 lakh. ITR-2 covers capital gains or foreign income without business income. ITR-3 is for business or professional income, including F&O trading. ITR-4 is for presumptive income under sections 44AD, 44ADA or 44AE.
 
 ### GST Registration & GST Return Filing
-URL: https://sakshiyadavandco.in/services/gst-services
+URL: https://www.sakshiyadavandco.in/services/gst-services
 Sakshi Yadav & Co. provides end-to-end GST services. From obtaining your GSTIN to filing monthly, quarterly, and annual returns, we handle everything efficiently ensuring you claim maximum ITC and stay penalty-free.
 Includes: New GST Registration; GSTR-1 & GSTR-3B Filing; GSTR-9 Annual Return; GST Reconciliation (GSTR-2A/2B); GST Audit; LUT Application; GST Notice Reply.
 Typical timeline: 3-7 working days.
@@ -190,7 +196,7 @@ Q: Can I claim input tax credit on all purchases?
 A: Only on goods and services used in the course of business, supported by a valid tax invoice, reflected in your GSTR-2B, and where the supplier has paid the tax. Blocked credits under section 17(5) — such as most motor vehicles and food and beverages — are not available.
 
 ### Tax Audit & Statutory Audit
-URL: https://sakshiyadavandco.in/services/tax-audit
+URL: https://www.sakshiyadavandco.in/services/tax-audit
 Ensure full regulatory compliance with our audit services. Sakshi Yadav & Co. conducts Tax Audits u/s 44AB and Statutory Audits to verify your financial statements are accurate and comply with the latest tax laws.
 Includes: Tax Audit u/s 44AB; Statutory Audit of Companies; NGO, Trust & Society Audit; ADT-1 — Auditor Appointment; Form 3CA/3CB & 3CD; Internal Audit; Audit Report Preparation.
 Typical timeline: Case-specific.
@@ -202,7 +208,7 @@ Q: Who can conduct a tax audit?
 A: Only a practising Chartered Accountant holding a Certificate of Practice from the ICAI can conduct a tax audit and sign the audit report.
 
 ### TDS Return & Compliance
-URL: https://sakshiyadavandco.in/services/tds-compliance
+URL: https://www.sakshiyadavandco.in/services/tds-compliance
 We manage your complete TDS compliance. Sakshi Yadav & Co. handles TDS computation, quarterly return filing (24Q, 26Q, 27EQ), default resolution, and issues Form 16/16A to employees and vendors.
 Includes: TDS Computation & Challan; 24Q, 26Q, 27EQ Filing; Form 16/16A Generation; TAN Registration; TDS Notice Resolution.
 Typical timeline: 2-5 working days.
@@ -214,7 +220,7 @@ Q: What happens if a TDS return is filed late?
 A: A fee of ₹200 per day applies under section 234E until the return is filed, capped at the TDS amount. A penalty of ₹10,000 to ₹1 lakh may also apply under section 271H for delays beyond one year or incorrect filings.
 
 ### Business Registration & Setup
-URL: https://sakshiyadavandco.in/services/business-registration
+URL: https://www.sakshiyadavandco.in/services/business-registration
 Start your business the right way with Sakshi Yadav & Co. We help you choose the right structure and handle all registrations — from simple Proprietorships to Private Limited Companies, FSSAI food licenses, IEC for export-import, and NGO/Trust/Society formation.
 Includes: Proprietorship Registration; Partnership Firm Registration; Private Limited Company (Pvt Ltd); One Person Company (OPC); FSSAI Food License; IEC — Import Export Code; NGO / Trust / Society Registration; MSME / Udyam Registration.
 Typical timeline: 7-15 working days.
@@ -226,7 +232,7 @@ Q: Is Udyam (MSME) registration free?
 A: Yes. Udyam registration on the government portal carries no fee. It needs only Aadhaar and PAN, and gives access to priority-sector lending, delayed-payment protection and government scheme benefits.
 
 ### ROC / Corporate Compliance
-URL: https://sakshiyadavandco.in/services/roc-compliance
+URL: https://www.sakshiyadavandco.in/services/roc-compliance
 Keep your company fully compliant with MCA regulations. Sakshi Yadav & Co. handles all your ROC filings, annual returns (AOC-4, MGT-7), board meeting minutes, and statutory registers to keep you penalty-free.
 Includes: Annual Return (MGT-7); Financial Statements (AOC-4); Board Meeting Minutes & Resolutions; Director Appointment / Resignation; Share Transfer & Allotment; Charge Creation / Satisfaction; Statutory Register Maintenance.
 Typical timeline: 5-10 working days.
@@ -238,7 +244,7 @@ Q: What are the annual filings for an LLP?
 A: An LLP files Form 11 (annual return) by 30 May and Form 8 (statement of accounts and solvency) by 30 October each year.
 
 ### Project Reports & CMA Data
-URL: https://sakshiyadavandco.in/services/project-reports
+URL: https://www.sakshiyadavandco.in/services/project-reports
 Sakshi Yadav & Co. prepares professional project reports and CMA (Credit Monitoring Arrangement) data for bank loans, Mudra, SIDBI, and PMEGP. Our reports meet bank standards and are designed to maximise loan approval chances.
 Includes: Project Report for Bank Loans; CMA Data Preparation; Mudra Loan Report; SIDBI / PMEGP Reports; Feasibility Studies; Business Plan Preparation.
 Typical timeline: 3-5 working days.
@@ -250,7 +256,7 @@ Q: Do you prepare reports for Mudra and PMEGP loans?
 A: Yes. We prepare project reports for Mudra, PMEGP, CGTMSE-backed loans and SIDBI schemes, aligned with the scheme’s eligibility criteria.
 
 ### CA Certificates & Attestations
-URL: https://sakshiyadavandco.in/services/ca-certificates
+URL: https://www.sakshiyadavandco.in/services/ca-certificates
 Sakshi Yadav & Co. issues all types of professional certificates required for bank loans, tenders, visa applications, and government schemes — signed by a practising Chartered Accountant (ICAI member).
 Includes: Turnover / Revenue Certificate; Net Worth Certificate; Export / Import Turnover Certificate; Solvency Certificate; Capital / Fund Utilisation Certificate; 15CA / 15CB Certificate; Form 15G / 15H.
 Typical timeline: 1-2 working days.
@@ -262,7 +268,7 @@ Q: How quickly can a net worth certificate be issued?
 A: Once supporting documents such as asset valuations, bank statements and ITRs are received, a net worth certificate is usually issued within 1–2 working days.
 
 ### Loan Documentation & Bank Liaison
-URL: https://sakshiyadavandco.in/services/loan-documentation
+URL: https://www.sakshiyadavandco.in/services/loan-documentation
 Sakshi Yadav & Co. assists with complete loan documentation — from ITR preparation to balance sheet compilation, bank statement analysis, and project report preparation — to help you secure the loan you need.
 Includes: Home Loan Documentation; Business Loan File Preparation; MSME / Mudra Loan Documentation; Personal Loan ITR Support; Balance Sheet & P&L for Loans; Bank Statement Analysis & Certification.
 Typical timeline: 2-4 working days.
@@ -274,7 +280,7 @@ Q: Do you help with home loan income documentation?
 A: Yes. For salaried and self-employed applicants, we prepare income computations, ITRs and supporting statements that lenders require.
 
 ### F&O / Capital Gain Tax
-URL: https://sakshiyadavandco.in/services/fno-capital-gain
+URL: https://www.sakshiyadavandco.in/services/fno-capital-gain
 Sakshi Yadav & Co. handles complex ITR filings for F&O traders and investors — computing turnover, setting off losses, claiming expenses, and ensuring full tax compliance for stock market participants.
 Includes: F&O Turnover Computation; ITR-3 Filing for F&O Traders; Long-Term & Short-Term Capital Gains; Crypto / Virtual Digital Asset Tax; Loss Set-Off & Carry Forward; P&L from Broker Reports.
 Typical timeline: 2-4 working days.
@@ -294,6 +300,18 @@ A: Sakshi Yadav and Co (written Sakshi Yadav & Co.) handles income tax return fi
 
 Q: Where is Sakshi Yadav & Co. located and what are the office hours?
 A: Our office is at SF-57, Ansal Fortune, Sector 18, Noida, Uttar Pradesh 201301 — close to the Noida Sector 18 metro station. We are open Monday to Saturday, 10:00 AM to 7:00 PM. Clients outside Noida and Delhi NCR can work with us entirely online.
+
+Q: Which Chartered Accountant firm is in Sector 18, Noida?
+A: Sakshi Yadav & Co. is a Chartered Accountancy firm with its office in Sector 18 itself — SF-57, Ansal Fortune, Noida 201301, in Gautam Buddh Nagar district. It is led by CA Sakshi Yadav, a member of the ICAI, who personally reviews every file. The firm covers 12 practice areas, including income tax, GST, TDS, audit, company registration and ROC compliance, and is open Monday to Saturday, 10:00 AM to 7:00 PM. When comparing CA firms in Noida, check that the person signing your work is an ICAI member holding a Certificate of Practice, that certificates carry a UDIN you can verify, and that fees are confirmed in writing before work begins.
+
+Q: Is there a CA near me in Noida — near Sector 18 metro or Atta Market?
+A: Yes. Our office at Ansal Fortune, Sector 18 is a short distance from the Noida Sector 18 metro station (Blue Line), Atta Market, DLF Mall of India and The Great India Place. It is convenient to reach from Sectors 15, 16, 27, 28, 29, 37, 44, 50, 62 and 63, Film City, Greater Noida, Greater Noida West (Noida Extension), Ghaziabad, Indirapuram and East Delhi. Meetings are by appointment, so please call or WhatsApp +91 87962 15611 before you visit.
+
+Q: Who runs Sakshi Yadav & Co.?
+A: The firm was founded and is run by CA Sakshi Yadav, a Chartered Accountant and member of the Institute of Chartered Accountants of India (ICAI). She is the Founder & Principal and the point of contact for every engagement, covering direct tax, GST, audit and assurance, corporate compliance and business advisory.
+
+Q: How do I book a consultation with CA Sakshi Yadav?
+A: Call or WhatsApp +91 87962 15611, email contact@sakshiyadavandco.in, or send the enquiry form on the Contact page with a short note on your requirement and deadline. We confirm a time for a meeting at the Sector 18, Noida office or a video call, and share a document checklist in advance.
 
 Q: How can I contact Sakshi Yadav & Co.?
 A: Call or WhatsApp +91 87962 15611, or email contact@sakshiyadavandco.in. You can also use the enquiry form on the Contact page, and we will respond within one working day.
@@ -315,7 +333,7 @@ A: As members of the ICAI, we follow its Code of Ethics, which restricts Charter
 
 ## Articles
 ### How to File ITR Online: A Complete Guide for Salaried Employees (FY 2025-26)
-URL: https://sakshiyadavandco.in/blog/how-to-file-itr-online-salaried-employees | Income Tax | Published 2025-09-15
+URL: https://www.sakshiyadavandco.in/blog/how-to-file-itr-online-salaried-employees | Income Tax | Published 2025-09-15
 
 Filing your Income Tax Return (ITR) online doesn't have to be stressful. With a bit of preparation and the right guidance, most salaried employees can get it done in under an hour. Here's a simple, plain-English walkthrough of the entire process.
 
@@ -341,7 +359,7 @@ If you have capital gains, NRI income, foreign assets, or received a tax notice 
 ---
 
 ### GST Registration in India: Who Needs It, Threshold Limits & How to Apply
-URL: https://sakshiyadavandco.in/blog/gst-registration-threshold-limits-how-to-apply | GST | Published 2025-09-08
+URL: https://www.sakshiyadavandco.in/blog/gst-registration-threshold-limits-how-to-apply | GST | Published 2025-09-08
 
 GST registration is not just a legal requirement — it's actually a business advantage if you're dealing with other registered businesses. Let's break down who needs it, what the thresholds are, and what the process looks like.
 
@@ -365,7 +383,7 @@ Important: Doing business without GST registration when you're liable is an offe
 ---
 
 ### Old Tax Regime vs New Tax Regime (FY 2025-26): Which One Saves You More?
-URL: https://sakshiyadavandco.in/blog/old-vs-new-tax-regime-which-saves-more | Income Tax | Published 2025-08-28
+URL: https://www.sakshiyadavandco.in/blog/old-vs-new-tax-regime-which-saves-more | Income Tax | Published 2025-08-28
 
 Every year, one of the most common questions we get is: "Which tax regime should I choose?" The answer depends on your income level, how many deductions you can claim, and your lifestyle. Let's lay out the facts.
 
@@ -394,7 +412,7 @@ Our advice: Do a rough calculation both ways before filing. For most salaried pe
 ---
 
 ### TDS on Salary, Rent & Professional Fees: Rates, Thresholds & Filing Guide
-URL: https://sakshiyadavandco.in/blog/tds-rates-thresholds-salary-rent-professional-fees | TDS | Published 2025-08-15
+URL: https://www.sakshiyadavandco.in/blog/tds-rates-thresholds-salary-rent-professional-fees | TDS | Published 2025-08-15
 
 Tax Deducted at Source (TDS) is a mechanism where the payer deducts tax before making a payment and deposits it with the government. It's not optional — failing to deduct or deposit TDS on time leads to penalties, disallowed business expenses, and interest charges.
 
@@ -427,7 +445,7 @@ TDS compliance might seem tedious, but it's one of the areas where businesses ge
 ---
 
 ### Received an Income Tax Notice? Here's Exactly What to Do
-URL: https://sakshiyadavandco.in/blog/income-tax-notice-what-to-do | Income Tax | Published 2025-08-05
+URL: https://www.sakshiyadavandco.in/blog/income-tax-notice-what-to-do | Income Tax | Published 2025-08-05
 
 Every year, millions of taxpayers receive income tax notices. Most people panic — but the reality is that a significant portion of these notices are automated, routine, and can be resolved easily if you respond correctly and on time.
 
@@ -452,7 +470,7 @@ Never miss the deadline. Most notices give you 15-30 days to respond. Missing th
 ---
 
 ### GSTR-1, GSTR-3B & GSTR-9: Which GST Return Do You Need to File?
-URL: https://sakshiyadavandco.in/blog/gstr-1-vs-gstr-3b-vs-gstr-9 | GST | Published 2025-07-25
+URL: https://www.sakshiyadavandco.in/blog/gstr-1-vs-gstr-3b-vs-gstr-9 | GST | Published 2025-07-25
 
 If you're newly registered under GST, the compliance calendar can feel overwhelming. GSTR-1, GSTR-3B, GSTR-9... what is each one, and when is it due? Let's cut through the confusion.
 
@@ -484,7 +502,7 @@ GST compliance is genuinely manageable when you have a system. Most businesses b
 ---
 
 ### Sole Proprietorship vs Private Limited Company vs LLP: Which Business Structure Should You Choose?
-URL: https://sakshiyadavandco.in/blog/proprietorship-vs-private-limited-vs-llp | Business Registration | Published 2025-07-10
+URL: https://www.sakshiyadavandco.in/blog/proprietorship-vs-private-limited-vs-llp | Business Registration | Published 2025-07-10
 
 One of the first decisions every new business owner faces is: what structure should I register under? Each option has different tax implications, compliance requirements, liability protection, and future fundraising potential. Here's a practical breakdown.
 
@@ -519,7 +537,7 @@ Our practical observation: Most small businesses start as proprietorships and co
 ---
 
 ### GST for Freelancers & Consultants in India: Everything You Need to Know
-URL: https://sakshiyadavandco.in/blog/gst-for-freelancers-and-consultants | GST | Published 2025-06-20
+URL: https://www.sakshiyadavandco.in/blog/gst-for-freelancers-and-consultants | GST | Published 2025-06-20
 
 Freelancers and independent consultants are one of the fastest-growing segments in India's workforce — but GST compliance for them is often misunderstood. Let's set the record straight.
 
