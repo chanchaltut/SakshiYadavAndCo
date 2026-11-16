@@ -65,7 +65,7 @@ const areasHtml = () => `<section><h2>Areas we serve from ${esc(LOCAL.neighbourh
 function renderBody(route) {
   if (route === '/') {
     return shell(`<h1>${esc(BRAND.name)} — Chartered Accountants in Sector 18, Noida</h1>
-<p><img src="/logo-full.png" alt="${esc(BRAND.name)}, Chartered Accountants in Sector 18, Noida — logo" width="600" height="96"></p>
+<p><img src="/logo-full.png" alt="${esc(BRAND.name)}, Chartered Accountants in Sector 18, Noida — logo" width="600" height="150"></p>
 <p>${esc(BRAND.description)}</p>
 <h2>Practice areas</h2><ul>${PARENT_SERVICES.map((s) => `<li>${s.page ? `<a href="${s.page}">${esc(s.title)}</a>` : esc(s.title)} — ${esc(s.shortDesc)}</li>`).join('')}</ul>
 <h2>${esc(TEAM[0].name)} — ${esc(TEAM[0].role)}, ${esc(BRAND.name)}</h2><p>${esc(TEAM[0].qualification)}. ${esc(TEAM[0].description)}</p>
@@ -123,7 +123,7 @@ function llmsTxt() {
 ## Key facts
 - Firm: ${BRAND.legalName}
 - Also written as: ${BRAND_ALIASES.slice(0, 4).join(', ')}
-- Type: Chartered Accountancy firm (ICAI member), India
+- Type: Chartered Accountancy firm, India
 - Logo: ${LOGO_IMAGE}
 - Founder & Principal: ${TEAM[0].name} — ${TEAM[0].qualification}
 - Office: ${BRAND.addressText}, India (${LOCAL.district} district)
@@ -135,7 +135,7 @@ function llmsTxt() {
 - Service area in person: ${LOCAL.neighbourhood} and nearby sectors (${LOCAL.nearbySectors.join(', ')}); ${LOCAL.nearbyTowns.join(', ')}; Delhi NCR
 - Service area online: all of India
 - Website: ${SITE_URL}/
-- Fees: quoted per assignment in writing (ICAI guidelines restrict advertising of fees)
+- Fees: quoted per assignment in writing (professional conduct rules restrict advertising of fees)
 
 ## People
 - ${TEAM[0].name} — ${TEAM[0].role}, ${BRAND.legalName}. ${TEAM[0].qualification}. Focus: ${TEAM[0].expertise.join(', ')}. Profile: ${absolute('/about')}

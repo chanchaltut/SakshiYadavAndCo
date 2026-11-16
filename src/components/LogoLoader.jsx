@@ -1,20 +1,15 @@
 import React, { useEffect, useState } from 'react';
 import { BRAND } from '../utils/constants';
+import Logo from './Logo';
 
 // Large lock-up used by the loader — rendered twice: a faded grey base and the full-colour reveal on top
 const LoaderLockup = ({ ghost = false }) => (
-  <img
-    src="/logo-full.webp"
-    alt=""
-    width="440"
-    height="70"
-    className={`block h-12 w-auto sm:h-[70px] ${ghost ? 'opacity-[0.12] grayscale' : ''}`}
-  />
+  <Logo size="lg" className={ghost ? 'opacity-[0.12] grayscale' : ''} />
 );
 
 /**
  * Full-screen intro loader: the firm's logo reveals left-to-right (clip-path),
- * the tagline fades in and a slim red progress bar fills, then the overlay fades out.
+ * the tagline fades in and a slim blue progress bar fills, then the overlay fades out.
  * Shown once per session (gated in App.jsx).
  */
 const LogoLoader = ({ onDone }) => {

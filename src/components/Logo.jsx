@@ -1,26 +1,29 @@
 import React from 'react';
-import { BRAND } from '../utils/constants';
 
-// Brand artwork lives in /public (generated from SakshiYadavAndCoLogo.webp / SakshiYadavAndCoFavicon.webp):
-//   sy-mark.webp          — SY monogram, transparent background
-//   logo-full.webp        — full lock-up for light backgrounds
-//   logo-full-light.webp  — full lock-up with white wordmark for dark backgrounds
-const LOCKUP_RATIO = 3172 / 505;
+// The firm's identity is the official CA India logo followed by the firm name.
+// /ca-india-logo.svg is the Institute's own artwork in its published colours on its white
+// background — it is never recoloured, cropped, rotated or stretched, and on dark surfaces
+// it sits on a white tile so that background is preserved.
+const CA_LOGO = '/ca-india-logo.svg';
+const CA_RATIO = 301 / 224;
 
-/**
- * SY monogram. `tile` places it on a white rounded square (same treatment as the favicon),
- * which keeps the red mark legible on dark or busy backgrounds.
- */
+const SIZES = {
+  sm: { h: 38, logo: 'h-[38px]', name: 'text-[15px]',                 sub: 'text-[8.5px] tracking-[0.2em]',                    rule: 'h-7',  gap: 'gap-2.5' },
+  md: { h: 46, logo: 'h-10 sm:h-[46px]', name: 'text-[16px] sm:text-[19px]', sub: 'text-[8.5px] sm:text-[10px] tracking-[0.2em] sm:tracking-[0.22em]', rule: 'h-8 sm:h-9', gap: 'gap-2.5 sm:gap-3.5' },
+  lg: { h: 72, logo: 'h-[52px] sm:h-[72px]', name: 'text-[21px] sm:text-[30px]', sub: 'text-[10px] sm:text-[13px] tracking-[0.22em] sm:tracking-[0.26em]', rule: 'h-10 sm:h-14', gap: 'gap-3.5 sm:gap-5' },
+};
+
+/** The CA India logo on its own. `tile` puts it on a white rounded square (hero card, portrait panel, dark bands). */
 export const LogoMark = ({ className = 'h-10 w-10', tile = false, title }) => {
   const img = (
     <img
-      src="/sy-mark.webp"
+      src={CA_LOGO}
       alt={title || ''}
       aria-hidden={title ? undefined : true}
-      width="256"
-      height="256"
+      width="301"
+      height="224"
       decoding="async"
-      className={tile ? 'h-[78%] w-[78%] object-contain' : `${className} object-contain`}
+      className={tile ? 'h-auto w-[86%] object-contain' : `${className} object-contain`}
     />
   );
   if (!tile) return img;
@@ -32,20 +35,36 @@ export const LogoMark = ({ className = 'h-10 w-10', tile = false, title }) => {
 };
 
 /**
- * Full lock-up.
+ * Full lock-up: CA India logo · firm name.
  * @param {'dark'|'light'} tone  dark = for light backgrounds, light = white wordmark for dark backgrounds
+ * @param {'sm'|'md'|'lg'} size
  */
-const Logo = ({ tone = 'dark', compact = false, className = '' }) => {
-  const height = compact ? 36 : 48;
-  return (
+const Logo = ({ tone = 'dark', size = 'md', compact = false, className = '' }) => {
+  const s = SIZES[compact ? 'sm' : size];
+  const light = tone === 'light';
+  const mark = (
     <img
-      src={tone === 'light' ? '/logo-full-light.webp' : '/logo-full.webp'}
-      alt={`${BRAND.name} — Chartered Accountants`}
-      width={Math.round(height * LOCKUP_RATIO)}
-      height={height}
+      src={CA_LOGO}
+      alt="CA India"
+      width={Math.round(s.h * CA_RATIO)}
+      height={s.h}
       decoding="async"
-      className={`block w-auto ${compact ? 'h-9' : 'h-10 sm:h-12'} ${className}`}
+      className={`block w-auto flex-shrink-0 ${s.logo}`}
     />
+  );
+  return (
+    <span className={`inline-flex items-center ${s.gap} ${className}`}>
+      {light ? <span className="flex-shrink-0 overflow-hidden rounded-xl bg-white p-1.5">{mark}</span> : mark}
+      <span className={`w-px flex-shrink-0 ${s.rule} ${light ? 'bg-white/25' : 'bg-navy-200'}`} aria-hidden="true" />
+      <span className="flex flex-col whitespace-nowrap text-left">
+        <span className={`font-display font-extrabold leading-none tracking-[-0.015em] ${s.name} ${light ? 'text-white' : 'text-navy-800'}`}>
+          Sakshi Yadav <span className={light ? 'text-brand-300' : 'text-brand-500'}>&amp; Co.</span>
+        </span>
+        <span className={`mt-[0.55em] font-bold uppercase leading-none ${s.sub} ${light ? 'text-white/65' : 'text-muted'}`}>
+          Chartered Accountants
+        </span>
+      </span>
+    </span>
   );
 };
 

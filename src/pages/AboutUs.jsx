@@ -15,7 +15,7 @@ const AboutUs = () => (
       crumbs={[{ name: 'Home', href: '/' }, { name: 'About' }]}
       eyebrow="About the Firm"
       title="Partner-led advice,"
-      accent="held to the ICAI standard."
+      accent="held to a higher standard."
       lede="Sakshi Yadav & Co. is a Chartered Accountancy firm in Sector 18, Noida — built for clients who want careful work, direct access and complete confidentiality."
     />
     <HighlightsBar />

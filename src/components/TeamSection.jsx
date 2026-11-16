@@ -5,7 +5,7 @@ import useReveal from '../hooks/useReveal';
 
 const founder = TEAM[0];
 
-// Shows the founder's portrait when TEAM[0].image is set, otherwise an engraved monogram panel
+// Shows the founder's portrait when TEAM[0].image is set, otherwise a plain panel carrying the CA India logo
 const Portrait = () =>
   founder.image ? (
     <img
@@ -15,11 +15,12 @@ const Portrait = () =>
       className="aspect-[4/5] w-full object-cover object-top"
     />
   ) : (
-    <div className="relative flex aspect-[4/5] w-full flex-col items-center justify-center overflow-hidden bg-ivory">
+    <div className="relative flex aspect-[4/5] w-full flex-col items-center justify-center overflow-hidden bg-white">
       <div className="absolute inset-6 rounded-[18px] border border-line" aria-hidden="true" />
-      <img src="/sy-mark.webp" alt="" width="256" height="256" loading="lazy" className="relative h-40 w-40 object-contain sm:h-52 sm:w-52" />
+      <img src="/ca-india-logo.svg" alt="CA India" width="301" height="224" loading="lazy" className="relative h-auto w-44 object-contain sm:w-56" />
       <span className="relative mt-6 h-px w-16 bg-brand-200" aria-hidden="true" />
-      <span className="relative mt-4 text-[11px] font-bold uppercase tracking-[0.3em] text-brand-600">Chartered Accountant</span>
+      <span className="relative mt-4 font-display text-xl font-extrabold tracking-[-0.01em] text-navy-800">{founder.name}</span>
+      <span className="relative mt-2 text-[11px] font-bold uppercase tracking-[0.3em] text-brand-600">{founder.role}</span>
     </div>
   );
 
@@ -57,8 +58,8 @@ const TeamSection = () => {
 
           <dl className="mt-10 grid gap-6 border-t border-line pt-8 sm:grid-cols-2 reveal">
             <div>
-              <dt className="text-[11px] font-bold uppercase tracking-[0.22em] text-muted">Professional body</dt>
-              <dd className="mt-2 text-[15px] font-semibold text-navy-800">The Institute of Chartered Accountants of India</dd>
+              <dt className="text-[11px] font-bold uppercase tracking-[0.22em] text-muted">Firm</dt>
+              <dd className="mt-2 text-[15px] font-semibold text-navy-800">{BRAND.legalName}</dd>
             </div>
             <div>
               <dt className="text-[11px] font-bold uppercase tracking-[0.22em] text-muted">

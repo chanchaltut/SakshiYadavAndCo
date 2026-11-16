@@ -24,7 +24,7 @@ const socials = Object.entries(BRAND.social).filter(([, url]) => url);
 const Footer = () => (
   <footer className="relative overflow-hidden bg-night text-white/60" aria-labelledby="footer-heading">
     <h2 id="footer-heading" className="sr-only">Footer</h2>
-    <div className="h-1 w-full bg-gradient-to-r from-brand-700 via-brand-400 to-brand-700" aria-hidden="true" />
+    <div className="h-1 w-full bg-gradient-to-r from-saffron-500 via-brand-400 to-leaf-500" aria-hidden="true" />
     <div className="absolute inset-0 grid-bg-dark opacity-50" aria-hidden="true" />
 
     <div className="container-x relative">
@@ -38,7 +38,7 @@ const Footer = () => (
             A Chartered Accountancy firm in Sector 18, Noida, advising individuals and businesses on taxation, audit and corporate compliance across India.
           </p>
           <p className="mt-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-white/85">
-            <i className="ri-shield-star-line" aria-hidden="true" /> Member Firm · ICAI
+            <i className="ri-map-pin-2-line" aria-hidden="true" /> Sector 18, Noida · Pan-India
           </p>
           {socials.length > 0 && (
             <ul className="mt-6 flex gap-2.5">
@@ -107,7 +107,7 @@ const Footer = () => (
         </div>
       </div>
 
-      {/* ICAI note */}
+      {/* Professional disclaimer */}
       <div className="border-t border-white/10 py-6">
         <p className="text-[12px] leading-relaxed text-white/40">
           This website is for general information only and does not constitute professional advice, advertisement or solicitation, in accordance with the guidelines of the Institute of Chartered Accountants of India. Please consult the firm before acting on any information published here.

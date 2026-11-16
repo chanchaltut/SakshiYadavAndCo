@@ -70,7 +70,7 @@ const Contact = () => {
       <section className="relative z-10 -mt-14 pb-20 sm:-mt-16 sm:pb-24">
         <div className="container-x grid gap-6 lg:grid-cols-12">
           {/* Office card */}
-          <aside className="red-gradient relative overflow-hidden rounded-[26px] p-7 text-white sm:p-9 lg:col-span-5">
+          <aside className="brand-gradient relative overflow-hidden rounded-[26px] p-7 text-white sm:p-9 lg:col-span-5">
             <div className="absolute inset-0 dot-bg-light" aria-hidden="true" />
             <div className="relative">
             <p className="eyebrow eyebrow-light">Our office</p>

@@ -15,7 +15,7 @@ export const BRAND = {
   tagline: 'Clarity in Tax. Confidence in Compliance.',
   subTagline: 'Chartered Accountants in Noida — Tax, Audit, GST & Corporate Compliance',
   description:
-    'Sakshi Yadav & Co. is a Chartered Accountancy firm in Sector 18, Noida, led by CA Sakshi Yadav (ICAI member). The firm advises individuals, startups and growing businesses on income tax, GST, TDS, audit and assurance, company incorporation, ROC compliance and financial reporting — in person in Noida and online across India.',
+    'Sakshi Yadav & Co. is a Chartered Accountancy firm in Sector 18, Noida, led by CA Sakshi Yadav. The firm advises individuals, startups and growing businesses on income tax, GST, TDS, audit and assurance, company incorporation, ROC compliance and financial reporting — in person in Noida and online across India.',
   phone: '+91 87962 15611',
   phoneE164: '+918796215611',
   whatsapp: '918796215611',
@@ -66,7 +66,7 @@ export const LOCAL = {
 }
 
 // ─── SITE FLAGS ─────────────────────────────────────────────
-// ICAI's Code of Ethics restricts Chartered Accountants from advertising
+// The professional Code of Ethics restricts Chartered Accountants from advertising
 // fees or soliciting work. Pricing stays hidden unless the firm decides otherwise.
 export const SITE_FLAGS = {
   showPricing: false,
@@ -83,7 +83,7 @@ export const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encod
 
 // ─── CREDENTIAL STRIP (verifiable facts only — no inflated counters) ──
 export const HIGHLIGHTS = [
-  { value: 'ICAI', label: 'Member Firm of Chartered Accountants', icon: 'ri-shield-star-line' },
+  { value: 'CA-led', label: 'Every File Reviewed by the Principal', icon: 'ri-shield-star-line' },
   { value: '12', label: 'Practice Areas Under One Roof', icon: 'ri-stack-line' },
   { value: 'Noida', label: 'Sector 18 Office · Delhi NCR', icon: 'ri-map-pin-2-line' },
   { value: 'Pan-India', label: 'Secure Online Engagements', icon: 'ri-global-line' },
@@ -284,7 +284,7 @@ export const SERVICES = [
     "isPopular": false,
     "badge": "",
     "shortDesc": "Turnover, net worth, export and other certificates issued and signed by a practising Chartered Accountant.",
-    "overview": "Sakshi Yadav & Co. issues all types of professional certificates required for bank loans, tenders, visa applications, and government schemes — signed by a practising Chartered Accountant (ICAI member).",
+    "overview": "Sakshi Yadav & Co. issues all types of professional certificates required for bank loans, tenders, visa applications, and government schemes — signed by a practising Chartered Accountant.",
     "services": [
       "Turnover / Revenue Certificate",
       "Net Worth Certificate",
@@ -649,8 +649,8 @@ export const PARENT_SERVICES = [
 
 // ─── WHY CHOOSE US ────────────────────────────────────────────
 export const WHY_CHOOSE_US = [
-  { icon: 'ri-shield-star-line', title: 'Chartered Accountant-Led', desc: 'Every engagement is reviewed and signed off by CA Sakshi Yadav, a member of the Institute of Chartered Accountants of India.' },
-  { icon: 'ri-scales-3-line', title: 'Independent & Ethical', desc: 'Advice governed by the ICAI Code of Ethics — objective, confidential and in your long-term interest.' },
+  { icon: 'ri-shield-star-line', title: 'Chartered Accountant-Led', desc: 'Every engagement is reviewed and signed off personally by CA Sakshi Yadav, the firm’s Founder & Principal.' },
+  { icon: 'ri-scales-3-line', title: 'Independent & Ethical', desc: 'Advice governed by the Chartered Accountants’ Code of Ethics — objective, confidential and in your long-term interest.' },
   { icon: 'ri-time-line', title: 'Deadline Discipline', desc: 'A statutory calendar for every client, so returns, audits and filings are completed well before due dates.' },
   { icon: 'ri-lock-2-line', title: 'Strict Confidentiality', desc: 'Your financial records are handled under professional secrecy obligations, with controlled document access.' },
   { icon: 'ri-map-pin-2-line', title: 'Noida Office, Pan-India Reach', desc: 'Meet us at Sector 18, Noida — or work with us securely online from anywhere in India.' },
@@ -687,11 +687,11 @@ export const ABOUT = {
   title: 'About Sakshi Yadav & Co.',
   subtitle: 'A Chartered Accountancy practice built on precision, ethics and accessibility',
   paragraphs: [
-    'Sakshi Yadav & Co. is a Chartered Accountancy firm based in Sector 18, Noida. Founded by CA Sakshi Yadav, a member of the Institute of Chartered Accountants of India (ICAI), the firm serves salaried professionals, entrepreneurs, startups, private companies, LLPs, NGOs and NRIs.',
-    'Our practice spans direct and indirect taxation, audit and assurance, company law compliance and business advisory. Every assignment is handled with the professional standards the ICAI expects — careful documentation, independent judgment and complete confidentiality.',
+    'Sakshi Yadav & Co. is a Chartered Accountancy firm based in Sector 18, Noida. Founded by CA Sakshi Yadav, the firm serves salaried professionals, entrepreneurs, startups, private companies, LLPs, NGOs and NRIs.',
+    'Our practice spans direct and indirect taxation, audit and assurance, company law compliance and business advisory. Every assignment is handled with the standards the profession demands — careful documentation, independent judgment and complete confidentiality.',
   ],
   highlights: [
-    'Led by a practising Chartered Accountant (ICAI member)',
+    'Led by a practising Chartered Accountant',
     'Office at Ansal Fortune, Sector 18, Noida',
     'In-person and secure online engagements across India',
     'Direct access to the partner handling your work',
@@ -715,7 +715,7 @@ export const FAQS = [
   {
     id: 1,
     q: 'Who is Sakshi Yadav & Co.?',
-    a: 'Sakshi Yadav & Co. is a firm of Chartered Accountants located at SF-57, Ansal Fortune, Sector 18, Noida (Uttar Pradesh 201301). The firm is led by CA Sakshi Yadav, a member of the Institute of Chartered Accountants of India (ICAI), and provides income tax, GST, TDS, audit, company incorporation, ROC compliance and advisory services.'
+    a: 'Sakshi Yadav & Co. is a firm of Chartered Accountants located at SF-57, Ansal Fortune, Sector 18, Noida (Uttar Pradesh 201301). The firm is led by CA Sakshi Yadav and provides income tax, GST, TDS, audit, company incorporation, ROC compliance and advisory services.'
   },
   {
     id: 2,
@@ -730,7 +730,7 @@ export const FAQS = [
   {
     id: 10,
     q: 'Which Chartered Accountant firm is in Sector 18, Noida?',
-    a: 'Sakshi Yadav & Co. is a Chartered Accountancy firm with its office in Sector 18 itself — SF-57, Ansal Fortune, Noida 201301, in Gautam Buddh Nagar district. It is led by CA Sakshi Yadav, a member of the ICAI, who personally reviews every file. The firm covers 12 practice areas, including income tax, GST, TDS, audit, company registration and ROC compliance, and is open Monday to Saturday, 10:00 AM to 7:00 PM. When comparing CA firms in Noida, check that the person signing your work is an ICAI member holding a Certificate of Practice, that certificates carry a UDIN you can verify, and that fees are confirmed in writing before work begins.'
+    a: 'Sakshi Yadav & Co. is a Chartered Accountancy firm with its office in Sector 18 itself — SF-57, Ansal Fortune, Noida 201301, in Gautam Buddh Nagar district. It is led by CA Sakshi Yadav, who personally reviews every file. The firm covers 12 practice areas, including income tax, GST, TDS, audit, company registration and ROC compliance, and is open Monday to Saturday, 10:00 AM to 7:00 PM. When comparing CA firms in Noida, check that the person signing your work is a practising Chartered Accountant holding a Certificate of Practice, that certificates carry a UDIN you can verify, and that fees are confirmed in writing before work begins.'
   },
   {
     id: 11,
@@ -740,7 +740,7 @@ export const FAQS = [
   {
     id: 12,
     q: 'Who runs Sakshi Yadav & Co.?',
-    a: 'The firm was founded and is run by CA Sakshi Yadav, a Chartered Accountant and member of the Institute of Chartered Accountants of India (ICAI). She is the Founder & Principal and the point of contact for every engagement, covering direct tax, GST, audit and assurance, corporate compliance and business advisory.'
+    a: 'The firm was founded and is run by CA Sakshi Yadav, a practising Chartered Accountant. She is the Founder & Principal and the point of contact for every engagement, covering direct tax, GST, audit and assurance, corporate compliance and business advisory.'
   },
   {
     id: 13,
@@ -775,7 +775,7 @@ export const FAQS = [
   {
     id: 8,
     q: 'Why does the website not list fees?',
-    a: 'As members of the ICAI, we follow its Code of Ethics, which restricts Chartered Accountants from advertising fees or soliciting work. Fees depend on the scope and complexity of each assignment, and we share a written fee proposal once we understand your requirement.'
+    a: 'Chartered Accountants follow a professional Code of Ethics that restricts advertising fees or soliciting work. Fees depend on the scope and complexity of each assignment, and we share a written fee proposal once we understand your requirement.'
   },
 ]
 
@@ -794,7 +794,7 @@ export const SERVICE_FAQS = {
   'tax-audit': [
     { q: 'When is a tax audit under section 44AB required?', a: 'A tax audit is required when business turnover exceeds ₹1 crore (₹10 crore if cash receipts and payments are each within 5% of the total), when professional receipts exceed ₹50 lakh, or when presumptive-taxation cases declare lower profits than prescribed.' },
     { q: 'What is the due date for the tax audit report?', a: 'The tax audit report in Form 3CA/3CB with Form 3CD is ordinarily due by 30 September following the end of the financial year, one month before the return due date of 31 October.' },
-    { q: 'Who can conduct a tax audit?', a: 'Only a practising Chartered Accountant holding a Certificate of Practice from the ICAI can conduct a tax audit and sign the audit report.' },
+    { q: 'Who can conduct a tax audit?', a: 'Only a practising Chartered Accountant holding a Certificate of Practice can conduct a tax audit and sign the audit report.' },
   ],
   'tds-compliance': [
     { q: 'What are the due dates for TDS returns?', a: 'Quarterly TDS returns are due on 31 July, 31 October and 31 January for the first three quarters, and 31 May for the fourth quarter. TDS deducted must be deposited by the 7th of the following month (30 April for March).' },
@@ -818,7 +818,7 @@ export const SERVICE_FAQS = {
   ],
   'ca-certificates': [
     { q: 'Which certificates can a Chartered Accountant issue?', a: 'Common certificates include net worth, turnover, solvency, fund-utilisation, Form 15CB for foreign remittances, and certificates required for visas, tenders, bank loans and regulatory filings.' },
-    { q: 'Is a CA certificate UDIN-verified?', a: 'Yes. Every certificate we sign carries a Unique Document Identification Number (UDIN) generated on the ICAI portal, which any third party can verify online.' },
+    { q: 'Is a CA certificate UDIN-verified?', a: 'Yes. Every certificate we sign carries a Unique Document Identification Number (UDIN), which any third party can verify online.' },
     { q: 'How quickly can a net worth certificate be issued?', a: 'Once supporting documents such as asset valuations, bank statements and ITRs are received, a net worth certificate is usually issued within 1–2 working days.' },
   ],
   'loan-documentation': [
@@ -839,11 +839,11 @@ export const TEAM = [
     name: 'CA Sakshi Yadav',
     shortName: 'Sakshi Yadav',
     role: 'Founder & Principal',
-    qualification: 'Chartered Accountant · Member, ICAI',
+    qualification: 'Chartered Accountant',
     description:
-      'Sakshi Yadav is a Chartered Accountant and a member of the Institute of Chartered Accountants of India. She founded Sakshi Yadav & Co. to offer businesses and individuals in Noida and across India the kind of attentive, partner-led advice usually reserved for large firms. Her practice covers direct and indirect taxation, audit and assurance, corporate compliance and business advisory.',
+      'Sakshi Yadav is a practising Chartered Accountant. She founded Sakshi Yadav & Co. to offer businesses and individuals in Noida and across India the kind of attentive, partner-led advice usually reserved for large firms. Her practice covers direct and indirect taxation, audit and assurance, corporate compliance and business advisory.',
     expertise: ['Direct Tax', 'GST', 'Audit & Assurance', 'Corporate Compliance', 'Business Advisory'],
-    // Add her ICAI membership number, LinkedIn URL and portrait when available — empty values are hidden
+    // Add her membership number, LinkedIn URL and portrait when available — empty values are hidden
     membershipNo: '',
     linkedin: '',
     image: '',

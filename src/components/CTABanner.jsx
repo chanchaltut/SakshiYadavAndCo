@@ -4,7 +4,7 @@ import { BRAND, whatsappLink } from '../utils/constants';
 const CTABanner = () => (
   <section className="pb-20 sm:pb-24" aria-label="Contact the firm">
     <div className="container-x">
-      <div className="red-gradient relative overflow-hidden rounded-[28px] px-6 py-16 text-center sm:px-12 sm:py-20">
+      <div className="brand-gradient relative overflow-hidden rounded-[28px] px-6 py-16 text-center sm:px-12 sm:py-20">
         <div className="absolute inset-0 dot-bg-light" aria-hidden="true" />
         <div className="absolute -right-24 -top-24 h-72 w-72 rounded-full border-[40px] border-white/[0.06]" aria-hidden="true" />
         <div className="absolute -bottom-28 -left-20 h-80 w-80 rounded-full border-[48px] border-white/[0.05]" aria-hidden="true" />

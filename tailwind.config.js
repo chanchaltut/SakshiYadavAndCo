@@ -10,36 +10,40 @@ export default {
         'xs': '475px',
       },
       colors: {
-        // Sakshi Yadav & Co. — Corporate Red & White
+        // Sakshi Yadav & Co. — palette taken from the official CA India logo
+        // (blue #145886 · saffron #F37920 · green #55B848, always on white)
         brand: {
-          50:  '#FDF2F4',
-          100: '#FBE3E7',
-          200: '#F5C2CA',
-          300: '#EC94A2',
-          400: '#DD5A6F',
-          500: '#C01530',   // PRIMARY — refined corporate crimson
-          600: '#9E0E25',   // hover / deeper red
-          700: '#860B1F',
-          800: '#6B0A1A',
-          900: '#4D0713',
+          50:  '#F1F6FA',
+          100: '#E0ECF4',
+          200: '#BFD7E8',
+          300: '#8DB8D6',
+          400: '#4C8FBB',
+          500: '#145886',   // PRIMARY — CA India blue
+          600: '#104A72',   // hover / deeper blue
+          700: '#0D3D5F',
+          800: '#0A304B',
+          900: '#072336',
         },
         navy: {
-          50:  '#F5F6FA',
-          100: '#E8EBF2',
-          200: '#CDD3E0',
-          300: '#9CA5BA',
-          400: '#6B7489',
-          500: '#4A5268',
-          600: '#2F3850',
-          700: '#1B2540',
-          800: '#0A132B',   // PRIMARY text / headings
-          900: '#070E21',
-          950: '#040817',
+          50:  '#F4F7FA',
+          100: '#E6ECF2',
+          200: '#CBD6E1',
+          300: '#9AABBC',
+          400: '#68798B',
+          500: '#47586A',
+          600: '#2D3F52',
+          700: '#1A2D41',
+          800: '#0B1E30',   // PRIMARY text / headings
+          900: '#071725',
+          950: '#040F19',
         },
-        ivory: '#FBFAF7',
+        // Accents from the logo's tick mark — used sparingly
+        saffron: { 300: '#FBC08A', 400: '#F79A4F', 500: '#F37920', 600: '#D9640F' },
+        leaf:    { 400: '#7CCB71', 500: '#55B848', 600: '#3F9A34' },
+        ivory: '#F8FAFC',
         paper: '#FFFFFF',
-        line:  '#EDE7E8',
-        muted: '#667085',
+        line:  '#E3E9EF',
+        muted: '#5F6E7E',
         whatsapp: '#25D366',
       },
       fontFamily: {
@@ -50,9 +54,9 @@ export default {
         eyebrow: '0.16em',
       },
       boxShadow: {
-        'soft':  '0 1px 2px rgba(10,19,43,0.04), 0 8px 24px -12px rgba(10,19,43,0.10)',
-        'lift':  '0 2px 4px rgba(10,19,43,0.04), 0 24px 48px -20px rgba(10,19,43,0.22)',
-        'brand': '0 12px 32px -12px rgba(192,21,48,0.45)',
+        'soft':  '0 1px 2px rgba(11,30,48,0.04), 0 8px 24px -12px rgba(11,30,48,0.10)',
+        'lift':  '0 2px 4px rgba(11,30,48,0.04), 0 24px 48px -20px rgba(11,30,48,0.22)',
+        'brand': '0 12px 32px -12px rgba(20,88,134,0.45)',
       },
       keyframes: {
         marquee: {

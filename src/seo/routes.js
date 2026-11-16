@@ -34,8 +34,6 @@ const WEBSITE_ID = `${SITE_URL}/#website`
 const founder = TEAM[0]
 const sameAs = Object.values(BRAND.social).filter(Boolean)
 
-const ICAI = { '@type': 'Organization', name: 'The Institute of Chartered Accountants of India', alternateName: 'ICAI', url: 'https://www.icai.org' }
-
 // Where the firm works: its own neighbourhood first, then the city, district and region
 const AREA_SERVED = [
   { '@type': 'Place', name: LOCAL.neighbourhood },
@@ -116,7 +114,6 @@ export const siteGraph = () => ({
       }],
       founder: { '@id': PERSON_ID },
       employee: { '@id': PERSON_ID },
-      memberOf: ICAI,
       knowsAbout: [
         'Income Tax Return Filing', 'Tax Planning', 'GST Registration', 'GST Returns', 'GST Advisory',
         'TDS Compliance', 'Tax Audit', 'Statutory Audit', 'Internal Audit', 'Company Incorporation',
@@ -159,11 +156,9 @@ export const siteGraph = () => ({
       ...(founder.image ? { image: founder.image.startsWith('http') ? founder.image : `${SITE_URL}${founder.image}` } : {}),
       hasCredential: {
         '@type': 'EducationalOccupationalCredential',
-        credentialCategory: 'Professional Membership',
+        credentialCategory: 'Professional Qualification',
         name: 'Chartered Accountant',
-        recognizedBy: ICAI,
       },
-      memberOf: ICAI,
       knowsAbout: founder.expertise,
       ...(founder.linkedin ? { sameAs: [founder.linkedin] } : {}),
     },
@@ -219,7 +214,7 @@ const KEYWORDS_BASE = 'Sakshi Yadav & Co, Sakshi Yadav and Co, CA Sakshi Yadav, 
 const staticRoutes = {
   '/': {
     title: `${BRAND.name} | Chartered Accountants in Sector 18, Noida`,
-    description: `${BRAND.name} — Chartered Accountants at Ansal Fortune, Sector 18, Noida, led by CA Sakshi Yadav (ICAI). Income tax, GST, audit, company registration and ROC compliance.`,
+    description: `${BRAND.name} — Chartered Accountants at Ansal Fortune, Sector 18, Noida, led by CA Sakshi Yadav. Income tax, GST, audit, company registration and ROC compliance.`,
     keywords: `${KEYWORDS_BASE}, income tax return filing Noida, GST registration Noida, tax audit Noida, company registration Noida, ROC compliance, TDS return filing`,
     changefreq: 'weekly',
     priority: '1.0',
@@ -274,7 +269,7 @@ const staticRoutes = {
   },
   '/terms-conditions': {
     title: `Terms of Use & Disclaimer | ${BRAND.name}`,
-    description: `Terms governing the use of the ${BRAND.name} website, including the ICAI disclaimer on information provided.`,
+    description: `Terms governing the use of the ${BRAND.name} website, including the disclaimer on information provided.`,
     changefreq: 'yearly',
     priority: '0.3',
     breadcrumb: [{ name: 'Home', path: '/' }, { name: 'Terms', path: '/terms-conditions' }],

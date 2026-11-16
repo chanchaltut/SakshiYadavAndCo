@@ -4,7 +4,7 @@ import { HERO, BRAND, whatsappLink } from '../utils/constants';
 import { LogoMark } from './Logo';
 
 const proofPoints = [
-  { icon: 'ri-shield-star-line', text: 'ICAI Member Firm' },
+  { icon: 'ri-shield-star-line', text: 'Chartered Accountants' },
   { icon: 'ri-user-star-line', text: 'Partner-led Engagements' },
   { icon: 'ri-lock-2-line', text: 'Strictly Confidential' },
   { icon: 'ri-global-line', text: 'Noida · Pan-India' },
@@ -23,14 +23,14 @@ const HeroVisual = () => (
     <div className="glass-dark relative rounded-[28px] p-6 animate-float-slow">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <LogoMark className="h-10 w-10" tile />
+          <LogoMark className="h-11 w-11" tile />
           <div>
             <p className="font-display text-[15px] font-bold text-white">Compliance Desk</p>
             <p className="text-[11px] text-white/55">Handled end-to-end</p>
           </div>
         </div>
         <span className="flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.08] px-3 py-1 text-[11px] font-semibold text-white/85">
-          <span className="h-1.5 w-1.5 rounded-full bg-white" /> Active
+          <span className="h-1.5 w-1.5 rounded-full bg-leaf-400" /> Active
         </span>
       </div>
 
@@ -44,7 +44,7 @@ const HeroVisual = () => (
               <span className="block text-[13.5px] font-semibold text-white">{d.title}</span>
               <span className="block text-[11.5px] text-white/50">{d.sub}</span>
             </span>
-            <i className="ri-checkbox-circle-fill text-xl text-white/70" />
+            <i className="ri-checkbox-circle-fill text-xl text-leaf-400" />
           </li>
         ))}
       </ul>
@@ -87,7 +87,7 @@ const Hero = () => (
     </div>
     <div className="absolute inset-0 grid-bg-dark" aria-hidden="true" />
     <div className="pointer-events-none absolute -left-32 top-1/3 h-[28rem] w-[28rem] rounded-full bg-brand-500/25 blur-3xl animate-blob" aria-hidden="true" />
-    <div className="pointer-events-none absolute right-0 top-10 h-[22rem] w-[22rem] rounded-full bg-[#5B3BFF]/10 blur-3xl animate-blob [animation-delay:-8s]" aria-hidden="true" />
+    <div className="pointer-events-none absolute right-0 top-10 h-[22rem] w-[22rem] rounded-full bg-saffron-500/[0.07] blur-3xl animate-blob [animation-delay:-8s]" aria-hidden="true" />
 
     <div className="container-x relative grid items-center gap-16 pb-36 pt-40 sm:pb-40 sm:pt-44 lg:grid-cols-12 lg:pb-44 lg:pt-48">
       <div className="text-center lg:col-span-7 lg:text-left">
@@ -138,7 +138,7 @@ const Hero = () => (
     </div>
 
     {/* Soft fade into the page below */}
-    <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-transparent to-[#040817]/40" aria-hidden="true" />
+    <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-transparent to-navy-950/40" aria-hidden="true" />
   </section>
 );
 

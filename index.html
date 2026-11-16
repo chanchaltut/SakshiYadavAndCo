@@ -13,7 +13,7 @@
 
     <meta name="author" content="Sakshi Yadav &amp; Co., Chartered Accountants" />
     <meta name="publisher" content="Sakshi Yadav &amp; Co." />
-    <meta name="theme-color" content="#C01530" />
+    <meta name="theme-color" content="#145886" />
     <meta name="color-scheme" content="light" />
     <meta name="format-detection" content="telephone=yes" />
     <meta name="apple-mobile-web-app-title" content="Sakshi Yadav &amp; Co." />
@@ -35,7 +35,7 @@
     <link rel="manifest" href="/manifest.json" />
 
     <!-- Performance -->
-    <link rel="preload" as="image" href="/logo-full.webp" type="image/webp" />
+    <link rel="preload" as="image" href="/ca-india-logo.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
@@ -50,16 +50,20 @@
       html.booting, html.booting body { overflow: hidden; }
       #boot { position: fixed; inset: 0; z-index: 2147483000; display: flex; align-items: center; justify-content: center; background: #fff; transition: opacity .35s ease; }
       #boot.boot-out { opacity: 0; pointer-events: none; }
-      #boot .bl { display: block; height: 70px; width: auto; opacity: .12; filter: grayscale(1); }
-      #boot .bb { position: absolute; bottom: 48px; left: 50%; width: 160px; height: 2px; margin-left: -80px; border-radius: 2px; background: #FBE3E7; }
-      @media (max-width: 639px) { #boot .bl { height: 48px; } }
+      #boot .bl { display: flex; align-items: center; gap: 20px; opacity: .12; filter: grayscale(1); font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif; color: #0B1E30; white-space: nowrap; }
+      #boot .bl img { display: block; height: 72px; width: auto; }
+      #boot .bl i { width: 1px; height: 56px; background: #CBD6E1; }
+      #boot .bl b { display: block; font-size: 30px; font-weight: 800; line-height: 1; letter-spacing: -0.015em; }
+      #boot .bl small { display: block; margin-top: 16px; font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 700; line-height: 1; letter-spacing: 0.26em; text-transform: uppercase; }
+      #boot .bb { position: absolute; bottom: 48px; left: 50%; width: 160px; height: 2px; margin-left: -80px; border-radius: 2px; background: #E0ECF4; }
+      @media (max-width: 639px) { #boot .bl { gap: 14px; } #boot .bl img { height: 52px; } #boot .bl i { height: 40px; } #boot .bl b { font-size: 21px; } #boot .bl small { margin-top: 11px; font-size: 10px; letter-spacing: 0.22em; } }
     </style>
     <noscript><style>#boot { display: none; } html.booting, html.booting body { overflow: auto; }</style></noscript>
   </head>
 
   <body>
     <div id="boot" aria-hidden="true">
-      <img class="bl" src="/logo-full.webp" alt="" width="440" height="70" />
+      <div class="bl"><img src="/ca-india-logo.svg" alt="" width="97" height="72" /><i></i><span><b>Sakshi Yadav &amp; Co.</b><small>Chartered Accountants</small></span></div>
       <div class="bb"></div>
     </div>
     <!-- Safety net: never leave the splash up if the app fails to start -->

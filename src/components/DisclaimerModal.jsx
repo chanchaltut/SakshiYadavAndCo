@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import Logo from './Logo';
 import { BRAND } from '../utils/constants';
 
-// ICAI disclaimer — Chartered Accountants may not advertise or solicit work,
+// Professional disclaimer — Chartered Accountants may not advertise or solicit work,
 // so visitors confirm they are seeking information of their own accord.
 const STORAGE_KEY = 'syc_disclaimer_v1';
 
@@ -63,7 +63,7 @@ const DisclaimerModal = () => {
           <h2 id="disclaimer-title" className="font-display text-2xl font-extrabold text-navy-800 sm:text-3xl">Disclaimer</h2>
           <div className="mt-4 space-y-3 text-[14px] leading-relaxed text-navy-600">
             <p>
-              As per the guidelines of the Institute of Chartered Accountants of India (ICAI), Chartered Accountants are not permitted to solicit work or advertise. By clicking <strong className="text-navy-800">“I Agree”</strong> below, you acknowledge that:
+              As per the guidelines of the Institute of Chartered Accountants of India, Chartered Accountants are not permitted to solicit work or advertise. By clicking <strong className="text-navy-800">“I Agree”</strong> below, you acknowledge that:
             </p>
             <ul className="list-disc space-y-2 pl-5 marker:text-brand-500">
               <li>there has been no advertisement, personal communication, solicitation, invitation or inducement of any sort from {BRAND.name} or any of its members to solicit work through this website;</li>

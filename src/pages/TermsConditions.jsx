@@ -3,7 +3,7 @@ import LegalPage from '../components/LegalPage';
 import { BRAND } from '../utils/constants';
 
 const sections = [
-  { title: 'ICAI disclaimer', body: [
+  { title: 'Professional disclaimer', body: [
     'As per the guidelines of the Institute of Chartered Accountants of India, Chartered Accountants are not permitted to solicit work or advertise. By using this website you acknowledge that:',
     [
       `there has been no advertisement, personal communication, solicitation, invitation or inducement of any sort from ${BRAND.name} or any of its members to solicit work through this website;`,

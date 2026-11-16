@@ -2,44 +2,47 @@
 <html>
 <head>
 <meta charset="utf-8">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=block">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 1200px; height: 630px; overflow: hidden; }
-  body { position: relative; font-family: Inter, sans-serif; color: #0B1430; background: #FBFAF7; }
+  body { position: relative; font-family: Inter, sans-serif; color: #0B1E30; background: #F8FAFC; }
 
-  /* ── Left: ivory letterhead ── */
+  /* ── Left: white letterhead ── */
   .sheet {
     position: absolute; left: 0; top: 0; bottom: 0; width: 792px;
     padding: 56px 56px 0 68px; display: flex; flex-direction: column;
-    background:
-      radial-gradient(620px 420px at 0% 0%, rgba(192,21,48,0.055), transparent 70%),
-      linear-gradient(180deg, #FFFFFF 0%, #FBFAF7 100%);
+    background: #FFFFFF; /* the CA India logo must sit on plain white */
   }
-  .lockup { height: 78px; width: auto; align-self: flex-start; }
+  .lockup { display: flex; align-items: center; gap: 22px; align-self: flex-start; white-space: nowrap; }
+  .lockup img { height: 92px; width: auto; }
+  .lockup i { width: 1.5px; height: 70px; background: #CBD6E1; }
+  .lockup b { display: block; font: 800 36px/1 'Plus Jakarta Sans', sans-serif; letter-spacing: -0.5px; color: #0B1E30; }
+  .lockup b span { color: #145886; }
+  .lockup small { display: block; margin-top: 14px; font: 700 13.5px/1 Inter, sans-serif; letter-spacing: 4px; text-transform: uppercase; color: #5F6E7E; }
   .label {
-    margin-top: 80px; display: flex; align-items: center; gap: 14px;
-    font-size: 15px; font-weight: 700; letter-spacing: 3.2px; text-transform: uppercase; color: #A3112A;
+    margin-top: 66px; display: flex; align-items: center; gap: 14px;
+    font-size: 15px; font-weight: 700; letter-spacing: 3.2px; text-transform: uppercase; color: #145886;
   }
-  .label::before { content: ''; width: 44px; height: 2px; background: #C01530; }
+  .label::before { content: ''; width: 44px; height: 2px; background: #F37920; }
   h1 {
     margin-top: 20px;
     font-family: 'Playfair Display', Georgia, serif; font-weight: 700;
-    font-size: 57px; line-height: 1.14; letter-spacing: -1.2px; color: #0B1430; white-space: nowrap;
+    font-size: 57px; line-height: 1.14; letter-spacing: -1.2px; color: #0B1E30; white-space: nowrap;
   }
-  h1 em { display: block; font-style: italic; font-weight: 600; color: #B01329; }
-  .services { margin-top: 30px; font-size: 21px; font-weight: 500; color: #475069; white-space: nowrap; }
-  .services b { color: #C01530; font-weight: 700; margin: 0 10px; }
+  h1 em { display: block; font-style: italic; font-weight: 600; color: #145886; }
+  .services { margin-top: 30px; font-size: 21px; font-weight: 500; color: #47586A; white-space: nowrap; }
+  .services b { color: #F37920; font-weight: 700; margin: 0 10px; }
 
   .contact {
     margin-top: auto; height: 96px; display: flex; align-items: center; gap: 38px;
-    border-top: 1px solid #E6E0DC;
-    font-size: 20px; font-weight: 600; color: #0B1430;
+    border-top: 1px solid #E3E9EF;
+    font-size: 20px; font-weight: 600; color: #0B1E30;
   }
   .contact div { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
-  .contact svg { width: 22px; height: 22px; flex: none; stroke: #C01530; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  .contact svg { width: 22px; height: 22px; flex: none; stroke: #145886; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
 
-  /* ── Right: crimson seal panel ── */
+  /* ── Right: blue seal panel ── */
   .panel {
     position: absolute; right: 0; top: 0; bottom: 0; width: 408px; overflow: hidden;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
@@ -47,7 +50,7 @@
     background:
       radial-gradient(520px 420px at 80% 0%, rgba(255,255,255,0.16), transparent 62%),
       radial-gradient(520px 460px at 10% 105%, rgba(0,0,0,0.34), transparent 65%),
-      linear-gradient(155deg, #B5132D 0%, #8E0E22 52%, #640817 100%);
+      linear-gradient(155deg, #1B6BA1 0%, #145886 48%, #0A304B 100%);
   }
   .panel::before { /* fine pinstripe, like a ledger */
     content: ''; position: absolute; inset: 0;
@@ -62,20 +65,20 @@
   .seal .disc {
     position: absolute; inset: 44px; border-radius: 50%; background: #fff;
     display: flex; align-items: center; justify-content: center;
-    box-shadow: 0 18px 40px rgba(40,3,10,0.38);
+    box-shadow: 0 18px 40px rgba(4,15,25,0.4);
   }
-  .seal .disc img { width: 132px; height: 132px; }
+  .seal .disc img { width: 132px; height: auto; }
   .lead { position: relative; margin-top: 30px; }
   .lead small { display: block; font-size: 13px; font-weight: 600; letter-spacing: 3.4px; text-transform: uppercase; color: rgba(255,255,255,0.74); }
   .lead strong { display: block; margin-top: 8px; font-family: 'Playfair Display', Georgia, serif; font-size: 34px; font-weight: 600; letter-spacing: -0.3px; }
   .lead span { display: block; margin-top: 10px; font-size: 16px; font-weight: 500; color: rgba(255,255,255,0.86); }
 
-  .edge { position: absolute; left: 0; right: 408px; bottom: 0; height: 7px; background: linear-gradient(90deg, #640817, #C01530 55%, #8E0E22); }
+  .edge { position: absolute; left: 0; right: 408px; bottom: 0; height: 7px; background: linear-gradient(90deg, #F37920, #145886 50%, #55B848); }
 </style>
 </head>
 <body>
   <div class="sheet">
-    <img class="lockup" src="../../public/logo-full.webp" alt="">
+    <div class="lockup"><img src="../../public/ca-india-logo.svg" alt=""><i></i><div><b>Sakshi Yadav <span>&amp; Co.</span></b><small>Chartered Accountants</small></div></div>
     <div class="label">Sector 18, Noida · Delhi NCR</div>
     <h1>Clarity in tax.<em>Confidence in compliance.</em></h1>
     <div class="services">Income Tax<b>·</b>GST<b>·</b>Audit<b>·</b>TDS<b>·</b>Company Registration<b>·</b>ROC</div>
@@ -106,12 +109,12 @@
         <circle cx="19" cy="136" r="2.6" fill="rgba(255,255,255,0.8)"/>
         <circle cx="253" cy="136" r="2.6" fill="rgba(255,255,255,0.8)"/>
       </svg>
-      <div class="disc"><img src="../../public/sy-mark.png" alt=""></div>
+      <div class="disc"><img src="../../public/ca-india-logo.svg" alt=""></div>
     </div>
     <div class="lead">
       <small>Led by</small>
       <strong>CA Sakshi Yadav</strong>
-      <span>Member, ICAI</span>
+      <span>Founder &amp; Principal</span>
     </div>
   </div>
 </body>

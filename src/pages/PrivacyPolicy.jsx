@@ -18,7 +18,7 @@ const sections = [
     [
       'To respond to your enquiry and arrange a consultation you have requested.',
       'To deliver professional services once you have engaged the firm, including statutory filings on government portals.',
-      'To comply with legal, regulatory and professional obligations, including those prescribed by the Institute of Chartered Accountants of India.',
+      'To comply with legal, regulatory and professional obligations that apply to Chartered Accountants.',
       'To maintain the security and performance of this website.',
     ],
     'We do not sell or rent personal data, and we do not use it for unsolicited marketing.',
@@ -27,13 +27,13 @@ const sections = [
     'Personal data is shared only where necessary — with government authorities and portals when filing on your behalf, with service providers that host or deliver our website and email (bound by confidentiality), or where required by law.',
   ] },
   { title: 'Retention', body: [
-    'Enquiry data is kept only as long as needed to respond to you. Engagement records are retained for the periods required under tax laws, company law and ICAI requirements, after which they are securely deleted.',
+    'Enquiry data is kept only as long as needed to respond to you. Engagement records are retained for the periods required under tax laws, company law and professional regulations, after which they are securely deleted.',
   ] },
   { title: 'Your rights', body: [
     'Under the DPDP Act you may request access to, correction or erasure of your personal data, withdraw consent, and nominate another person to exercise these rights. To do so, write to us at the email below. You may also approach the Data Protection Board of India if a grievance is not resolved.',
   ] },
   { title: 'Security and professional confidentiality', body: [
-    'In addition to reasonable technical and organisational safeguards, information received in the course of professional engagements is protected by the confidentiality obligations in the Chartered Accountants Act, 1949 and the ICAI Code of Ethics.',
+    'In addition to reasonable technical and organisational safeguards, information received in the course of professional engagements is protected by the confidentiality obligations in the Chartered Accountants Act, 1949 and the profession’s Code of Ethics.',
   ] },
   { title: 'Cookies and third-party content', body: [
     'This website uses browser storage only to remember your acceptance of the disclaimer. Embedded content such as Google Maps and links to WhatsApp are governed by those providers’ own privacy policies.',
