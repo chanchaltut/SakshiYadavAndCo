@@ -1,23 +1,24 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { TEAM, BRAND, whatsappLink } from '../utils/constants';
+import Logo from './Logo';
 import useReveal from '../hooks/useReveal';
 
 const founder = TEAM[0];
 
-// Shows the founder's portrait when TEAM[0].image is set, otherwise a plain panel carrying the CA India logo
+// Shows the founder's portrait when TEAM[0].image is set, otherwise a plain panel carrying the AIO Tax Solutions logo
 const Portrait = () =>
   founder.image ? (
     <img
       src={founder.image}
-      alt={`${founder.name}, ${founder.role} of ${BRAND.name}`}
+      alt={`${founder.name}, ${founder.role} of ${BRAND.name}, Sector 18, Noida`}
       loading="lazy"
       className="aspect-[4/5] w-full object-cover object-top"
     />
   ) : (
     <div className="relative flex aspect-[4/5] w-full flex-col items-center justify-center overflow-hidden bg-white">
       <div className="absolute inset-6 rounded-[18px] border border-line" aria-hidden="true" />
-      <img src="/ca-india-logo.svg" alt="CA India" width="301" height="224" loading="lazy" className="relative h-auto w-44 object-contain sm:w-56" />
+      <Logo size="lg" className="relative" />
       <span className="relative mt-6 h-px w-16 bg-brand-200" aria-hidden="true" />
       <span className="relative mt-4 font-display text-xl font-extrabold tracking-[-0.01em] text-navy-800">{founder.name}</span>
       <span className="relative mt-2 text-[11px] font-bold uppercase tracking-[0.3em] text-brand-600">{founder.role}</span>

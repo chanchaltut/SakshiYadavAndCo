@@ -9,7 +9,7 @@ const LoaderLockup = ({ ghost = false }) => (
 
 /**
  * Full-screen intro loader: the firm's logo reveals left-to-right (clip-path),
- * the tagline fades in and a slim blue progress bar fills, then the overlay fades out.
+ * the tagline fades in and a slim navy progress bar fills, then the overlay fades out.
  * Shown once per session (gated in App.jsx).
  */
 const LogoLoader = ({ onDone }) => {
@@ -56,7 +56,7 @@ const LogoLoader = ({ onDone }) => {
           transition: 'opacity 0.5s ease 1.2s, transform 0.5s ease 1.2s',
         }}
       >
-        Clarity in tax. Confidence in compliance.
+        {BRAND.tagline}
       </p>
 
       {/* Progress bar */}

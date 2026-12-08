@@ -1,15 +1,16 @@
 <!doctype html>
-<!-- Raster of the firm lock-up (CA India logo · firm name) for schema.org / image search: 1200×300 -->
+<!-- Raster of the horizontal lock-up (mark · AIO / TAX SOLUTIONS) for schema.org / image search: 1200×300.
+     Same geometry as src/components/Logo.jsx: font-size = mark height, everything else in em. -->
 <html><head><meta charset="utf-8">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Plus+Jakarta+Sans:wght@800&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=block">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 1200px; height: 300px; overflow: hidden; background: #fff; }
-  body { display: flex; align-items: center; justify-content: center; gap: 44px; color: #0B1E30; white-space: nowrap; }
-  img { height: 200px; width: auto; }
-  i { width: 2px; height: 150px; background: #CBD6E1; }
-  b { display: block; font: 800 76px/1 'Plus Jakarta Sans', sans-serif; letter-spacing: -1.2px; }
-  b span { color: #145886; }
-  small { display: block; margin-top: 30px; font: 700 28px/1 Inter, sans-serif; letter-spacing: 8.4px; text-transform: uppercase; color: #5F6E7E; }
+  body { display: flex; align-items: center; justify-content: center; }
+  .lk { display: flex; align-items: center; gap: .25em; font: 700 200px/1 Montserrat, sans-serif; color: #003C70; white-space: nowrap; }
+  .lk img { height: 1em; width: auto; display: block; }
+  .lk span { display: flex; flex-direction: column; align-items: center; }
+  .lk b { font-size: .833em; line-height: .74; letter-spacing: -0.01em; }
+  .lk small { margin-top: .7em; margin-right: -.32em; font-size: .1875em; line-height: .74; letter-spacing: .32em; }
 </style></head>
-<body><img src="../../public/ca-india-logo.svg" alt=""><i></i><div><b>Sakshi Yadav <span>&amp; Co.</span></b><small>Chartered Accountants</small></div></body></html>
+<body><div class="lk"><img src="../../public/aio-mark.svg" alt=""><span><b>AIO</b><small>TAX SOLUTIONS</small></span></div></body></html>

@@ -1,67 +1,64 @@
 import React from 'react';
 
-// The firm's identity is the official CA India logo followed by the firm name.
-// /ca-india-logo.svg is the Institute's own artwork in its published colours on its white
-// background — it is never recoloured, cropped, rotated or stretched, and on dark surfaces
-// it sits on a white tile so that background is preserved.
-const CA_LOGO = '/ca-india-logo.svg';
-const CA_RATIO = 301 / 224;
+// AIO Tax Solutions identity: the hexagon bar-chart mark (same artwork as /aio-mark.svg),
+// followed by the wordmark — "AIO" set over a letter-spaced "TAX SOLUTIONS", centred on each
+// other exactly as in the master logo. The mark uses currentColor so it can be navy on light
+// surfaces and white on dark ones.
+const MARK_PATH =
+  'M125 0 186.22 36.12 162.22 56.96 125 35 30 91.05 30 207.7 49 218.91 49 156 87 128.6 87 241.33 106 252.54 106 175 144 141.99 144 252.54 163 241.33 163 125.49 201 92.48 201 218.91 220 207.7 220 75.98 233.66 64.06 250 73.75 250 225 125 298.75 0 225 0 73.75ZM106 121.3 213.46 27.96 197.5 12 250 12 250 64.5 233.9 48.4 106 159.5Z';
 
+// Font size of the lock-up = height of the mark; everything inside is sized in em from it
 const SIZES = {
-  sm: { h: 38, logo: 'h-[38px]', name: 'text-[15px]',                 sub: 'text-[8.5px] tracking-[0.2em]',                    rule: 'h-7',  gap: 'gap-2.5' },
-  md: { h: 46, logo: 'h-10 sm:h-[46px]', name: 'text-[16px] sm:text-[19px]', sub: 'text-[8.5px] sm:text-[10px] tracking-[0.2em] sm:tracking-[0.22em]', rule: 'h-8 sm:h-9', gap: 'gap-2.5 sm:gap-3.5' },
-  lg: { h: 72, logo: 'h-[52px] sm:h-[72px]', name: 'text-[21px] sm:text-[30px]', sub: 'text-[10px] sm:text-[13px] tracking-[0.22em] sm:tracking-[0.26em]', rule: 'h-10 sm:h-14', gap: 'gap-3.5 sm:gap-5' },
+  sm: 'text-[36px]',
+  md: 'text-[40px] sm:text-[48px]',
+  lg: 'text-[64px] sm:text-[92px]',
 };
 
-/** The CA India logo on its own. `tile` puts it on a white rounded square (hero card, portrait panel, dark bands). */
+/** The hexagon mark on its own. `tile` puts it on a white rounded square (dark cards, portrait panel). */
 export const LogoMark = ({ className = 'h-10 w-10', tile = false, title }) => {
-  const img = (
-    <img
-      src={CA_LOGO}
-      alt={title || ''}
+  const svg = (
+    <svg
+      viewBox="0 0 250 298.75"
+      role={title ? 'img' : undefined}
+      aria-label={title}
       aria-hidden={title ? undefined : true}
-      width="301"
-      height="224"
-      decoding="async"
-      className={tile ? 'h-auto w-[86%] object-contain' : `${className} object-contain`}
-    />
+      className={tile ? 'h-[66%] w-auto text-brand-500' : `${className} text-brand-500`}
+    >
+      <path fill="currentColor" d={MARK_PATH} />
+    </svg>
   );
-  if (!tile) return img;
+  if (!tile) return svg;
   return (
     <span className={`${className} inline-flex flex-shrink-0 items-center justify-center rounded-[22%] border border-line bg-white`}>
-      {img}
+      {svg}
     </span>
   );
 };
 
 /**
- * Full lock-up: CA India logo · firm name.
- * @param {'dark'|'light'} tone  dark = for light backgrounds, light = white wordmark for dark backgrounds
+ * Full lock-up: mark · AIO / TAX SOLUTIONS.
+ * @param {'dark'|'light'} tone  dark = navy for light backgrounds, light = white for dark backgrounds
  * @param {'sm'|'md'|'lg'} size
  */
 const Logo = ({ tone = 'dark', size = 'md', compact = false, className = '' }) => {
-  const s = SIZES[compact ? 'sm' : size];
   const light = tone === 'light';
-  const mark = (
-    <img
-      src={CA_LOGO}
-      alt="CA India"
-      width={Math.round(s.h * CA_RATIO)}
-      height={s.h}
-      decoding="async"
-      className={`block w-auto flex-shrink-0 ${s.logo}`}
-    />
-  );
   return (
-    <span className={`inline-flex items-center ${s.gap} ${className}`}>
-      {light ? <span className="flex-shrink-0 overflow-hidden rounded-xl bg-white p-1.5">{mark}</span> : mark}
-      <span className={`w-px flex-shrink-0 ${s.rule} ${light ? 'bg-white/25' : 'bg-navy-200'}`} aria-hidden="true" />
-      <span className="flex flex-col whitespace-nowrap text-left">
-        <span className={`font-display font-extrabold leading-none tracking-[-0.015em] ${s.name} ${light ? 'text-white' : 'text-navy-800'}`}>
-          Sakshi Yadav <span className={light ? 'text-brand-300' : 'text-brand-500'}>&amp; Co.</span>
-        </span>
-        <span className={`mt-[0.55em] font-bold uppercase leading-none ${s.sub} ${light ? 'text-white/65' : 'text-muted'}`}>
-          Chartered Accountants
+    <span
+      className={`inline-flex items-center gap-[0.25em] leading-none ${SIZES[compact ? 'sm' : size]} ${
+        light ? 'text-white' : 'text-brand-500'
+      } ${className}`}
+    >
+      <svg viewBox="0 0 250 298.75" aria-hidden="true" className="block h-[1em] w-auto flex-shrink-0">
+        <path fill="currentColor" d={MARK_PATH} />
+      </svg>
+      <span className="flex flex-col items-center whitespace-nowrap font-logo font-bold">
+        <span className="block text-[0.833em] leading-[0.74] tracking-[-0.01em]">AIO</span>
+        <span
+          className={`mr-[-0.32em] mt-[0.7em] block text-[0.1875em] leading-[0.74] tracking-[0.32em] ${
+            light ? 'text-white/85' : ''
+          }`}
+        >
+          TAX SOLUTIONS
         </span>
       </span>
     </span>

@@ -4,8 +4,8 @@ import { HERO, BRAND, whatsappLink } from '../utils/constants';
 import { LogoMark } from './Logo';
 
 const proofPoints = [
-  { icon: 'ri-shield-star-line', text: 'Chartered Accountants' },
-  { icon: 'ri-user-star-line', text: 'Partner-led Engagements' },
+  { icon: 'ri-shield-star-line', text: 'CA-Founded Practice' },
+  { icon: 'ri-stack-line', text: 'All-in-One Desk' },
   { icon: 'ri-lock-2-line', text: 'Strictly Confidential' },
   { icon: 'ri-global-line', text: 'Noida · Pan-India' },
 ];
@@ -37,7 +37,7 @@ const HeroVisual = () => (
       <ul className="mt-6 space-y-2.5">
         {deskItems.map((d) => (
           <li key={d.title} className="flex items-center gap-3 rounded-2xl border border-white/[0.07] bg-white/[0.04] px-4 py-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-500/20 text-brand-300">
+            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-sky-400/15 text-sky-300">
               <i className={`${d.icon} text-lg`} />
             </span>
             <span className="flex-1">
@@ -49,7 +49,7 @@ const HeroVisual = () => (
         ))}
       </ul>
 
-      <div className="mt-5 rounded-2xl bg-gradient-to-r from-brand-500 to-brand-700 p-4">
+      <div className="mt-5 rounded-2xl bg-gradient-to-r from-sky-600 to-brand-500 p-4">
         <div className="flex items-center justify-between text-white">
           <span className="text-[12px] font-semibold uppercase tracking-[0.16em] text-white/80">Due-date tracking</span>
           <i className="ri-calendar-check-line text-lg" />
@@ -65,15 +65,15 @@ const HeroVisual = () => (
     <div className="absolute -right-4 -top-16 hidden items-center gap-2.5 rounded-2xl bg-white px-4 py-3 animate-float xl:flex">
       <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-50 text-brand-500"><i className="ri-shield-check-line text-lg" /></span>
       <span>
-        <span className="block text-[12.5px] font-bold text-navy-800">CA Sign-off</span>
-        <span className="block text-[11px] text-muted">On every filing</span>
+        <span className="block text-[12.5px] font-bold text-navy-800">CA-reviewed</span>
+        <span className="block text-[11px] text-muted">Every filing checked</span>
       </span>
     </div>
     <div className="absolute -bottom-6 -right-8 hidden items-center gap-2.5 rounded-2xl bg-white px-4 py-3 animate-float [animation-delay:-3s] xl:flex">
       <span className="flex h-9 w-9 items-center justify-center rounded-full bg-navy-50 text-navy-700"><i className="ri-whatsapp-line text-lg" /></span>
       <span>
         <span className="block text-[12.5px] font-bold text-navy-800">Direct access</span>
-        <span className="block text-[11px] text-muted">Talk to the partner</span>
+        <span className="block text-[11px] text-muted">Talk to the founder</span>
       </span>
     </div>
   </div>
@@ -86,20 +86,20 @@ const Hero = () => (
       <img src={HERO.image} alt="" width="1200" height="800" fetchpriority="high" className="h-full w-full object-cover" />
     </div>
     <div className="absolute inset-0 grid-bg-dark" aria-hidden="true" />
-    <div className="pointer-events-none absolute -left-32 top-1/3 h-[28rem] w-[28rem] rounded-full bg-brand-500/25 blur-3xl animate-blob" aria-hidden="true" />
-    <div className="pointer-events-none absolute right-0 top-10 h-[22rem] w-[22rem] rounded-full bg-saffron-500/[0.07] blur-3xl animate-blob [animation-delay:-8s]" aria-hidden="true" />
+    <div className="pointer-events-none absolute -left-32 top-1/3 h-[28rem] w-[28rem] rounded-full bg-sky-500/20 blur-3xl animate-blob" aria-hidden="true" />
+    <div className="pointer-events-none absolute right-0 top-10 h-[22rem] w-[22rem] rounded-full bg-sky-500/[0.10] blur-3xl animate-blob [animation-delay:-8s]" aria-hidden="true" />
 
     <div className="container-x relative grid items-center gap-16 pb-36 pt-40 sm:pb-40 sm:pt-44 lg:grid-cols-12 lg:pb-44 lg:pt-48">
       <div className="text-center lg:col-span-7 lg:text-left">
         {/* The page's h1 names the firm (what people search for); the tagline below is display copy */}
         <h1 className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.07] px-3 py-2 text-[11px] font-semibold text-white/90 backdrop-blur xs:text-xs sm:px-4 sm:text-[13px] animate-fade-up">
-          <span className="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-brand-500"><i className="ri-award-line text-[11px]" aria-hidden="true" /></span>
+          <span className="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-sky-500"><i className="ri-award-line text-[11px]" aria-hidden="true" /></span>
           {BRAND.name} · {HERO.eyebrow}
         </h1>
 
         <p className="mx-auto mt-7 max-w-3xl font-display text-[2.6rem] font-extrabold leading-[1.08] tracking-[-0.03em] text-white xs:text-5xl sm:text-6xl lg:mx-0 lg:text-[4.1rem] animate-fade-up delay-1">
           {HERO.heading}{' '}
-          <span className="text-shine">{HERO.headingAccent}</span>
+          <span className="text-shine block">{HERO.headingAccent}</span>
         </p>
 
         <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-white/70 sm:text-lg lg:mx-0 animate-fade-up delay-2">
@@ -125,7 +125,7 @@ const Hero = () => (
         <ul className="mt-12 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 lg:justify-start animate-fade-up delay-4">
           {proofPoints.map((p) => (
             <li key={p.text} className="flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.06] px-3.5 py-2 text-[12px] font-semibold text-white/85 backdrop-blur sm:px-4 sm:text-[13px]">
-              <i className={`${p.icon} text-base text-brand-300`} aria-hidden="true" />
+              <i className={`${p.icon} text-base text-sky-300`} aria-hidden="true" />
               {p.text}
             </li>
           ))}

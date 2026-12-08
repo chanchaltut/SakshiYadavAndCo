@@ -4,7 +4,7 @@ import Logo from './Logo';
 import { BRAND, NAV_ITEMS, whatsappLink, mapsLink } from '../utils/constants';
 
 // Fixed header: slim utility bar + main navigation.
-// Blue utility strip on top; the main bar turns solid white once scrolled.
+// Navy utility strip on top; the main bar turns solid white once scrolled.
 const Navbar = () => {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -52,7 +52,7 @@ const Navbar = () => {
           </a>
           <span className="flex md:hidden items-center gap-2">
             <i className="ri-map-pin-2-line text-white" aria-hidden="true" />
-            Chartered Accountants · Sector 18, Noida
+            Tax &amp; Compliance · Sector 18, Noida
           </span>
           <div className="flex items-center gap-5">
             <span className="hidden lg:flex items-center gap-2">

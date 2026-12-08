@@ -1,95 +1,91 @@
 <!doctype html>
+<!-- Open Graph / Twitter share image, 1200×630 → public/og-image.jpg + public/twitter-card.jpg -->
 <html>
 <head>
 <meta charset="utf-8">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Montserrat:wght@700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=block">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 1200px; height: 630px; overflow: hidden; }
-  body { position: relative; font-family: Inter, sans-serif; color: #0B1E30; background: #F8FAFC; }
+  body { position: relative; font-family: Inter, sans-serif; color: #0A1C31; background: #F8FAFC; }
 
   /* ── Left: white letterhead ── */
   .sheet {
     position: absolute; left: 0; top: 0; bottom: 0; width: 792px;
-    padding: 56px 56px 0 68px; display: flex; flex-direction: column;
-    background: #FFFFFF; /* the CA India logo must sit on plain white */
+    padding: 54px 56px 0 68px; display: flex; flex-direction: column; background: #FFFFFF;
   }
-  .lockup { display: flex; align-items: center; gap: 22px; align-self: flex-start; white-space: nowrap; }
-  .lockup img { height: 92px; width: auto; }
-  .lockup i { width: 1.5px; height: 70px; background: #CBD6E1; }
-  .lockup b { display: block; font: 800 36px/1 'Plus Jakarta Sans', sans-serif; letter-spacing: -0.5px; color: #0B1E30; }
-  .lockup b span { color: #145886; }
-  .lockup small { display: block; margin-top: 14px; font: 700 13.5px/1 Inter, sans-serif; letter-spacing: 4px; text-transform: uppercase; color: #5F6E7E; }
+  .lk { display: flex; align-items: center; gap: .25em; align-self: flex-start; font: 700 92px/1 Montserrat, sans-serif; color: #003C70; white-space: nowrap; }
+  .lk img { height: 1em; width: auto; display: block; }
+  .lk span { display: flex; flex-direction: column; align-items: center; }
+  .lk b { font-size: .833em; line-height: .74; letter-spacing: -0.01em; }
+  .lk small { margin-top: .7em; margin-right: -.32em; font-size: .1875em; line-height: .74; letter-spacing: .32em; }
   .label {
-    margin-top: 66px; display: flex; align-items: center; gap: 14px;
-    font-size: 15px; font-weight: 700; letter-spacing: 3.2px; text-transform: uppercase; color: #145886;
+    margin-top: 54px; display: flex; align-items: center; gap: 14px;
+    font-size: 15px; font-weight: 700; letter-spacing: 3.2px; text-transform: uppercase; color: #003C70;
   }
-  .label::before { content: ''; width: 44px; height: 2px; background: #F37920; }
+  .label::before { content: ''; width: 44px; height: 2px; background: #2D93DD; }
   h1 {
-    margin-top: 20px;
+    margin-top: 18px;
     font-family: 'Playfair Display', Georgia, serif; font-weight: 700;
-    font-size: 57px; line-height: 1.14; letter-spacing: -1.2px; color: #0B1E30; white-space: nowrap;
+    font-size: 60px; line-height: 1.12; letter-spacing: -1.2px; color: #0A1C31; white-space: nowrap;
   }
-  h1 em { display: block; font-style: italic; font-weight: 600; color: #145886; }
-  .services { margin-top: 30px; font-size: 21px; font-weight: 500; color: #47586A; white-space: nowrap; }
-  .services b { color: #F37920; font-weight: 700; margin: 0 10px; }
+  h1 em { display: block; font-style: italic; font-weight: 600; color: #003C70; }
+  .services { margin-top: 28px; font-size: 20px; font-weight: 500; color: #45566B; white-space: nowrap; }
+  .services b { color: #2D93DD; font-weight: 700; margin: 0 9px; }
 
   .contact {
     margin-top: auto; height: 96px; display: flex; align-items: center; gap: 38px;
     border-top: 1px solid #E3E9EF;
-    font-size: 20px; font-weight: 600; color: #0B1E30;
+    font-size: 20px; font-weight: 600; color: #0A1C31;
   }
   .contact div { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
-  .contact svg { width: 22px; height: 22px; flex: none; stroke: #145886; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  .contact svg { width: 22px; height: 22px; flex: none; stroke: #003C70; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
 
-  /* ── Right: blue seal panel ── */
+  /* ── Right: navy panel ── */
   .panel {
     position: absolute; right: 0; top: 0; bottom: 0; width: 408px; overflow: hidden;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
     color: #fff; text-align: center;
     background:
-      radial-gradient(520px 420px at 80% 0%, rgba(255,255,255,0.16), transparent 62%),
-      radial-gradient(520px 460px at 10% 105%, rgba(0,0,0,0.34), transparent 65%),
-      linear-gradient(155deg, #1B6BA1 0%, #145886 48%, #0A304B 100%);
+      radial-gradient(520px 420px at 80% 0%, rgba(45,147,221,0.32), transparent 62%),
+      radial-gradient(520px 460px at 10% 105%, rgba(0,0,0,0.30), transparent 65%),
+      linear-gradient(155deg, #0B5394 0%, #003C70 48%, #001D39 100%);
   }
   .panel::before { /* fine pinstripe, like a ledger */
     content: ''; position: absolute; inset: 0;
     background-image: repeating-linear-gradient(0deg, rgba(255,255,255,0.045) 0 1px, transparent 1px 30px);
   }
-  .panel::after { /* inner keyline */
-    content: ''; position: absolute; inset: 22px; border: 1px solid rgba(255,255,255,0.22);
-  }
-  .seal { position: relative; width: 272px; height: 272px; }
+  .panel::after { content: ''; position: absolute; inset: 22px; border: 1px solid rgba(255,255,255,0.22); }
+  .seal { position: relative; width: 264px; height: 264px; }
   .seal svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .seal text { font-family: Inter, sans-serif; font-size: 13.4px; font-weight: 600; letter-spacing: 3.6px; fill: rgba(255,255,255,0.88); }
   .seal .disc {
-    position: absolute; inset: 44px; border-radius: 50%; background: #fff;
+    position: absolute; inset: 30px; border-radius: 50%; background: #fff;
     display: flex; align-items: center; justify-content: center;
-    box-shadow: 0 18px 40px rgba(4,15,25,0.4);
+    box-shadow: 0 18px 40px rgba(0,13,26,0.45);
   }
-  .seal .disc img { width: 132px; height: auto; }
+  .seal .disc img { height: 118px; width: auto; }
   .lead { position: relative; margin-top: 30px; }
   .lead small { display: block; font-size: 13px; font-weight: 600; letter-spacing: 3.4px; text-transform: uppercase; color: rgba(255,255,255,0.74); }
   .lead strong { display: block; margin-top: 8px; font-family: 'Playfair Display', Georgia, serif; font-size: 34px; font-weight: 600; letter-spacing: -0.3px; }
-  .lead span { display: block; margin-top: 10px; font-size: 16px; font-weight: 500; color: rgba(255,255,255,0.86); }
+  .lead span { display: block; margin-top: 12px; font-size: 14px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #9BD0F5; }
 
-  .edge { position: absolute; left: 0; right: 408px; bottom: 0; height: 7px; background: linear-gradient(90deg, #F37920, #145886 50%, #55B848); }
+  .edge { position: absolute; left: 0; right: 408px; bottom: 0; height: 7px; background: linear-gradient(90deg, #003C70, #2D93DD 50%, #003C70); }
 </style>
 </head>
 <body>
   <div class="sheet">
-    <div class="lockup"><img src="../../public/ca-india-logo.svg" alt=""><i></i><div><b>Sakshi Yadav <span>&amp; Co.</span></b><small>Chartered Accountants</small></div></div>
+    <div class="lk"><img src="../../public/aio-mark.svg" alt=""><span><b>AIO</b><small>TAX SOLUTIONS</small></span></div>
     <div class="label">Sector 18, Noida · Delhi NCR</div>
-    <h1>Clarity in tax.<em>Confidence in compliance.</em></h1>
-    <div class="services">Income Tax<b>·</b>GST<b>·</b>Audit<b>·</b>TDS<b>·</b>Company Registration<b>·</b>ROC</div>
+    <h1>Your business.<em>Our support.</em></h1>
+    <div class="services">Income Tax<b>·</b>GST<b>·</b>TDS<b>·</b>OPC &amp; Company Registration<b>·</b>ROC</div>
     <div class="contact">
       <div>
         <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
         +91 87962 15611
       </div>
       <div>
-        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 4 5.6 4 9s-1.4 6.500-4 9c-2.600-2.500-4-5.600-4-9s1.400-6.500 4-9z"/></svg>
-        www.sakshiyadavandco.in
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 4 5.6 4 9s-1.4 6.5-4 9c-2.6-2.5-4-5.6-4-9s1.4-6.5 4-9z"/></svg>
+        www.aiotaxsolutions.in
       </div>
     </div>
   </div>
@@ -97,24 +93,16 @@
 
   <div class="panel">
     <div class="seal">
-      <svg viewBox="0 0 272 272">
-        <defs>
-          <path id="arc-top" d="M 24,136 A 112,112 0 0 1 248,136"/>
-          <path id="arc-bottom" d="M 13,136 A 123,123 0 0 0 259,136"/>
-        </defs>
-        <circle cx="136" cy="136" r="134" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
-        <circle cx="136" cy="136" r="100" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
-        <text text-anchor="middle"><textPath href="#arc-top" startOffset="50%">SAKSHI YADAV &amp; CO.</textPath></text>
-        <text text-anchor="middle"><textPath href="#arc-bottom" startOffset="50%">CHARTERED ACCOUNTANTS</textPath></text>
-        <circle cx="19" cy="136" r="2.6" fill="rgba(255,255,255,0.8)"/>
-        <circle cx="253" cy="136" r="2.6" fill="rgba(255,255,255,0.8)"/>
+      <svg viewBox="0 0 264 264">
+        <circle cx="132" cy="132" r="130" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="1.2"/>
+        <circle cx="132" cy="132" r="116" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
       </svg>
-      <div class="disc"><img src="../../public/ca-india-logo.svg" alt=""></div>
+      <div class="disc"><img src="../../public/aio-mark.svg" alt=""></div>
     </div>
     <div class="lead">
-      <small>Led by</small>
+      <small>Founded by</small>
       <strong>CA Sakshi Yadav</strong>
-      <span>Founder &amp; Principal</span>
+      <span>Plan · Register · Grow</span>
     </div>
   </div>
 </body>

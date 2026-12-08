@@ -180,7 +180,7 @@ const Contact = () => {
         {/* Areas served */}
         <div className="container-x mt-6">
           <div className="rounded-[26px] border border-line bg-paper p-7 sm:p-10">
-            <h2 className="font-display text-2xl font-bold text-navy-800 sm:text-3xl">Chartered Accountants in {LOCAL.neighbourhood}</h2>
+            <h2 className="font-display text-2xl font-bold text-navy-800 sm:text-3xl">Tax &amp; compliance consultants in {LOCAL.neighbourhood}</h2>
             <p className="mt-3 max-w-3xl text-[15px] leading-[1.8] text-navy-600">
               Our office at {BRAND.address.line1}, {BRAND.address.line2} is in {LOCAL.district} district, close to {LOCAL.landmarks.slice(0, -1).join(', ')} and {LOCAL.landmarks.slice(-1)}. We meet clients here by appointment and work online with clients across India.
             </p>

@@ -8,16 +8,16 @@
          are generated from src/seo/routes.js by plugins/seo.js -->
     <!--seo:head-->
 
-    <!-- Sitewide structured data: AccountingService + Person (CA Sakshi Yadav) + WebSite -->
+    <!-- Sitewide structured data: AccountingService (AIO Tax Solutions) + Person (CA Sakshi Yadav) + WebSite -->
     <!--seo:graph-->
 
-    <meta name="author" content="Sakshi Yadav &amp; Co., Chartered Accountants" />
-    <meta name="publisher" content="Sakshi Yadav &amp; Co." />
-    <meta name="theme-color" content="#145886" />
+    <meta name="author" content="AIO Tax Solutions" />
+    <meta name="publisher" content="AIO Tax Solutions" />
+    <meta name="theme-color" content="#003C70" />
     <meta name="color-scheme" content="light" />
     <meta name="format-detection" content="telephone=yes" />
-    <meta name="apple-mobile-web-app-title" content="Sakshi Yadav &amp; Co." />
-    <meta name="application-name" content="Sakshi Yadav &amp; Co." />
+    <meta name="apple-mobile-web-app-title" content="AIO Tax Solutions" />
+    <meta name="application-name" content="AIO Tax Solutions" />
 
     <!-- Local SEO (GEO) -->
     <meta name="geo.region" content="IN-UP" />
@@ -35,13 +35,12 @@
     <link rel="manifest" href="/manifest.json" />
 
     <!-- Performance -->
-    <link rel="preload" as="image" href="/ca-india-logo.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
 
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" media="print" onload="this.media='all'" />
     <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" /></noscript>
     <!-- Boot splash: painted instantly so the pre-rendered SEO text never flashes before the app loads.
@@ -50,20 +49,21 @@
       html.booting, html.booting body { overflow: hidden; }
       #boot { position: fixed; inset: 0; z-index: 2147483000; display: flex; align-items: center; justify-content: center; background: #fff; transition: opacity .35s ease; }
       #boot.boot-out { opacity: 0; pointer-events: none; }
-      #boot .bl { display: flex; align-items: center; gap: 20px; opacity: .12; filter: grayscale(1); font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif; color: #0B1E30; white-space: nowrap; }
-      #boot .bl img { display: block; height: 72px; width: auto; }
-      #boot .bl i { width: 1px; height: 56px; background: #CBD6E1; }
-      #boot .bl b { display: block; font-size: 30px; font-weight: 800; line-height: 1; letter-spacing: -0.015em; }
-      #boot .bl small { display: block; margin-top: 16px; font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 700; line-height: 1; letter-spacing: 0.26em; text-transform: uppercase; }
-      #boot .bb { position: absolute; bottom: 48px; left: 50%; width: 160px; height: 2px; margin-left: -80px; border-radius: 2px; background: #E0ECF4; }
-      @media (max-width: 639px) { #boot .bl { gap: 14px; } #boot .bl img { height: 52px; } #boot .bl i { height: 40px; } #boot .bl b { font-size: 21px; } #boot .bl small { margin-top: 11px; font-size: 10px; letter-spacing: 0.22em; } }
+      /* Same geometry as <Logo size="lg"> (src/components/Logo.jsx): font-size = mark height */
+      #boot .bl { display: flex; align-items: center; gap: .25em; font-size: 92px; line-height: 1; opacity: .12; filter: grayscale(1); color: #003C70; white-space: nowrap; font-family: Montserrat, 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 700; }
+      #boot .bl svg { display: block; height: 1em; width: auto; flex-shrink: 0; }
+      #boot .bl span { display: flex; flex-direction: column; align-items: center; }
+      #boot .bl b { display: block; font-size: .833em; line-height: .74; letter-spacing: -0.01em; }
+      #boot .bl small { display: block; margin-top: .7em; margin-right: -.32em; font-size: .1875em; line-height: .74; letter-spacing: .32em; }
+      #boot .bb { position: absolute; bottom: 48px; left: 50%; width: 160px; height: 2px; margin-left: -80px; border-radius: 2px; background: #DAE7F3; }
+      @media (max-width: 639px) { #boot .bl { font-size: 64px; } }
     </style>
     <noscript><style>#boot { display: none; } html.booting, html.booting body { overflow: auto; }</style></noscript>
   </head>
 
   <body>
     <div id="boot" aria-hidden="true">
-      <div class="bl"><img src="/ca-india-logo.svg" alt="" width="97" height="72" /><i></i><span><b>Sakshi Yadav &amp; Co.</b><small>Chartered Accountants</small></span></div>
+      <div class="bl"><svg viewBox="0 0 250 298.75" aria-hidden="true"><path fill="currentColor" d="M125 0 186.22 36.12 162.22 56.96 125 35 30 91.05 30 207.7 49 218.91 49 156 87 128.6 87 241.33 106 252.54 106 175 144 141.99 144 252.54 163 241.33 163 125.49 201 92.48 201 218.91 220 207.7 220 75.98 233.66 64.06 250 73.75 250 225 125 298.75 0 225 0 73.75ZM106 121.3 213.46 27.96 197.5 12 250 12 250 64.5 233.9 48.4 106 159.5Z"/></svg><span><b>AIO</b><small>TAX SOLUTIONS</small></span></div>
       <div class="bb"></div>
     </div>
     <!-- Safety net: never leave the splash up if the app fails to start -->

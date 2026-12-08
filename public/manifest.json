@@ -1,18 +1,36 @@
 {
-  "name": "Sakshi Yadav & Co. — Chartered Accountants",
-  "short_name": "SY & Co.",
-  "description": "Chartered Accountants in Sector 18, Noida — income tax, GST, audit and corporate compliance.",
+  "name": "AIO Tax Solutions — Tax, GST & Compliance, Noida",
+  "short_name": "AIO Tax",
+  "description": "All-in-one tax, GST and business compliance consultants in Sector 18, Noida — ITR, GST, TDS, OPC & company registration, ROC.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#FFFFFF",
-  "theme_color": "#145886",
+  "theme_color": "#003C70",
   "lang": "en-IN",
   "dir": "ltr",
-  "categories": ["finance", "business"],
+  "categories": [
+    "finance",
+    "business"
+  ],
   "icons": [
-    { "src": "/favicon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

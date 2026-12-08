@@ -1,5 +1,5 @@
 {
-  "name": "sakshi-yadav-and-co",
+  "name": "aio-tax-solutions",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -30,5 +30,5 @@
     "terser": "^5.43.1",
     "vite": "^6.3.5"
   },
-  "description": "Website of Sakshi Yadav & Co., Chartered Accountants, Noida — www.sakshiyadavandco.in"
+  "description": "Website of AIO Tax Solutions — tax, GST and business compliance consultants, Sector 18, Noida — www.aiotaxsolutions.in"
 }

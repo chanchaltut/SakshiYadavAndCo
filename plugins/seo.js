@@ -64,8 +64,9 @@ const areasHtml = () => `<section><h2>Areas we serve from ${esc(LOCAL.neighbourh
 
 function renderBody(route) {
   if (route === '/') {
-    return shell(`<h1>${esc(BRAND.name)} — Chartered Accountants in Sector 18, Noida</h1>
-<p><img src="/logo-full.png" alt="${esc(BRAND.name)}, Chartered Accountants in Sector 18, Noida — logo" width="600" height="150"></p>
+    return shell(`<h1>${esc(BRAND.name)} — Tax, GST &amp; Business Compliance Consultants in Sector 18, Noida</h1>
+<p><img src="/logo-full.png" alt="${esc(BRAND.name)} logo — tax and compliance consultants in Sector 18, Noida" width="600" height="150"></p>
+<p><strong>${esc(BRAND.tagline)}</strong> ${esc(BRAND.motto)}.</p>
 <p>${esc(BRAND.description)}</p>
 <h2>Practice areas</h2><ul>${PARENT_SERVICES.map((s) => `<li>${s.page ? `<a href="${s.page}">${esc(s.title)}</a>` : esc(s.title)} — ${esc(s.shortDesc)}</li>`).join('')}</ul>
 <h2>${esc(TEAM[0].name)} — ${esc(TEAM[0].role)}, ${esc(BRAND.name)}</h2><p>${esc(TEAM[0].qualification)}. ${esc(TEAM[0].description)}</p>
@@ -123,7 +124,8 @@ function llmsTxt() {
 ## Key facts
 - Firm: ${BRAND.legalName}
 - Also written as: ${BRAND_ALIASES.slice(0, 4).join(', ')}
-- Type: Chartered Accountancy firm, India
+- Type: Tax, GST and business compliance consultancy, India (audit reports and certificates signed by an associated practising Chartered Accountant)
+- Tagline: ${BRAND.tagline} (${BRAND.motto})
 - Logo: ${LOGO_IMAGE}
 - Founder & Principal: ${TEAM[0].name} — ${TEAM[0].qualification}
 - Office: ${BRAND.addressText}, India (${LOCAL.district} district)
@@ -135,7 +137,7 @@ function llmsTxt() {
 - Service area in person: ${LOCAL.neighbourhood} and nearby sectors (${LOCAL.nearbySectors.join(', ')}); ${LOCAL.nearbyTowns.join(', ')}; Delhi NCR
 - Service area online: all of India
 - Website: ${SITE_URL}/
-- Fees: quoted per assignment in writing (professional conduct rules restrict advertising of fees)
+- Fees: quoted per assignment in writing, before work begins
 
 ## People
 - ${TEAM[0].name} — ${TEAM[0].role}, ${BRAND.legalName}. ${TEAM[0].qualification}. Focus: ${TEAM[0].expertise.join(', ')}. Profile: ${absolute('/about')}
@@ -148,7 +150,7 @@ ${SERVICES.map((s) => `- [${s.title}](${absolute(`/services/${s.slug}`)}): ${s.s
 
 ## Pages
 - [Home](${SITE_URL}/): Overview of the firm and all practice areas
-- [About](${absolute('/about')}): The firm and CA Sakshi Yadav
+- [About](${absolute('/about')}): ${BRAND.name} and its founder, CA Sakshi Yadav
 - [Contact](${absolute('/contact')}): Address, phone, email, hours and enquiry form
 - [Insights](${absolute('/blog')}): Guides on income tax, GST, TDS and business registration
 
@@ -201,7 +203,7 @@ export default function seoPlugin() {
   let outDir = 'dist'
 
   return {
-    name: 'syc-seo',
+    name: 'aio-seo',
 
     configResolved(config) {
       outDir = path.resolve(config.root, config.build.outDir)
@@ -237,7 +239,7 @@ export default function seoPlugin() {
       fs.writeFileSync(path.join(outDir, 'llms.txt'), llmsTxt())
       fs.writeFileSync(path.join(outDir, 'llms-full.txt'), llmsFullTxt())
 
-      console.log(`\n  syc-seo: pre-rendered ${ROUTES.length + 1} pages, sitemap.xml (${ROUTES.length} URLs), llms.txt, llms-full.txt`)
+      console.log(`\n  aio-seo: pre-rendered ${ROUTES.length + 1} pages, sitemap.xml (${ROUTES.length} URLs), llms.txt, llms-full.txt`)
     },
   }
 }

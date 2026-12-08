@@ -30,7 +30,7 @@ const ServicePage = () => {
       <Seo path={`/services/${service.slug}`} />
       <PageHeader
         crumbs={[{ name: 'Home', href: '/' }, { name: 'Services', href: '/#services' }, { name: service.shortTitle }]}
-        eyebrow={`${service.category} · Chartered Accountants, Noida`}
+        eyebrow={`${service.category} · ${BRAND.name}, Noida`}
         title={service.title}
         lede={service.overview}
       >
@@ -60,7 +60,7 @@ const ServicePage = () => {
               <p className="eyebrow reveal">Scope of work</p>
               <h2 className="h-section mt-5 reveal">What this engagement <span className="text-brand-500">covers.</span></h2>
               <p className="lede mt-5 reveal">
-                Each assignment is prepared by our team and reviewed by a Chartered Accountant before anything is filed or issued. Tap “Enquire” on any item — WhatsApp opens with that exact service pre-filled.
+                Each assignment is prepared by our team and reviewed by CA Sakshi Yadav before anything is filed or issued. Tap “Enquire” on any item — WhatsApp opens with that exact service pre-filled.
               </p>
               {SITE_FLAGS.showPricing && (
                 <p className="mt-6 text-sm font-semibold text-brand-500 reveal">Professional fees start from {service.startingPrice}. Government fees at actuals.</p>

@@ -24,7 +24,7 @@ const socials = Object.entries(BRAND.social).filter(([, url]) => url);
 const Footer = () => (
   <footer className="relative overflow-hidden bg-night text-white/60" aria-labelledby="footer-heading">
     <h2 id="footer-heading" className="sr-only">Footer</h2>
-    <div className="h-1 w-full bg-gradient-to-r from-saffron-500 via-brand-400 to-leaf-500" aria-hidden="true" />
+    <div className="h-1 w-full bg-gradient-to-r from-brand-400 via-sky-400 to-brand-400" aria-hidden="true" />
     <div className="absolute inset-0 grid-bg-dark opacity-50" aria-hidden="true" />
 
     <div className="container-x relative">
@@ -35,7 +35,7 @@ const Footer = () => (
             <Logo tone="light" />
           </Link>
           <p className="mt-6 max-w-sm text-[14px] leading-relaxed text-white/60">
-            A Chartered Accountancy firm in Sector 18, Noida, advising individuals and businesses on taxation, audit and corporate compliance across India.
+            An all-in-one tax, GST and business compliance practice in Sector 18, Noida, founded by CA Sakshi Yadav — helping individuals and businesses plan, register and grow across India.
           </p>
           <p className="mt-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-white/85">
             <i className="ri-map-pin-2-line" aria-hidden="true" /> Sector 18, Noida · Pan-India
@@ -44,7 +44,7 @@ const Footer = () => (
             <ul className="mt-6 flex gap-2.5">
               {socials.map(([key, url]) => (
                 <li key={key}>
-                  <a href={url} target="_blank" rel="noopener noreferrer" aria-label={key} className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/[0.06] text-white/80 transition-all hover:-translate-y-0.5 hover:border-brand-500 hover:bg-brand-500 hover:text-white">
+                  <a href={url} target="_blank" rel="noopener noreferrer" aria-label={key} className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/[0.06] text-white/80 transition-all hover:-translate-y-0.5 hover:border-sky-500 hover:bg-sky-500 hover:text-white">
                     <i className={SOCIAL_ICONS[key]} aria-hidden="true" />
                   </a>
                 </li>
@@ -110,7 +110,7 @@ const Footer = () => (
       {/* Professional disclaimer */}
       <div className="border-t border-white/10 py-6">
         <p className="text-[12px] leading-relaxed text-white/40">
-          This website is for general information only and does not constitute professional advice, advertisement or solicitation, in accordance with the guidelines of the Institute of Chartered Accountants of India. Please consult the firm before acting on any information published here.
+          This website is for general information only and does not constitute professional advice. Audit reports and certificates are signed by an associated practising Chartered Accountant. Please consult us before acting on any information published here.
         </p>
       </div>
 

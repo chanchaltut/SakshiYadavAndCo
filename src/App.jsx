@@ -18,7 +18,7 @@ const TermsConditions = lazy(() => import('./pages/TermsConditions'));
 const ServicePage     = lazy(() => import('./pages/services/ServicePage'));
 const NotFound        = lazy(() => import('./pages/NotFound'));
 
-const LOADER_KEY = 'syc_loader_seen';
+const LOADER_KEY = 'aio_loader_seen';
 
 const loaderSeen = () => {
   try { return sessionStorage.getItem(LOADER_KEY) === '1'; } catch { return true; }

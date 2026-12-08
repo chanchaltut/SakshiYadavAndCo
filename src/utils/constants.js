@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════
-//  Sakshi Yadav & Co. — Central Data Store
+//  AIO Tax Solutions — Central Data Store
 //  All content, services, FAQs and team details live here.
 //  This file is also read at build time (plugins/seo.js)
 //  to generate per-page SEO HTML, sitemap.xml and llms-full.txt,
@@ -8,18 +8,20 @@
 
 // ─── BRAND CONFIG ───────────────────────────────────────────
 export const BRAND = {
-  name: 'Sakshi Yadav & Co.',
-  shortName: 'SYC',
-  legalName: 'Sakshi Yadav & Co., Chartered Accountants',
-  descriptor: 'Chartered Accountants',
-  tagline: 'Clarity in Tax. Confidence in Compliance.',
-  subTagline: 'Chartered Accountants in Noida — Tax, Audit, GST & Corporate Compliance',
+  name: 'AIO Tax Solutions',
+  shortName: 'AIO',
+  legalName: 'AIO Tax Solutions',
+  descriptor: 'Tax, GST & Business Compliance',
+  tagline: 'Your Business. Our Support.',
+  motto: 'Plan · Register · Grow',
+  subTagline: 'Tax, GST & Business Compliance Consultants in Sector 18, Noida',
   description:
-    'Sakshi Yadav & Co. is a Chartered Accountancy firm in Sector 18, Noida, led by CA Sakshi Yadav. The firm advises individuals, startups and growing businesses on income tax, GST, TDS, audit and assurance, company incorporation, ROC compliance and financial reporting — in person in Noida and online across India.',
+    'AIO Tax Solutions is an all-in-one tax, GST and business compliance consultancy in Sector 18, Noida, founded by CA Sakshi Yadav. It handles income tax returns, GST registration and returns, TDS, company, LLP and One Person Company (OPC) registration, ROC filings, accounting, project reports and loan documentation for individuals, startups and growing businesses — in person in Noida and online across India.',
   phone: '+91 87962 15611',
   phoneE164: '+918796215611',
   whatsapp: '918796215611',
-  email: 'contact@sakshiyadavandco.in',
+  // Public mailbox from the firm's own stationery — switch to an @aiotaxsolutions.in address once one exists
+  email: 'aiotaxsolutions79@gmail.com',
   address: {
     line1: 'SF-57, Ansal Fortune',
     line2: 'Sector 18',
@@ -39,9 +41,10 @@ export const BRAND = {
   hoursSpec: { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '10:00', closes: '19:00' },
   city: 'Noida',
   region: 'Delhi NCR',
-  // Canonical origin — the www host is the primary domain on Vercel (the bare domain redirects to it)
-  website: 'https://www.sakshiyadavandco.in',
-  domain: 'www.sakshiyadavandco.in',
+  // Canonical origin — the www host is the primary domain on Vercel (the bare domain redirects to it).
+  // If the purchased domain differs, change these two lines and rebuild: every URL, sitemap and llms.txt follows.
+  website: 'https://www.aiotaxsolutions.in',
+  domain: 'www.aiotaxsolutions.in',
   social: {
     // Add profile URLs as they go live — empty values are hidden site-wide
     linkedin:  '',
@@ -66,8 +69,8 @@ export const LOCAL = {
 }
 
 // ─── SITE FLAGS ─────────────────────────────────────────────
-// The professional Code of Ethics restricts Chartered Accountants from advertising
-// fees or soliciting work. Pricing stays hidden unless the firm decides otherwise.
+// Fees are quoted per assignment in writing. Set showPricing to true to show the
+// "starting from" prices below on the services section.
 export const SITE_FLAGS = {
   showPricing: false,
 }
@@ -110,7 +113,7 @@ export const SERVICES = [
     "isPopular": true,
     "badge": "Most Popular",
     "shortDesc": "ITR filing for individuals, businesses & professionals with maximum tax savings.",
-    "overview": "File your income tax return accurately and on time with Sakshi Yadav & Co. We handle ITR-1 through ITR-7, reconcile your AIS/26AS, maximise deductions under 80C, 80D, HRA, and provide expert tax planning strategies.",
+    "overview": "File your income tax return accurately and on time with AIO Tax Solutions We handle ITR-1 through ITR-7, reconcile your AIS/26AS, maximise deductions under 80C, 80D, HRA, and provide expert tax planning strategies.",
     "services": [
       "ITR Filing for Salaried & Business",
       "Old Pending ITR Filing",
@@ -123,7 +126,7 @@ export const SERVICES = [
     ],
     "startingPrice": "₹499",
     "timeline": "1-3 working days",
-    "whatsappMsg": "Hello, I need Income Tax Filing assistance from Sakshi Yadav & Co.",
+    "whatsappMsg": "Hello, I need Income Tax Filing assistance from AIO Tax Solutions",
     "image": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=700&q=80&auto=format&fit=crop"
   },
   {
@@ -136,7 +139,7 @@ export const SERVICES = [
     "isPopular": true,
     "badge": "Most Popular",
     "shortDesc": "Complete GST compliance — registration to annual returns, notices & audit.",
-    "overview": "Sakshi Yadav & Co. provides end-to-end GST services. From obtaining your GSTIN to filing monthly, quarterly, and annual returns, we handle everything efficiently ensuring you claim maximum ITC and stay penalty-free.",
+    "overview": "AIO Tax Solutions provides end-to-end GST services. From obtaining your GSTIN to filing monthly, quarterly, and annual returns, we handle everything efficiently ensuring you claim maximum ITC and stay penalty-free.",
     "services": [
       "New GST Registration",
       "GSTR-1 & GSTR-3B Filing",
@@ -148,7 +151,7 @@ export const SERVICES = [
     ],
     "startingPrice": "₹999",
     "timeline": "3-7 working days",
-    "whatsappMsg": "Hello, I need GST Services from Sakshi Yadav & Co.",
+    "whatsappMsg": "Hello, I need GST Services from AIO Tax Solutions",
     "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=700&q=80&auto=format&fit=crop"
   },
   {
@@ -160,8 +163,8 @@ export const SERVICES = [
     "category": "Compliance",
     "isPopular": false,
     "badge": "",
-    "shortDesc": "Comprehensive Tax & Statutory Audit services for businesses and corporations.",
-    "overview": "Ensure full regulatory compliance with our audit services. Sakshi Yadav & Co. conducts Tax Audits u/s 44AB and Statutory Audits to verify your financial statements are accurate and comply with the latest tax laws.",
+    "shortDesc": "Tax audit and statutory audit support — audit-ready books, with reports signed by an associated practising Chartered Accountant.",
+    "overview": "AIO Tax Solutions gets your books, reconciliations and schedules audit-ready and coordinates the complete audit. Tax audits under section 44AB and statutory audits are conducted and signed by an associated practising Chartered Accountant, so every report carries a verifiable UDIN.",
     "services": [
       "Tax Audit u/s 44AB",
       "Statutory Audit of Companies",
@@ -173,7 +176,7 @@ export const SERVICES = [
     ],
     "startingPrice": "Consult for Pricing",
     "timeline": "Case-specific",
-    "whatsappMsg": "Hello, I need Tax Audit services from Sakshi Yadav & Co.",
+    "whatsappMsg": "Hello, I need Tax Audit services from AIO Tax Solutions",
     "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=700&q=80&auto=format&fit=crop"
   },
   {
@@ -186,7 +189,7 @@ export const SERVICES = [
     "isPopular": false,
     "badge": "",
     "shortDesc": "Quarterly TDS/TCS return filing, deduction computation & Form 16 issuance.",
-    "overview": "We manage your complete TDS compliance. Sakshi Yadav & Co. handles TDS computation, quarterly return filing (24Q, 26Q, 27EQ), default resolution, and issues Form 16/16A to employees and vendors.",
+    "overview": "We manage your complete TDS compliance. AIO Tax Solutions handles TDS computation, quarterly return filing (24Q, 26Q, 27EQ), default resolution, and issues Form 16/16A to employees and vendors.",
     "services": [
       "TDS Computation & Challan",
       "24Q, 26Q, 27EQ Filing",
@@ -196,7 +199,7 @@ export const SERVICES = [
     ],
     "startingPrice": "₹1,499",
     "timeline": "2-5 working days",
-    "whatsappMsg": "Hello, I need TDS compliance services from Sakshi Yadav & Co.",
+    "whatsappMsg": "Hello, I need TDS compliance services from AIO Tax Solutions",
     "image": "https://images.unsplash.com/photo-1543286386-713bdd548da4?w=700&q=80&auto=format&fit=crop"
   },
   {
@@ -208,13 +211,14 @@ export const SERVICES = [
     "category": "Business",
     "isPopular": true,
     "badge": "High Demand",
-    "shortDesc": "One-stop business setup — Proprietorship to Private Limited, FSSAI, IEC & NGO registrations.",
-    "overview": "Start your business the right way with Sakshi Yadav & Co. We help you choose the right structure and handle all registrations — from simple Proprietorships to Private Limited Companies, FSSAI food licenses, IEC for export-import, and NGO/Trust/Society formation.",
+    "shortDesc": "One-stop business setup — One Person Company (OPC), Private Limited, LLP, proprietorship, FSSAI, IEC & NGO registrations.",
+    "overview": "Start your business the right way with AIO Tax Solutions. We help you choose the right structure and handle every registration — One Person Company (OPC), Private Limited Company, LLP, partnership and proprietorship, plus FSSAI food licences, IEC for import-export and NGO / Trust / Society formation.",
     "services": [
       "Proprietorship Registration",
       "Partnership Firm Registration",
+      "One Person Company (OPC) Registration",
       "Private Limited Company (Pvt Ltd)",
-      "One Person Company (OPC)",
+      "LLP Registration",
       "FSSAI Food License",
       "IEC — Import Export Code",
       "NGO / Trust / Society Registration",
@@ -222,7 +226,7 @@ export const SERVICES = [
     ],
     "startingPrice": "₹4,999",
     "timeline": "7-15 working days",
-    "whatsappMsg": "Hello, I want to register a business with Sakshi Yadav & Co.",
+    "whatsappMsg": "Hello, I want to register a business with AIO Tax Solutions",
     "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=80&auto=format&fit=crop"
   },
   {
@@ -235,7 +239,7 @@ export const SERVICES = [
     "isPopular": false,
     "badge": "",
     "shortDesc": "Annual filings, board resolutions, minutes & all MCA/ROC compliance for companies.",
-    "overview": "Keep your company fully compliant with MCA regulations. Sakshi Yadav & Co. handles all your ROC filings, annual returns (AOC-4, MGT-7), board meeting minutes, and statutory registers to keep you penalty-free.",
+    "overview": "Keep your company fully compliant with MCA regulations. AIO Tax Solutions handles all your ROC filings, annual returns (AOC-4, MGT-7), board meeting minutes, and statutory registers to keep you penalty-free.",
     "services": [
       "Annual Return (MGT-7)",
       "Financial Statements (AOC-4)",
@@ -247,7 +251,7 @@ export const SERVICES = [
     ],
     "startingPrice": "₹3,999",
     "timeline": "5-10 working days",
-    "whatsappMsg": "Hello, I need ROC/Corporate compliance from Sakshi Yadav & Co.",
+    "whatsappMsg": "Hello, I need ROC/Corporate compliance from AIO Tax Solutions",
     "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=700&q=80&auto=format&fit=crop"
   },
   {
@@ -260,7 +264,7 @@ export const SERVICES = [
     "isPopular": false,
     "badge": "",
     "shortDesc": "Bank loan project reports, CMA data & feasibility studies for all business types.",
-    "overview": "Sakshi Yadav & Co. prepares professional project reports and CMA (Credit Monitoring Arrangement) data for bank loans, Mudra, SIDBI, and PMEGP. Our reports meet bank standards and are designed to maximise loan approval chances.",
+    "overview": "AIO Tax Solutions prepares professional project reports and CMA (Credit Monitoring Arrangement) data for bank loans, Mudra, SIDBI, and PMEGP. Our reports meet bank standards and are designed to maximise loan approval chances.",
     "services": [
       "Project Report for Bank Loans",
       "CMA Data Preparation",
@@ -271,7 +275,7 @@ export const SERVICES = [
     ],
     "startingPrice": "₹2,999",
     "timeline": "3-5 working days",
-    "whatsappMsg": "Hello, I need a Project Report / CMA Data from Sakshi Yadav & Co.",
+    "whatsappMsg": "Hello, I need a Project Report / CMA Data from AIO Tax Solutions",
     "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&q=80&auto=format&fit=crop"
   },
   {
@@ -283,8 +287,8 @@ export const SERVICES = [
     "category": "Certificates",
     "isPopular": false,
     "badge": "",
-    "shortDesc": "Turnover, net worth, export and other certificates issued and signed by a practising Chartered Accountant.",
-    "overview": "Sakshi Yadav & Co. issues all types of professional certificates required for bank loans, tenders, visa applications, and government schemes — signed by a practising Chartered Accountant.",
+    "shortDesc": "Turnover, net worth, 15CB and other certificates, signed with UDIN by an associated practising Chartered Accountant.",
+    "overview": "AIO Tax Solutions arranges the professional certificates needed for bank loans, tenders, visa applications and government schemes — prepared from your records and signed, with UDIN, by an associated practising Chartered Accountant.",
     "services": [
       "Turnover / Revenue Certificate",
       "Net Worth Certificate",
@@ -296,7 +300,7 @@ export const SERVICES = [
     ],
     "startingPrice": "₹1,499",
     "timeline": "1-2 working days",
-    "whatsappMsg": "Hello, I need a CA Certificate from Sakshi Yadav & Co.",
+    "whatsappMsg": "Hello, I need a CA Certificate from AIO Tax Solutions",
     "image": "https://images.unsplash.com/photo-1568219557405-376e23e4f7cf?w=700&q=80&auto=format&fit=crop"
   },
   {
@@ -309,7 +313,7 @@ export const SERVICES = [
     "isPopular": false,
     "badge": "",
     "shortDesc": "Complete loan file preparation — home, business, MSME & personal loan documentation.",
-    "overview": "Sakshi Yadav & Co. assists with complete loan documentation — from ITR preparation to balance sheet compilation, bank statement analysis, and project report preparation — to help you secure the loan you need.",
+    "overview": "AIO Tax Solutions assists with complete loan documentation — from ITR preparation to balance sheet compilation, bank statement analysis, and project report preparation — to help you secure the loan you need.",
     "services": [
       "Home Loan Documentation",
       "Business Loan File Preparation",
@@ -320,7 +324,7 @@ export const SERVICES = [
     ],
     "startingPrice": "₹1,999",
     "timeline": "2-4 working days",
-    "whatsappMsg": "Hello, I need Loan Documentation assistance from Sakshi Yadav & Co.",
+    "whatsappMsg": "Hello, I need Loan Documentation assistance from AIO Tax Solutions",
     "image": "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=700&q=80&auto=format&fit=crop"
   },
   {
@@ -333,7 +337,7 @@ export const SERVICES = [
     "isPopular": false,
     "badge": "",
     "shortDesc": "Specialised ITR filing for F&O traders, equity investors & capital gain computation.",
-    "overview": "Sakshi Yadav & Co. handles complex ITR filings for F&O traders and investors — computing turnover, setting off losses, claiming expenses, and ensuring full tax compliance for stock market participants.",
+    "overview": "AIO Tax Solutions handles complex ITR filings for F&O traders and investors — computing turnover, setting off losses, claiming expenses, and ensuring full tax compliance for stock market participants.",
     "services": [
       "F&O Turnover Computation",
       "ITR-3 Filing for F&O Traders",
@@ -344,7 +348,7 @@ export const SERVICES = [
     ],
     "startingPrice": "₹2,499",
     "timeline": "2-4 working days",
-    "whatsappMsg": "Hello, I need F&O / Capital Gain Tax filing from Sakshi Yadav & Co.",
+    "whatsappMsg": "Hello, I need F&O / Capital Gain Tax filing from AIO Tax Solutions",
     "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=700&q=80&auto=format&fit=crop"
   }
 ]
@@ -365,7 +369,7 @@ export const PARENT_SERVICES = [
     isPopular: true,
     category: 'GST',
     shortDesc: 'Complete GST compliance — new registration, return filing, amendments & notices handled by experts.',
-    whatsappMsg: 'Hello, I need GST services from Sakshi Yadav & Co. Please guide me.',
+    whatsappMsg: 'Hello, I need GST services from AIO Tax Solutions Please guide me.',
     subcategories: [
       { name: 'New GST Registration', price: 'Starting from ₹499', popular: true },
       { name: 'GSTR-1 Monthly / Quarterly Filing', price: 'Starting from ₹499/month' },
@@ -390,7 +394,7 @@ export const PARENT_SERVICES = [
     isPopular: true,
     category: 'ITR',
     shortDesc: 'Accurate ITR filing for salaried, business, professionals & NRIs with maximum deductions.',
-    whatsappMsg: 'Hello, I need ITR filing services from Sakshi Yadav & Co.',
+    whatsappMsg: 'Hello, I need ITR filing services from AIO Tax Solutions',
     subcategories: [
       { name: 'ITR-1 — Salaried / Pension', price: 'Starting from ₹499', popular: true },
       { name: 'ITR-2 — Capital Gains / HUF / NRI', price: 'Starting from ₹999' },
@@ -415,7 +419,7 @@ export const PARENT_SERVICES = [
     isPopular: false,
     category: 'TDS',
     shortDesc: 'Quarterly TDS / TCS return filing, Form 16 generation & TDS notice resolution.',
-    whatsappMsg: 'Hello, I need TDS return filing services from Sakshi Yadav & Co.',
+    whatsappMsg: 'Hello, I need TDS return filing services from AIO Tax Solutions',
     subcategories: [
       { name: 'TAN Registration (New)', price: 'Starting from ₹999' },
       { name: '24Q — Salary TDS Return', price: 'Starting from ₹999/quarter', popular: true },
@@ -435,11 +439,11 @@ export const PARENT_SERVICES = [
     shortTitle: 'Legal',
     icon: 'ri-scales-3-line',
     startingPrice: '₹4,999',
-    badge: 'Expert Panel',
+    badge: null,
     isPopular: false,
     category: 'Legal',
-    shortDesc: 'Litigation support, appeal filing, demand notice replies & tax dispute resolution.',
-    whatsappMsg: 'Hello, I need legal / litigation assistance from Sakshi Yadav & Co.',
+    shortDesc: 'Notice replies, appeal preparation and representation support for income tax and GST disputes.',
+    whatsappMsg: 'Hello, I need legal / litigation assistance from AIO Tax Solutions',
     subcategories: [
       { name: 'Income Tax Litigation & Representation', price: 'Starting from ₹4,999', popular: true },
       { name: 'GST Appeal Filing', price: 'Starting from ₹4,999' },
@@ -463,7 +467,7 @@ export const PARENT_SERVICES = [
     isPopular: false,
     category: 'PF / ESIC',
     shortDesc: 'PF & ESIC registration, monthly challan, returns & employee compliance management.',
-    whatsappMsg: 'Hello, I need PF / ESIC registration or compliance services from Sakshi Yadav & Co.',
+    whatsappMsg: 'Hello, I need PF / ESIC registration or compliance services from AIO Tax Solutions',
     subcategories: [
       { name: 'PF (EPFO) Registration', price: 'Starting from ₹1,999', popular: true },
       { name: 'ESIC Registration', price: 'Starting from ₹1,999' },
@@ -487,7 +491,7 @@ export const PARENT_SERVICES = [
     isPopular: false,
     category: 'Trade Mark',
     shortDesc: 'Trademark search, registration, objection reply, renewal & design protection — protect your brand.',
-    whatsappMsg: 'Hello, I need trademark registration services from Sakshi Yadav & Co.',
+    whatsappMsg: 'Hello, I need trademark registration services from AIO Tax Solutions',
     subcategories: [
       { name: 'Trademark Registration (1 Class)', price: 'Starting from ₹999 + Govt Fee', popular: true },
       { name: 'Trademark Search & Availability Report', price: 'Starting from ₹499' },
@@ -508,12 +512,12 @@ export const PARENT_SERVICES = [
     badge: 'High Demand',
     isPopular: true,
     category: 'Incorporation',
-    shortDesc: 'Company, LLP, OPC, Section 8, Partnership & Proprietorship — complete incorporation support.',
-    whatsappMsg: 'Hello, I want to incorporate a company or register a business with Sakshi Yadav & Co.',
+    shortDesc: 'One Person Company (OPC), Pvt Ltd, LLP, Section 8, partnership & proprietorship — complete incorporation support.',
+    whatsappMsg: 'Hello, I want to incorporate a company or register a business with AIO Tax Solutions',
     subcategories: [
+      { name: 'One Person Company (OPC) Registration', price: 'Starting from ₹999 + Govt Fee', popular: true },
       { name: 'Private Limited Company (Pvt Ltd)', price: 'Starting from ₹999 + Govt Fee', popular: true },
       { name: 'Limited Liability Partnership (LLP)', price: 'Starting from ₹999 + Govt Fee' },
-      { name: 'One Person Company (OPC)', price: 'Starting from ₹999 + Govt Fee' },
       { name: 'Section 8 Company (NGO)', price: 'Starting from ₹4,999 + Govt Fee' },
       { name: 'Partnership Firm Registration', price: 'Starting from ₹999' },
       { name: 'Sole Proprietorship Registration', price: 'Starting from ₹999' },
@@ -534,7 +538,7 @@ export const PARENT_SERVICES = [
     isPopular: false,
     category: 'MCA',
     shortDesc: 'Annual filings, board minutes, director changes & all MCA / ROC compliance for companies & LLPs.',
-    whatsappMsg: 'Hello, I need MCA / ROC compliance services from Sakshi Yadav & Co.',
+    whatsappMsg: 'Hello, I need MCA / ROC compliance services from AIO Tax Solutions',
     subcategories: [
       { name: 'AOC-4 — Annual Financial Statement Filing', price: 'Starting from ₹499', popular: true },
       { name: 'MGT-7 / MGT-7A — Annual Return Filing', price: 'Starting from ₹499' },
@@ -559,7 +563,7 @@ export const PARENT_SERVICES = [
     isPopular: false,
     category: 'Import / Export',
     shortDesc: 'IEC registration, DGFT services, export documentation & foreign trade compliance.',
-    whatsappMsg: 'Hello, I need Import Export / IEC services from Sakshi Yadav & Co.',
+    whatsappMsg: 'Hello, I need Import Export / IEC services from AIO Tax Solutions',
     subcategories: [
       { name: 'IEC Registration (Import Export Code)', price: 'Starting from ₹1,999 + Govt Fee', popular: true },
       { name: 'IEC Modification / Update', price: 'Starting from ₹999' },
@@ -583,7 +587,7 @@ export const PARENT_SERVICES = [
     isPopular: false,
     category: 'Accounting',
     shortDesc: 'Monthly bookkeeping, P&L, balance sheet preparation & annual accounts finalisation for businesses.',
-    whatsappMsg: 'Hello, I need Accounting & Bookkeeping services from Sakshi Yadav & Co.',
+    whatsappMsg: 'Hello, I need Accounting & Bookkeeping services from AIO Tax Solutions',
     subcategories: [
       { name: 'Monthly Bookkeeping (Tally / Zoho)', price: 'Starting from ₹1,999/month', popular: true },
       { name: 'Profit & Loss Statement', price: 'Starting from ₹1,999' },
@@ -607,7 +611,7 @@ export const PARENT_SERVICES = [
     isPopular: false,
     category: 'MSME',
     shortDesc: 'MSME / Udyam registration, update & government scheme assistance for small businesses.',
-    whatsappMsg: 'Hello, I need MSME / Udyam registration from Sakshi Yadav & Co.',
+    whatsappMsg: 'Hello, I need MSME / Udyam registration from AIO Tax Solutions',
     subcategories: [
       { name: 'New Udyam Registration', price: 'Starting from ₹999', popular: true },
       { name: 'Udyam Update / Amendment', price: 'Starting from ₹499' },
@@ -632,7 +636,7 @@ export const PARENT_SERVICES = [
     isPopular: false,
     category: 'FSSAI',
     shortDesc: 'FSSAI basic, state & central food licence registration, renewal & modifications.',
-    whatsappMsg: 'Hello, I need FSSAI food licence registration from Sakshi Yadav & Co.',
+    whatsappMsg: 'Hello, I need FSSAI food licence registration from AIO Tax Solutions',
     subcategories: [
       { name: 'FSSAI Basic Registration (Petty Operator)', price: 'Starting from ₹999 + Govt Fee', popular: true },
       { name: 'FSSAI State Licence', price: 'Starting from ₹1,999 + Govt Fee' },
@@ -649,59 +653,59 @@ export const PARENT_SERVICES = [
 
 // ─── WHY CHOOSE US ────────────────────────────────────────────
 export const WHY_CHOOSE_US = [
-  { icon: 'ri-shield-star-line', title: 'Chartered Accountant-Led', desc: 'Every engagement is reviewed and signed off personally by CA Sakshi Yadav, the firm’s Founder & Principal.' },
-  { icon: 'ri-scales-3-line', title: 'Independent & Ethical', desc: 'Advice governed by the Chartered Accountants’ Code of Ethics — objective, confidential and in your long-term interest.' },
+  { icon: 'ri-shield-star-line', title: 'CA-Founded, Personally Reviewed', desc: 'AIO Tax Solutions was founded by CA Sakshi Yadav, who reviews every engagement herself before anything is filed or issued.' },
+  { icon: 'ri-stack-line', title: 'All-in-One, Under One Roof', desc: 'Income tax, GST, TDS, OPC and company registration, ROC, accounting and loan files — one team and one point of contact.' },
   { icon: 'ri-time-line', title: 'Deadline Discipline', desc: 'A statutory calendar for every client, so returns, audits and filings are completed well before due dates.' },
-  { icon: 'ri-lock-2-line', title: 'Strict Confidentiality', desc: 'Your financial records are handled under professional secrecy obligations, with controlled document access.' },
+  { icon: 'ri-lock-2-line', title: 'Strict Confidentiality', desc: 'Your financial records are handled in strict confidence, with controlled document access.' },
   { icon: 'ri-map-pin-2-line', title: 'Noida Office, Pan-India Reach', desc: 'Meet us at Sector 18, Noida — or work with us securely online from anywhere in India.' },
-  { icon: 'ri-chat-check-line', title: 'Direct Partner Access', desc: 'Speak with the person who actually handles your file — no call centres, no hand-offs.' },
+  { icon: 'ri-chat-check-line', title: 'Direct Founder Access', desc: 'Speak with the person who actually handles your file — no call centres, no hand-offs.' },
 ]
 
 // ─── PROCESS STEPS ───────────────────────────────────────────
 export const PROCESS_STEPS = [
   { step: '01', icon: 'ri-chat-3-line', title: 'Discuss Your Requirement', desc: 'Call, WhatsApp or write to us. We understand the facts and the deadline involved.' },
   { step: '02', icon: 'ri-file-list-3-line', title: 'Document Checklist', desc: 'You receive a precise checklist and share documents securely, online or at our office.' },
-  { step: '03', icon: 'ri-search-eye-line', title: 'Review & Execution', desc: 'We prepare, review and file — with a Chartered Accountant’s sign-off on every output.' },
+  { step: '03', icon: 'ri-search-eye-line', title: 'Review & Execution', desc: 'We prepare, review and file — every output is checked by CA Sakshi Yadav before it goes out.' },
   { step: '04', icon: 'ri-verified-badge-line', title: 'Delivery & Follow-through', desc: 'You receive acknowledgments and certificates, with reminders for every future due date.' },
 ]
 
 // ─── HERO ───────────────────────────────────────────────────
 export const HERO = {
-  eyebrow: 'Chartered Accountants, Noida',
-  heading: 'Clarity in tax.',
-  headingAccent: 'Confidence in compliance.',
+  eyebrow: 'Tax & Compliance Consultants, Sector 18 Noida',
+  heading: 'Your business.',
+  headingAccent: 'Our support.',
   description:
-    'Sakshi Yadav & Co. advises individuals, founders and businesses on income tax, GST, audit and corporate compliance — with the rigour of a Chartered Accountant and the responsiveness of a partner you can reach directly.',
+    'AIO Tax Solutions is your all-in-one partner for income tax, GST, TDS, One Person Company and company registration, and ROC compliance in Noida — founded by CA Sakshi Yadav, with one accountable team from your first registration to every annual filing.',
   image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1200&q=80&auto=format&fit=crop',
 }
 
 // ─── PRACTICE TICKER ─────────────────────────────────────────
 export const MARQUEE_ITEMS = [
-  'Income Tax', 'GST Advisory', 'Tax Audit', 'Statutory Audit', 'TDS Compliance',
-  'Company Incorporation', 'ROC Compliance', 'Project Reports & CMA', 'CA Certificates',
-  'Accounting & Bookkeeping', 'Trademark', 'MSME / Udyam', 'FEMA & 15CA/CB', 'Tax Litigation',
+  'Income Tax', 'GST Advisory', 'TDS Compliance', 'OPC Registration', 'Company Incorporation', 'LLP Registration',
+  'ROC Compliance', 'Tax Audit Support', 'Project Reports & CMA', 'CA Certificates',
+  'Accounting & Bookkeeping', 'Trademark', 'MSME / Udyam', 'FEMA & 15CA/CB', 'Tax Notices',
 ]
 
 // ─── ABOUT SECTION ────────────────────────────────────────────
 export const ABOUT = {
-  title: 'About Sakshi Yadav & Co.',
-  subtitle: 'A Chartered Accountancy practice built on precision, ethics and accessibility',
+  title: 'About AIO Tax Solutions',
+  subtitle: 'An all-in-one tax and compliance practice built on precision, ethics and accessibility',
   paragraphs: [
-    'Sakshi Yadav & Co. is a Chartered Accountancy firm based in Sector 18, Noida. Founded by CA Sakshi Yadav, the firm serves salaried professionals, entrepreneurs, startups, private companies, LLPs, NGOs and NRIs.',
-    'Our practice spans direct and indirect taxation, audit and assurance, company law compliance and business advisory. Every assignment is handled with the standards the profession demands — careful documentation, independent judgment and complete confidentiality.',
+    'AIO Tax Solutions is an all-in-one tax and business compliance consultancy at Ansal Fortune, Sector 18, Noida. Founded by CA Sakshi Yadav, it serves salaried professionals, freelancers, entrepreneurs, startups, private companies, One Person Companies, LLPs, NGOs and NRIs.',
+    'Our work spans income tax and GST, TDS, business registration, company law compliance, accounting and loan documentation — so a business can plan, register and grow with a single team. Audit reports and certificates are signed by an associated practising Chartered Accountant, and every assignment is handled with careful documentation, independent judgment and complete confidentiality.',
   ],
   highlights: [
-    'Led by a practising Chartered Accountant',
+    'Founded and led by CA Sakshi Yadav',
     'Office at Ansal Fortune, Sector 18, Noida',
     'In-person and secure online engagements across India',
-    'Direct access to the partner handling your work',
+    'Direct access to the person handling your work',
     'Proactive compliance calendar for every client',
-    'GST-compliant invoicing for every engagement',
+    'Audit reports & certificates signed with UDIN',
   ],
   clientCategories: [
     'Salaried Professionals', 'Freelancers & Consultants', 'Traders & Retailers',
     'Manufacturers', 'Importers & Exporters', 'Doctors & Professionals',
-    'Startups & Founders', 'Private Limited Companies', 'LLPs & Partnerships',
+    'Startups & Founders', 'One Person Companies', 'Private Limited Companies', 'LLPs & Partnerships',
     'NGOs, Trusts & Societies', 'NRIs', 'Real Estate & Builders',
   ],
   image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1000&q=80&auto=format&fit=crop',
@@ -711,46 +715,57 @@ export const ABOUT = {
 export const SERVICE_CATEGORIES = PARENT_SERVICES.map((s) => s.title)
 
 // ─── FAQS (home page + FAQPage schema) ─────────────────────────
+// Entries with id >= 9 are the local / "who, where, how" questions and are also listed in llms.txt.
 export const FAQS = [
   {
     id: 1,
-    q: 'Who is Sakshi Yadav & Co.?',
-    a: 'Sakshi Yadav & Co. is a firm of Chartered Accountants located at SF-57, Ansal Fortune, Sector 18, Noida (Uttar Pradesh 201301). The firm is led by CA Sakshi Yadav and provides income tax, GST, TDS, audit, company incorporation, ROC compliance and advisory services.'
+    q: 'What is AIO Tax Solutions?',
+    a: 'AIO Tax Solutions is an all-in-one tax, GST and business compliance consultancy at SF-57, Ansal Fortune, Sector 18, Noida (Uttar Pradesh 201301), founded by CA Sakshi Yadav. It handles income tax, GST, TDS, One Person Company, company and LLP registration, ROC compliance, accounting, project reports and loan documentation for individuals and businesses.'
   },
   {
     id: 2,
-    q: 'What services does Sakshi Yadav and Co offer?',
-    a: 'Sakshi Yadav and Co (written Sakshi Yadav & Co.) handles income tax return filing and tax planning, GST registration and returns, TDS compliance, tax audit and statutory audit, company, LLP and proprietorship registration, ROC annual filings, project reports and CMA data for loans, CA certificates (including Form 15CA/15CB), and taxation of capital gains and F&O trading — for individuals, professionals, startups and businesses.'
+    q: 'What services does AIO Tax Solutions offer?',
+    a: 'AIO Tax Solutions (also written AIO Tax or AIOTaxSolutions) handles income tax return filing and tax planning, GST registration and returns, TDS compliance, One Person Company (OPC), private limited, LLP and proprietorship registration, ROC annual filings, accounting and bookkeeping, project reports and CMA data for loans, tax audit support, CA certificates including Form 15CA/15CB, trademark, MSME, FSSAI and IEC registrations, and taxation of capital gains and F&O trading — for individuals, professionals, startups and businesses.'
   },
   {
     id: 9,
-    q: 'Where is Sakshi Yadav & Co. located and what are the office hours?',
-    a: 'Our office is at SF-57, Ansal Fortune, Sector 18, Noida, Uttar Pradesh 201301 — close to the Noida Sector 18 metro station. We are open Monday to Saturday, 10:00 AM to 7:00 PM. Clients outside Noida and Delhi NCR can work with us entirely online.'
+    q: 'Where is AIO Tax Solutions located and what are the office hours?',
+    a: 'The office is at SF-57, Ansal Fortune, Sector 18, Noida, Uttar Pradesh 201301 — close to the Noida Sector 18 metro station. It is open Monday to Saturday, 10:00 AM to 7:00 PM. Clients outside Noida and Delhi NCR can work with AIO Tax Solutions entirely online.'
   },
   {
     id: 10,
-    q: 'Which Chartered Accountant firm is in Sector 18, Noida?',
-    a: 'Sakshi Yadav & Co. is a Chartered Accountancy firm with its office in Sector 18 itself — SF-57, Ansal Fortune, Noida 201301, in Gautam Buddh Nagar district. It is led by CA Sakshi Yadav, who personally reviews every file. The firm covers 12 practice areas, including income tax, GST, TDS, audit, company registration and ROC compliance, and is open Monday to Saturday, 10:00 AM to 7:00 PM. When comparing CA firms in Noida, check that the person signing your work is a practising Chartered Accountant holding a Certificate of Practice, that certificates carry a UDIN you can verify, and that fees are confirmed in writing before work begins.'
+    q: 'Who is a good tax consultant in Sector 18, Noida?',
+    a: 'AIO Tax Solutions is a tax and compliance consultancy with its office in Sector 18 itself — SF-57, Ansal Fortune, Noida 201301, in Gautam Buddh Nagar district. It was founded by CA Sakshi Yadav, who personally reviews every file, covers 12 practice areas from income tax and GST to OPC and company registration and ROC compliance, and is open Monday to Saturday, 10:00 AM to 7:00 PM. When comparing tax consultants in Noida, check who reviews your return, that audit reports and certificates are signed by a practising Chartered Accountant with a UDIN you can verify, and that fees are confirmed in writing before work begins.'
   },
   {
     id: 11,
-    q: 'Is there a CA near me in Noida — near Sector 18 metro or Atta Market?',
-    a: 'Yes. Our office at Ansal Fortune, Sector 18 is a short distance from the Noida Sector 18 metro station (Blue Line), Atta Market, DLF Mall of India and The Great India Place. It is convenient to reach from Sectors 15, 16, 27, 28, 29, 37, 44, 50, 62 and 63, Film City, Greater Noida, Greater Noida West (Noida Extension), Ghaziabad, Indirapuram and East Delhi. Meetings are by appointment, so please call or WhatsApp +91 87962 15611 before you visit.'
+    q: 'Is there a tax consultant or CA near me in Noida — near Sector 18 metro or Atta Market?',
+    a: 'Yes. AIO Tax Solutions is at Ansal Fortune, Sector 18 — a short distance from the Noida Sector 18 metro station (Blue Line), Atta Market, DLF Mall of India and The Great India Place. It is convenient to reach from Sectors 15, 16, 27, 28, 29, 37, 44, 50, 62 and 63, Film City, Greater Noida, Greater Noida West (Noida Extension), Ghaziabad, Indirapuram and East Delhi. Meetings are by appointment, so please call or WhatsApp +91 87962 15611 before you visit.'
   },
   {
     id: 12,
-    q: 'Who runs Sakshi Yadav & Co.?',
-    a: 'The firm was founded and is run by CA Sakshi Yadav, a practising Chartered Accountant. She is the Founder & Principal and the point of contact for every engagement, covering direct tax, GST, audit and assurance, corporate compliance and business advisory.'
+    q: 'Who runs AIO Tax Solutions?',
+    a: 'AIO Tax Solutions was founded and is run by CA Sakshi Yadav, a practising Chartered Accountant. She is the Founder & Principal and the point of contact for every engagement, covering direct tax, GST, business registration, corporate compliance and business advisory.'
   },
   {
     id: 13,
-    q: 'How do I book a consultation with CA Sakshi Yadav?',
-    a: 'Call or WhatsApp +91 87962 15611, email contact@sakshiyadavandco.in, or send the enquiry form on the Contact page with a short note on your requirement and deadline. We confirm a time for a meeting at the Sector 18, Noida office or a video call, and share a document checklist in advance.'
+    q: 'How do I book a consultation with AIO Tax Solutions or CA Sakshi Yadav?',
+    a: 'Call or WhatsApp +91 87962 15611, email aiotaxsolutions79@gmail.com, or send the enquiry form on the Contact page with a short note on your requirement and deadline. We confirm a time for a meeting at the Sector 18, Noida office or a video call, and share a document checklist in advance.'
+  },
+  {
+    id: 14,
+    q: 'How do I register a One Person Company (OPC) in Noida?',
+    a: 'A One Person Company can be formed by a single individual who is an Indian citizen (resident or NRI), with one nominee. It gives you limited liability and a separate legal identity while you remain the sole owner. Registration runs through the MCA SPICe+ form: a Digital Signature Certificate for the director, name approval, the MoA and AoA, the nominee’s consent in Form INC-3 and proof of the registered office. With documents in order it usually takes 7–15 working days. AIO Tax Solutions handles the complete filing from Sector 18, Noida, and the follow-on compliance — PAN, TAN, bank account, GST where needed and the annual ROC filings.'
+  },
+  {
+    id: 15,
+    q: 'Are audit reports and certificates signed by a Chartered Accountant?',
+    a: 'Yes. Tax audits, statutory audits and certificates such as net worth, turnover and Form 15CB are signed by an associated practising Chartered Accountant and carry a UDIN that anyone can verify online. AIO Tax Solutions prepares the records and coordinates the work end to end.'
   },
   {
     id: 3,
-    q: 'How can I contact Sakshi Yadav & Co.?',
-    a: 'Call or WhatsApp +91 87962 15611, or email contact@sakshiyadavandco.in. You can also use the enquiry form on the Contact page, and we will respond within one working day.'
+    q: 'How can I contact AIO Tax Solutions?',
+    a: 'Call or WhatsApp +91 87962 15611, or email aiotaxsolutions79@gmail.com. You can also use the enquiry form on the Contact page, and we respond within one working day.'
   },
   {
     id: 4,
@@ -775,7 +790,7 @@ export const FAQS = [
   {
     id: 8,
     q: 'Why does the website not list fees?',
-    a: 'Chartered Accountants follow a professional Code of Ethics that restricts advertising fees or soliciting work. Fees depend on the scope and complexity of each assignment, and we share a written fee proposal once we understand your requirement.'
+    a: 'Fees depend on the scope and complexity of each assignment — the number of filings and transactions, pending years and any notices involved. We share a written quote once we understand your requirement, before any work begins.'
   },
 ]
 
@@ -794,7 +809,7 @@ export const SERVICE_FAQS = {
   'tax-audit': [
     { q: 'When is a tax audit under section 44AB required?', a: 'A tax audit is required when business turnover exceeds ₹1 crore (₹10 crore if cash receipts and payments are each within 5% of the total), when professional receipts exceed ₹50 lakh, or when presumptive-taxation cases declare lower profits than prescribed.' },
     { q: 'What is the due date for the tax audit report?', a: 'The tax audit report in Form 3CA/3CB with Form 3CD is ordinarily due by 30 September following the end of the financial year, one month before the return due date of 31 October.' },
-    { q: 'Who can conduct a tax audit?', a: 'Only a practising Chartered Accountant holding a Certificate of Practice can conduct a tax audit and sign the audit report.' },
+    { q: 'Who can conduct a tax audit?', a: 'Only a practising Chartered Accountant holding a Certificate of Practice can conduct a tax audit and sign the audit report. At AIO Tax Solutions the audit is conducted and signed by an associated practising CA, while our team prepares the books, reconciliations and Form 3CD schedules.' },
   ],
   'tds-compliance': [
     { q: 'What are the due dates for TDS returns?', a: 'Quarterly TDS returns are due on 31 July, 31 October and 31 January for the first three quarters, and 31 May for the fourth quarter. TDS deducted must be deposited by the 7th of the following month (30 April for March).' },
@@ -802,7 +817,8 @@ export const SERVICE_FAQS = {
     { q: 'What happens if a TDS return is filed late?', a: 'A fee of ₹200 per day applies under section 234E until the return is filed, capped at the TDS amount. A penalty of ₹10,000 to ₹1 lakh may also apply under section 271H for delays beyond one year or incorrect filings.' },
   ],
   'business-registration': [
-    { q: 'Which business structure is right for me?', a: 'A proprietorship is simplest for a single owner; an LLP offers limited liability with lighter compliance; a private limited company suits businesses planning to raise capital or scale. We advise based on liability, tax, funding plans and compliance cost.' },
+    { q: 'Which business structure is right for me?', a: 'A proprietorship is simplest for a single owner; a One Person Company (OPC) gives a single owner limited liability and a separate legal identity; an LLP offers limited liability with lighter compliance; a private limited company suits businesses planning to raise capital or scale. We advise based on liability, tax, funding plans and compliance cost.' },
+    { q: 'What is a One Person Company (OPC) and who can form one?', a: 'An OPC is a company with a single member, introduced by the Companies Act, 2013. Any individual who is an Indian citizen, resident or NRI, can form one by naming a nominee. It offers limited liability, a separate legal entity, easier compliance than a private limited company and the credibility of a company — and it can later be converted into a private limited company as the business grows.' },
     { q: 'What documents are needed to register a company?', a: 'PAN and Aadhaar of all directors and shareholders, address proof, passport-size photographs, proof of the registered office (rent agreement or ownership document with a recent utility bill) and a no-objection certificate from the property owner.' },
     { q: 'Is Udyam (MSME) registration free?', a: 'Yes. Udyam registration on the government portal carries no fee. It needs only Aadhaar and PAN, and gives access to priority-sector lending, delayed-payment protection and government scheme benefits.' },
   ],
@@ -818,12 +834,12 @@ export const SERVICE_FAQS = {
   ],
   'ca-certificates': [
     { q: 'Which certificates can a Chartered Accountant issue?', a: 'Common certificates include net worth, turnover, solvency, fund-utilisation, Form 15CB for foreign remittances, and certificates required for visas, tenders, bank loans and regulatory filings.' },
-    { q: 'Is a CA certificate UDIN-verified?', a: 'Yes. Every certificate we sign carries a Unique Document Identification Number (UDIN), which any third party can verify online.' },
+    { q: 'Is a CA certificate UDIN-verified?', a: 'Yes. Every certificate arranged through AIO Tax Solutions is signed by a practising Chartered Accountant and carries a Unique Document Identification Number (UDIN), which any third party can verify online.' },
     { q: 'How quickly can a net worth certificate be issued?', a: 'Once supporting documents such as asset valuations, bank statements and ITRs are received, a net worth certificate is usually issued within 1–2 working days.' },
   ],
   'loan-documentation': [
     { q: 'What financial documents do banks ask for in a business loan?', a: 'Typically the last two or three years’ ITRs with computation, audited or CA-certified financial statements, GST returns, bank statements for 6–12 months, a project report or CMA data, and KYC of the business and promoters.' },
-    { q: 'Can a CA certify my balance sheet for a loan?', a: 'Yes. We prepare and certify financial statements and provisional figures for loan applications, with UDIN for bank verification.' },
+    { q: 'Can a CA certify my balance sheet for a loan?', a: 'Yes. We prepare the financial statements and provisional figures for your loan application, and an associated practising Chartered Accountant certifies them with a UDIN for bank verification.' },
     { q: 'Do you help with home loan income documentation?', a: 'Yes. For salaried and self-employed applicants, we prepare income computations, ITRs and supporting statements that lenders require.' },
   ],
   'fno-capital-gain': [
@@ -841,9 +857,9 @@ export const TEAM = [
     role: 'Founder & Principal',
     qualification: 'Chartered Accountant',
     description:
-      'Sakshi Yadav is a practising Chartered Accountant. She founded Sakshi Yadav & Co. to offer businesses and individuals in Noida and across India the kind of attentive, partner-led advice usually reserved for large firms. Her practice covers direct and indirect taxation, audit and assurance, corporate compliance and business advisory.',
-    expertise: ['Direct Tax', 'GST', 'Audit & Assurance', 'Corporate Compliance', 'Business Advisory'],
-    // Add her membership number, LinkedIn URL and portrait when available — empty values are hidden
+      'Sakshi Yadav is a practising Chartered Accountant and the founder of AIO Tax Solutions. She set up the practice in Sector 18, Noida to give individuals and businesses one place for tax, GST, registration and compliance work, with the attentive, founder-led advice usually reserved for large firms. Her work covers direct and indirect taxation, business registration, corporate compliance and business advisory.',
+    expertise: ['Direct Tax', 'GST', 'Business Registration', 'Corporate Compliance', 'Business Advisory'],
+    // Add her LinkedIn URL and portrait (e.g. /team/sakshi-yadav.jpg) when available — empty values are hidden
     membershipNo: '',
     linkedin: '',
     image: '',

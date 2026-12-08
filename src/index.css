@@ -1,8 +1,8 @@
 /* ═══════════════════════════════════════════════════════════
-   Sakshi Yadav & Co. — Global CSS
-   Design system: CA India blue #145886 · White #FFFFFF · Mist #F8FAFC · Navy text #0B1E30
-   Accents (sparingly): saffron #F37920 · green #55B848 — the palette of the CA India logo
-   Type: Plus Jakarta Sans (display) + Inter (text)
+   AIO Tax Solutions — Global CSS
+   Design system: logo navy #003C70 · White #FFFFFF · Mist #F8FAFC · Ink text #0A1C31
+   Accent (sparingly): sky #2D93DD / #9BD0F5 — from the brand's print material
+   Type: Plus Jakarta Sans (display) + Inter (text) + Montserrat (logo wordmark only)
 ═══════════════════════════════════════════════════════════ */
 
 @tailwind base;
@@ -10,10 +10,11 @@
 @tailwind utilities;
 
 :root {
-  --brand: #145886;
-  --brand-dark: #104A72;
-  --brand-soft: rgba(20, 88, 134, 0.08);
-  --navy: #0B1E30;
+  --brand: #003C70;
+  --brand-dark: #00315D;
+  --brand-soft: rgba(0, 60, 112, 0.08);
+  --sky: #2D93DD;
+  --navy: #0A1C31;
   --ivory: #F8FAFC;
   --line: #E3E9EF;
   --muted: #5F6E7E;
@@ -52,7 +53,7 @@
   }
 
   ::selection {
-    background: rgba(20,88,134, 0.16);
+    background: rgba(45,147,221, 0.2);
     color: var(--navy);
   }
 
@@ -148,12 +149,12 @@
 
   .brand-rule {
     @apply h-px w-full;
-    background: linear-gradient(90deg, transparent, rgba(20,88,134,0.45), transparent);
+    background: linear-gradient(90deg, transparent, rgba(0,60,112,0.45), transparent);
   }
 
   /* Faint blue dot grid used behind light sections */
   .dot-bg {
-    background-image: radial-gradient(circle, rgba(20,88,134,0.08) 1px, transparent 1px);
+    background-image: radial-gradient(circle, rgba(0,60,112,0.08) 1px, transparent 1px);
     background-size: 28px 28px;
   }
   .dot-bg-light {
@@ -171,25 +172,25 @@
     mask-image: radial-gradient(ellipse at center, #000 30%, transparent 80%);
   }
 
-  /* Deep navy band with a blue glow */
+  /* Deep navy band (logo navy) with a soft sky glow */
   .bg-night {
     background:
-      radial-gradient(60rem 40rem at 85% -10%, rgba(44,127,184,0.42), transparent 60%),
-      radial-gradient(50rem 36rem at -10% 110%, rgba(20,88,134,0.45), transparent 60%),
-      linear-gradient(160deg, #0C2E48 0%, #082236 58%, #051724 100%);
+      radial-gradient(60rem 40rem at 85% -10%, rgba(45,147,221,0.30), transparent 60%),
+      radial-gradient(50rem 36rem at -10% 110%, rgba(0,72,135,0.55), transparent 60%),
+      linear-gradient(160deg, #003566 0%, #002650 55%, #001833 100%);
   }
 
   /* Soft tinted light background */
   .bg-mesh-light {
     background:
-      radial-gradient(40rem 30rem at 0% 0%, rgba(20,88,134,0.07), transparent 60%),
+      radial-gradient(40rem 30rem at 0% 0%, rgba(0,60,112,0.07), transparent 60%),
       radial-gradient(40rem 30rem at 100% 100%, rgba(74,82,104,0.08), transparent 60%),
       linear-gradient(180deg, #F8FAFC 0%, #F1F6FA 100%);
   }
 
-  /* Animated saffron gradient text — the accent phrase on dark bands */
+  /* Animated sky gradient text — the accent phrase on dark bands */
   .text-shine {
-    background: linear-gradient(90deg, #F79A4F 0%, #F37920 25%, #FBC08A 50%, #F37920 75%, #F79A4F 100%);
+    background: linear-gradient(90deg, #5FB1EC 0%, #9BD0F5 25%, #E3F2FD 50%, #9BD0F5 75%, #5FB1EC 100%);
     background-size: 200% auto;
     -webkit-background-clip: text;
     background-clip: text;
@@ -207,7 +208,7 @@
   .page-header-actions .text-muted { @apply text-white/60; }
 
   .brand-gradient {
-    background: linear-gradient(135deg, #1B6BA1 0%, #145886 48%, #0D3D5F 100%);
+    background: linear-gradient(135deg, #0B5394 0%, #003C70 48%, #00274B 100%);
   }
 
   .scrollbar-none { scrollbar-width: none; }
@@ -242,8 +243,8 @@
   to   { opacity: 1; transform: none; }
 }
 @keyframes pulseBrand {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(20,88,134, 0.4); }
-  50%      { box-shadow: 0 0 0 8px rgba(20,88,134, 0); }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(0,60,112, 0.4); }
+  50%      { box-shadow: 0 0 0 8px rgba(0,60,112, 0); }
 }
 .animate-fade-up { animation: fadeUp 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 .pulse-brand { animation: pulseBrand 2s infinite; }
@@ -271,13 +272,13 @@
   margin: 0 auto;
   padding: 140px 20px 80px;
   font-family: Inter, system-ui, sans-serif;
-  color: #0B1E30;
+  color: #0A1C31;
 }
 .prerender h1 { font-family: 'Plus Jakarta Sans', Inter, sans-serif; font-weight: 800; font-size: 2.4rem; line-height: 1.12; letter-spacing: -0.02em; margin-bottom: 1rem; }
 .prerender h2 { font-family: 'Plus Jakarta Sans', Inter, sans-serif; font-weight: 700; font-size: 1.5rem; margin: 2rem 0 .75rem; }
 .prerender p, .prerender li { color: #5F6E7E; line-height: 1.7; }
 .prerender ul { padding-left: 1.2rem; list-style: disc; }
-.prerender a { color: #145886; }
+.prerender a { color: #003C70; }
 
 /* ─── SAFE AREA ───────────────────────────────────────────── */
 .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); }

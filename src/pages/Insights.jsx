@@ -54,7 +54,7 @@ const Insights = () => {
         eyebrow="Insights"
         title="Tax and compliance,"
         accent="explained plainly."
-        lede="Practical guides on income tax, GST, TDS and business registration — prepared by the Chartered Accountants at Sakshi Yadav & Co."
+        lede="Practical guides on income tax, GST, TDS and business registration — prepared by the team at AIO Tax Solutions, Sector 18, Noida."
       />
 
       <section ref={ref} className="relative z-10 -mt-12 pb-20 sm:pb-24">

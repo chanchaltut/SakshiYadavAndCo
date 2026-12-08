@@ -14,9 +14,9 @@ const AboutUs = () => (
     <PageHeader
       crumbs={[{ name: 'Home', href: '/' }, { name: 'About' }]}
       eyebrow="About the Firm"
-      title="Partner-led advice,"
+      title="Founder-led advice,"
       accent="held to a higher standard."
-      lede="Sakshi Yadav & Co. is a Chartered Accountancy firm in Sector 18, Noida — built for clients who want careful work, direct access and complete confidentiality."
+      lede="AIO Tax Solutions is an all-in-one tax, GST and business compliance practice in Sector 18, Noida, founded by CA Sakshi Yadav — built for clients who want careful work, direct access and complete confidentiality."
     />
     <HighlightsBar />
     <AboutSection showLink={false} />

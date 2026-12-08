@@ -9,20 +9,20 @@ import { articles } from '../data/articles.js'
 
 export const SITE_URL = BRAND.website
 export const OG_IMAGE = `${SITE_URL}/og-image.jpg`
-export const OG_IMAGE_ALT = `${BRAND.name}, Chartered Accountants — SF-57, Ansal Fortune, Sector 18, Noida. Income tax, GST, audit and company compliance, led by CA Sakshi Yadav.`
+export const OG_IMAGE_ALT = `${BRAND.name} logo — tax, GST and business compliance consultants at SF-57, Ansal Fortune, Sector 18, Noida, founded by CA Sakshi Yadav.`
 export const TWITTER_IMAGE = `${SITE_URL}/twitter-card.jpg`
 export const LOGO_IMAGE = `${SITE_URL}/logo.png`
 export const LOGO_LOCKUP = `${SITE_URL}/logo-full.png`
 
 // Every way people search for or write the firm's name — used in schema.org alternateName
 export const BRAND_ALIASES = [
-  'Sakshi Yadav and Co',
-  'Sakshi Yadav and Co.',
-  'Sakshi Yadav & Co',
-  'SY & Co.',
-  'Sakshi Yadav & Co Chartered Accountants',
-  'Sakshi Yadav and Co Chartered Accountants',
-  'SYC Chartered Accountants',
+  'AIO Tax',
+  'AIOTaxSolutions',
+  'AIO Tax Solutions Noida',
+  'AIO Tax Solution',
+  'AIO Tax Consultants',
+  'AIO Tax Solutions Sector 18 Noida',
+  'AIO Tax Solutions by CA Sakshi Yadav',
 ]
 
 export const absolute = (path) => (path === '/' ? `${SITE_URL}/` : `${SITE_URL}${path}`)
@@ -34,7 +34,7 @@ const WEBSITE_ID = `${SITE_URL}/#website`
 const founder = TEAM[0]
 const sameAs = Object.values(BRAND.social).filter(Boolean)
 
-// Where the firm works: its own neighbourhood first, then the city, district and region
+// Where the practice works: its own neighbourhood first, then the city, district and region
 const AREA_SERVED = [
   { '@type': 'Place', name: LOCAL.neighbourhood },
   { '@type': 'City', name: 'Noida' },
@@ -47,9 +47,11 @@ const AREA_SERVED = [
 ]
 
 const ORG_KEYWORDS = [
-  'Chartered Accountant in Sector 18 Noida', 'CA firm in Noida', 'CA near Noida Sector 18 metro', 'CA near Atta Market Noida',
-  'Chartered Accountant in Gautam Buddh Nagar', 'income tax consultant Noida', 'GST consultant Noida', 'tax audit Noida',
-  'company registration Noida', 'ROC compliance Noida', 'TDS return filing Noida', 'CA Sakshi Yadav',
+  'tax consultant in Sector 18 Noida', 'best tax consultant in Noida', 'tax consultant near Noida Sector 18 metro',
+  'tax consultant near Atta Market Noida', 'tax consultant in Gautam Buddh Nagar', 'income tax consultant Noida',
+  'ITR filing Noida', 'GST consultant Noida', 'GST registration Noida', 'OPC registration Noida',
+  'One Person Company registration Noida', 'company registration Noida', 'LLP registration Noida', 'ROC compliance Noida',
+  'TDS return filing Noida', 'CA near me Noida', 'CA Sakshi Yadav', 'AIO Tax Solutions',
 ].join(', ')
 
 // ─── Sitewide graph (injected once into every page's <head>) ──
@@ -72,7 +74,7 @@ export const siteGraph = () => ({
         contentUrl: LOGO_IMAGE,
         width: 512,
         height: 512,
-        caption: BRAND.name,
+        caption: `${BRAND.name} logo`,
       },
       image: [OG_IMAGE, LOGO_LOCKUP, LOGO_IMAGE],
       telephone: BRAND.phoneE164,
@@ -114,16 +116,17 @@ export const siteGraph = () => ({
       }],
       founder: { '@id': PERSON_ID },
       employee: { '@id': PERSON_ID },
+      brand: { '@type': 'Brand', name: BRAND.name, slogan: BRAND.tagline, logo: LOGO_IMAGE },
       knowsAbout: [
         'Income Tax Return Filing', 'Tax Planning', 'GST Registration', 'GST Returns', 'GST Advisory',
         'TDS Compliance', 'Tax Audit', 'Statutory Audit', 'Internal Audit', 'Company Incorporation',
-        'LLP Registration', 'ROC Compliance', 'Accounting and Bookkeeping', 'Project Reports', 'CMA Data',
+        'One Person Company (OPC) Registration', 'LLP Registration', 'ROC Compliance', 'Accounting and Bookkeeping', 'Project Reports', 'CMA Data',
         'CA Certification', 'Form 15CA 15CB', 'Capital Gains Tax', 'F&O Taxation', 'Trademark Registration',
         'MSME Udyam Registration', 'FSSAI Registration', 'Import Export Code', 'PF and ESIC Compliance',
       ],
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
-        name: 'Chartered Accountancy Services',
+        name: 'Tax, GST & Business Compliance Services',
         itemListElement: PARENT_SERVICES.map((s) => ({
           '@type': 'OfferCatalog',
           name: s.title,
@@ -148,6 +151,7 @@ export const siteGraph = () => ({
       mainEntityOfPage: `${SITE_URL}/about`,
       worksFor: { '@id': ORG_ID },
       affiliation: { '@id': ORG_ID },
+      memberOf: { '@id': ORG_ID },
       workLocation: { '@type': 'Place', name: BRAND.addressText },
       telephone: BRAND.phoneE164,
       email: BRAND.email,
@@ -209,13 +213,13 @@ const webPage = (type, path, title, description) => ({
 })
 
 // ─── Route definitions ───────────────────────────────────────
-const KEYWORDS_BASE = 'Sakshi Yadav & Co, Sakshi Yadav and Co, CA Sakshi Yadav, Sakshi Yadav CA Noida, Chartered Accountant in Noida, CA firm Noida, CA in Sector 18 Noida, best CA in Sector 18 Noida, CA near Atta Market, Chartered Accountant Gautam Buddh Nagar, Chartered Accountants Delhi NCR'
+const KEYWORDS_BASE = 'AIO Tax Solutions, AIO Tax Solutions Noida, AIOTaxSolutions, CA Sakshi Yadav, Sakshi Yadav AIO Tax Solutions, tax consultant in Noida, tax consultant in Sector 18 Noida, best tax consultant in Sector 18 Noida, tax consultant near Atta Market, CA near me Noida, tax consultant Gautam Buddh Nagar, tax consultant Delhi NCR'
 
 const staticRoutes = {
   '/': {
-    title: `${BRAND.name} | Chartered Accountants in Sector 18, Noida`,
-    description: `${BRAND.name} — Chartered Accountants at Ansal Fortune, Sector 18, Noida, led by CA Sakshi Yadav. Income tax, GST, audit, company registration and ROC compliance.`,
-    keywords: `${KEYWORDS_BASE}, income tax return filing Noida, GST registration Noida, tax audit Noida, company registration Noida, ROC compliance, TDS return filing`,
+    title: `${BRAND.name} | Tax, GST & Compliance Consultants in Sector 18, Noida`,
+    description: `${BRAND.name}, Ansal Fortune, Sector 18, Noida — founded by CA Sakshi Yadav. ITR filing, GST, TDS, OPC & company registration, ROC compliance. Call ${BRAND.phone}.`,
+    keywords: `${KEYWORDS_BASE}, income tax return filing Noida, GST registration Noida, OPC registration Noida, One Person Company registration, company registration Noida, ROC compliance, TDS return filing, tax audit Noida`,
     changefreq: 'weekly',
     priority: '1.0',
     jsonLd: () => [
@@ -228,18 +232,18 @@ const staticRoutes = {
     ],
   },
   '/about': {
-    title: `About ${BRAND.name} | CA Sakshi Yadav — Chartered Accountant, Noida`,
-    description: `Meet CA Sakshi Yadav, founder of ${BRAND.name}, a Chartered Accountancy practice at Ansal Fortune, Sector 18, Noida offering partner-led tax, audit and compliance advice.`,
-    keywords: `${KEYWORDS_BASE}, about Sakshi Yadav & Co, CA Sakshi Yadav Noida`,
+    title: `About ${BRAND.name} | Founded by CA Sakshi Yadav, Sector 18 Noida`,
+    description: `Meet CA Sakshi Yadav, founder of ${BRAND.name} — an all-in-one tax, GST and business compliance practice at Ansal Fortune, Sector 18, Noida.`,
+    keywords: `${KEYWORDS_BASE}, about AIO Tax Solutions, founder of AIO Tax Solutions, CA Sakshi Yadav Noida`,
     changefreq: 'monthly',
     priority: '0.8',
     breadcrumb: [{ name: 'Home', path: '/' }, { name: 'About', path: '/about' }],
     jsonLd: () => [{ ...webPage('AboutPage', '/about', staticRoutes['/about'].title, staticRoutes['/about'].description), mainEntity: { '@id': PERSON_ID } }],
   },
   '/contact': {
-    title: `Contact ${BRAND.name} | Chartered Accountants, Sector 18 Noida`,
+    title: `Contact ${BRAND.name} | Tax Consultants, Sector 18 Noida`,
     description: `Visit ${BRAND.name} at ${BRAND.addressText}. Call or WhatsApp ${BRAND.phone} or email ${BRAND.email}. Open ${BRAND.hours}.`,
-    keywords: `${KEYWORDS_BASE}, CA office Sector 18 Noida, Ansal Fortune Noida, CA near me Noida, CA near Sector 18 metro station`,
+    keywords: `${KEYWORDS_BASE}, tax consultant office Sector 18 Noida, Ansal Fortune Noida, tax consultant near me Noida, CA near Sector 18 metro station`,
     changefreq: 'yearly',
     priority: '0.8',
     breadcrumb: [{ name: 'Home', path: '/' }, { name: 'Contact', path: '/contact' }],
@@ -247,7 +251,7 @@ const staticRoutes = {
   },
   '/blog': {
     title: `Tax, GST & Compliance Insights | ${BRAND.name}`,
-    description: 'Plain-English guides on income tax, GST, TDS and business registration in India — prepared by the Chartered Accountants at Sakshi Yadav & Co., Noida.',
+    description: `Plain-English guides on income tax, GST, TDS and business registration in India — prepared by ${BRAND.name}, Sector 18, Noida.`,
     keywords: 'income tax guide India, GST guide, TDS rates, old vs new tax regime, ITR filing guide, business structure India',
     changefreq: 'weekly',
     priority: '0.7',
@@ -279,11 +283,11 @@ const staticRoutes = {
 const serviceRoute = (service) => {
   const path = `/services/${service.slug}`
   const faqs = SERVICE_FAQS[service.slug] || []
-  const description = `${service.shortDesc} ${BRAND.name}, Chartered Accountants in Sector 18, Noida — serving Delhi NCR and clients across India.`
+  const description = `${service.shortDesc} ${BRAND.name}, Sector 18, Noida — serving Delhi NCR and clients across India.`
   return {
     title: `${service.title} in Noida | ${BRAND.name}`,
     description,
-    keywords: `${service.title} Noida, ${service.shortTitle} Chartered Accountant, ${service.services.slice(0, 4).join(', ')}, ${KEYWORDS_BASE}`,
+    keywords: `${service.title} Noida, ${service.shortTitle} consultant Noida, ${service.title} Sector 18 Noida, ${service.services.slice(0, 4).join(', ')}, ${KEYWORDS_BASE}`,
     changefreq: 'monthly',
     priority: '0.9',
     breadcrumb: [{ name: 'Home', path: '/' }, { name: 'Services', path: '/#services' }, { name: service.title, path }],
@@ -297,7 +301,7 @@ const serviceRoute = (service) => {
         description: service.overview,
         url: absolute(path),
         provider: { '@id': ORG_ID },
-        areaServed: [{ '@type': 'Place', name: LOCAL.neighbourhood }, { '@type': 'City', name: 'Noida' }, { '@type': 'AdministrativeArea', name: `${LOCAL.district} district` }, { '@type': 'City', name: 'Greater Noida' }, { '@type': 'City', name: 'Ghaziabad' }, { '@type': 'AdministrativeArea', name: 'Delhi NCR' }, { '@type': 'Country', name: 'India' }],
+        areaServed: [{ '@type': 'Place', name: LOCAL.neighbourhood }, { '@type': 'City', name: 'Noida' }, { '@type': 'AdministrativeArea', name: `${LOCAL.district} district` }, { '@type': 'City', name: 'Greater Noida' }, { '@type': 'City', name: 'Greater Noida West (Noida Extension)' }, { '@type': 'City', name: 'Ghaziabad' }, { '@type': 'AdministrativeArea', name: 'Delhi NCR' }, { '@type': 'Country', name: 'India' }],
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
           name: service.title,

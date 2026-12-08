@@ -10,36 +10,37 @@ export default {
         'xs': '475px',
       },
       colors: {
-        // Sakshi Yadav & Co. — palette taken from the official CA India logo
-        // (blue #145886 · saffron #F37920 · green #55B848, always on white)
+        // AIO Tax Solutions — palette taken from the logo (navy #003C70 on white)
+        // with a sky-blue accent from the brand's print material
         brand: {
-          50:  '#F1F6FA',
-          100: '#E0ECF4',
-          200: '#BFD7E8',
-          300: '#8DB8D6',
-          400: '#4C8FBB',
-          500: '#145886',   // PRIMARY — CA India blue
-          600: '#104A72',   // hover / deeper blue
-          700: '#0D3D5F',
-          800: '#0A304B',
-          900: '#072336',
+          50:  '#EEF4FA',
+          100: '#DAE7F3',
+          200: '#B4CDE5',
+          300: '#82ABD2',
+          400: '#3F79B0',
+          500: '#003C70',   // PRIMARY — logo navy
+          600: '#00315D',   // hover / deeper navy
+          700: '#00274B',
+          800: '#001D39',
+          900: '#001428',
         },
         navy: {
-          50:  '#F4F7FA',
-          100: '#E6ECF2',
-          200: '#CBD6E1',
-          300: '#9AABBC',
-          400: '#68798B',
-          500: '#47586A',
-          600: '#2D3F52',
-          700: '#1A2D41',
-          800: '#0B1E30',   // PRIMARY text / headings
-          900: '#071725',
-          950: '#040F19',
+          50:  '#F3F6FA',
+          100: '#E4EAF2',
+          200: '#C9D4E1',
+          300: '#98A9BD',
+          400: '#66788D',
+          500: '#45566B',
+          600: '#2B3D53',
+          700: '#182B42',
+          800: '#0A1C31',   // PRIMARY text / headings
+          900: '#061527',
+          950: '#030D1A',
         },
-        // Accents from the logo's tick mark — used sparingly
-        saffron: { 300: '#FBC08A', 400: '#F79A4F', 500: '#F37920', 600: '#D9640F' },
-        leaf:    { 400: '#7CCB71', 500: '#55B848', 600: '#3F9A34' },
+        // Sky accent — highlights on dark bands, small details; used sparingly
+        sky:  { 200: '#CBE6FA', 300: '#9BD0F5', 400: '#5FB1EC', 500: '#2D93DD', 600: '#1A76BA' },
+        // Success green for ticks and status dots only
+        leaf: { 400: '#4FC48A', 500: '#2FA86E', 600: '#23885A' },
         ivory: '#F8FAFC',
         paper: '#FFFFFF',
         line:  '#E3E9EF',
@@ -49,14 +50,16 @@ export default {
       fontFamily: {
         sans:    ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'],
         display: ['"Plus Jakarta Sans"', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        // Wordmark face of the AIO Tax Solutions logo
+        logo:    ['Montserrat', '"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       letterSpacing: {
         eyebrow: '0.16em',
       },
       boxShadow: {
-        'soft':  '0 1px 2px rgba(11,30,48,0.04), 0 8px 24px -12px rgba(11,30,48,0.10)',
-        'lift':  '0 2px 4px rgba(11,30,48,0.04), 0 24px 48px -20px rgba(11,30,48,0.22)',
-        'brand': '0 12px 32px -12px rgba(20,88,134,0.45)',
+        'soft':  '0 1px 2px rgba(10,28,49,0.04), 0 8px 24px -12px rgba(10,28,49,0.10)',
+        'lift':  '0 2px 4px rgba(10,28,49,0.04), 0 24px 48px -20px rgba(10,28,49,0.22)',
+        'brand': '0 12px 32px -12px rgba(0,60,112,0.45)',
       },
       keyframes: {
         marquee: {

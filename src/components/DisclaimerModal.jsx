@@ -2,9 +2,9 @@ import React, { useEffect, useRef, useState } from 'react';
 import Logo from './Logo';
 import { BRAND } from '../utils/constants';
 
-// Professional disclaimer — Chartered Accountants may not advertise or solicit work,
-// so visitors confirm they are seeking information of their own accord.
-const STORAGE_KEY = 'syc_disclaimer_v1';
+// Information disclaimer — visitors confirm the site is general information,
+// not professional advice, before browsing. Shown once per browser.
+const STORAGE_KEY = 'aio_disclaimer_v1';
 
 const hasAgreed = () => {
   try { return localStorage.getItem(STORAGE_KEY) === '1'; } catch { return false; }
@@ -63,13 +63,13 @@ const DisclaimerModal = () => {
           <h2 id="disclaimer-title" className="font-display text-2xl font-extrabold text-navy-800 sm:text-3xl">Disclaimer</h2>
           <div className="mt-4 space-y-3 text-[14px] leading-relaxed text-navy-600">
             <p>
-              As per the guidelines of the Institute of Chartered Accountants of India, Chartered Accountants are not permitted to solicit work or advertise. By clicking <strong className="text-navy-800">“I Agree”</strong> below, you acknowledge that:
+              By clicking <strong className="text-navy-800">“I Agree”</strong> below, you acknowledge that:
             </p>
             <ul className="list-disc space-y-2 pl-5 marker:text-brand-500">
-              <li>there has been no advertisement, personal communication, solicitation, invitation or inducement of any sort from {BRAND.name} or any of its members to solicit work through this website;</li>
-              <li>you wish to obtain information about {BRAND.name} for your own information and use;</li>
-              <li>the information is provided only on your specific request, and any information obtained or material downloaded from this website is entirely at your volition;</li>
-              <li>use of this website does not create a client relationship with the firm, and the content is not professional advice.</li>
+              <li>you are visiting this website to obtain information about {BRAND.name} for your own information and use;</li>
+              <li>the content, including articles and FAQs, is general information and not professional advice for your situation;</li>
+              <li>any information obtained or material downloaded from this website is entirely at your volition;</li>
+              <li>use of this website does not by itself create a client relationship with {BRAND.name}.</li>
             </ul>
           </div>
         </div>

@@ -14,7 +14,7 @@ const AboutSection = ({ showLink = true }) => {
           <div className="relative overflow-hidden rounded-[26px]">
             <img
               src={ABOUT.image}
-              alt="Chartered Accountant reviewing and signing financial documents"
+              alt="Financial documents being reviewed at AIO Tax Solutions, Sector 18, Noida"
               width="1000"
               height="1200"
               loading="lazy"
@@ -34,7 +34,7 @@ const AboutSection = ({ showLink = true }) => {
         <div className="lg:col-span-7 lg:pl-6">
           <p className="eyebrow reveal">About the Firm</p>
           <h2 id="about-heading" className="h-section mt-5 reveal">
-            A Chartered Accountancy practice built on <span className="text-brand-500">precision and trust.</span>
+            An all-in-one practice built on <span className="text-brand-500">precision and trust.</span>
           </h2>
 
           <div className="mt-7 space-y-4 reveal">
